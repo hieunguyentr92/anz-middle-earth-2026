@@ -8,7 +8,7 @@
   <script>
     if(window.self!==window.top){
       const embeddedDay=new URLSearchParams(window.location.search).get('day');
-      window.location.replace('anz-middle-earth-route.html?v=20261214b'+(embeddedDay?'&day='+encodeURIComponent(embeddedDay):''));
+      window.location.replace('anz-middle-earth-route.html?v=20261214c'+(embeddedDay?'&day='+encodeURIComponent(embeddedDay):''));
     }
   </script>
   <style>
@@ -56,8 +56,8 @@
     </div>
     <div class="map-shell wrap">
       <div class="map-top"><h2>Route map + far-south comparison</h2><p>Use the three active-trip views or Far-south compare. Switch between a familiar street map and satellite imagery; driving lines follow roads when the live router is available.</p></div>
-      <iframe class="route-frame" id="route-map" src="anz-middle-earth-route.html?v=20261214b" title="Interactive Queenstown to Auckland route map" loading="eager"></iframe>
-      <div class="map-bottom"><span>Select a marker for its date, value and Google Maps search name. Gold dashed routes are considered alternatives, not booked plans.</span><a id="full-map-link" href="anz-middle-earth-route.html?v=20261214b">Open map full-screen</a></div>
+      <iframe class="route-frame" id="route-map" src="anz-middle-earth-route.html?v=20261214c" title="Interactive Queenstown to Auckland route map" loading="eager"></iframe>
+      <div class="map-bottom"><span>Select a marker for its date, value and exact Google Maps search name. Detailed days now identify the intended car park and walking distance instead of saying only “lakefront”.</span><a id="full-map-link" href="anz-middle-earth-route.html?v=20261214c">Open map full-screen</a></div>
     </div>
     <section class="wrap" id="day-by-day">
       <div class="section-head"><h2>Day by day</h2><p>The active plan begins in Queenstown, takes the same confirmed Omega hybrid across Cook Strait, and finishes at an Auckland Airport hotel before NZ105.</p></div>
@@ -66,12 +66,12 @@
         <article class="day" role="button" tabindex="0" data-day="day1"><div class="day-top"><span class="day-no">Day 1</span><span class="date">Fri 25 Dec</span></div><h3>Sydney → Queenstown</h3><p>Protected international transfer on confirmed QF123; hotel transfer and dinner only.</p><span class="tag">Flight anchor</span></article>
         <article class="day anchor" role="button" tabindex="0" data-day="day2"><div class="day-top"><span class="day-no">Day 2</span><span class="date">Sat 26 Dec</span></div><h3>Arrowtown + Deer Park</h3><p>Collect car at 08:15, Arrow River, Kawarau and Deer Park. Shotover Jet can replace walking; Charles catch-up and Fergburger stay flexible.</p><span class="tag">LOTR + drive-to views</span></article>
         <article class="day anchor" role="button" tabindex="0" data-day="day3"><div class="day-top"><span class="day-no">Day 3</span><span class="date">Sun 27 Dec</span></div><h3>Glenorchy + Paradise</h3><p>Target the 13:30 half-day guided LOTR tour; proper lunch first, with Skyline Gondola retained as an optional clear-weather evening.</p><span class="tag">LOTR anchor + optional Skyline</span></article>
-        <article class="day anchor" role="button" tabindex="0" data-day="day4"><div class="day-top"><span class="day-no">Day 4</span><span class="date">Mon 28 Dec</span></div><h3>Queenstown → Te Anau</h3><p>Early transfer, 14:00 Glowworm Caves and 17:00 Ata Whenua; optional lakefront sunset, then protect sleep for Milford.</p><span class="tag">Glowworms + Fiordland film</span></article>
+        <article class="day anchor" role="button" tabindex="0" data-day="day4"><div class="day-top"><span class="day-no">Day 4</span><span class="date">Mon 28 Dec</span></div><h3>Queenstown → Te Anau</h3><p>Bird sanctuary, 14:00 Glowworm Caves and 17:00 Ata Whenua; optional Lions Park sunset, then protect sleep for Milford.</p><span class="tag">Glowworms + Fiordland film</span></article>
         <article class="day anchor" role="button" tabindex="0" data-day="day5"><div class="day-top"><span class="day-no">Day 5</span><span class="date">Tue 29 Dec</span></div><h3>Milford Sound</h3><p>236 km return with Eglinton and Mirror Lakes; nature cruise remains the fixed booking.</p><span class="tag">Fiordland anchor</span></article>
       </div>
       <p class="phase">Southern Alps to Cook Strait</p>
       <div class="days">
-        <article class="day" role="button" tabindex="0" data-day="day6"><div class="day-top"><span class="day-no">Day 6</span><span class="date">Wed 30 Dec</span></div><h3>Te Anau → Wānaka</h3><p>227 km / about 3 h 30; lunch/driver break, optional Cromwell and lakefront evening.</p><span class="tag">Scenic transfer</span></article>
+        <article class="day" role="button" tabindex="0" data-day="day6"><div class="day-top"><span class="day-no">Day 6</span><span class="date">Wed 30 Dec</span></div><h3>Te Anau → Wānaka</h3><p>Kingston, Crown Range and Cardrona; then the Wānaka Tree, drive-to lookout and optional Glendhu Bay.</p><span class="tag">Scenic transfer + exact stops</span></article>
         <article class="day" role="button" tabindex="0" data-day="day7"><div class="day-top"><span class="day-no">Day 7</span><span class="date">Thu 31 Dec</span></div><h3>Lindis + Clay Cliffs</h3><p>About 175 km to Twizel; Clay Cliffs remains conditional on rental gravel permission.</p><span class="tag">Flexible scenery</span></article>
         <article class="day anchor" role="button" tabindex="0" data-day="day8"><div class="day-top"><span class="day-no">Day 8</span><span class="date">Fri 1 Jan</span></div><h3>Aoraki → Tekapo</h3><p>Hooker Valley, Peter's Lookout and optional Tasman Glacier View using the long summer day.</p><span class="tag">Trail anchor</span></article>
         <article class="day anchor" role="button" tabindex="0" data-day="day9"><div class="day-top"><span class="day-no">Day 9</span><span class="date">Sat 2 Jan</span></div><h3>Edoras → Christchurch</h3><p>About 370 km with one authorised driver; Mount Sunday then a protected rest break before Christchurch.</p><span class="tag">LOTR anchor</span></article>
@@ -113,7 +113,7 @@
     function openDayCard(card){
       const day=card.dataset.day;
       document.querySelectorAll('.day[data-day]').forEach(item=>item.setAttribute('aria-current',String(item===card)));
-      const detailUrl='anz-middle-earth-route.html?v=20261214b&day='+encodeURIComponent(day);
+      const detailUrl='anz-middle-earth-route.html?v=20261214c&day='+encodeURIComponent(day);
       if(window.matchMedia('(max-width:720px)').matches){window.location.href=detailUrl;return}
       pendingDay=day;sendDayToMap();
       fullMapLink.href=detailUrl;

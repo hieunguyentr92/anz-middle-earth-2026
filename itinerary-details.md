@@ -5,6 +5,8 @@
 **Trip priorities:** Lord of the Rings locations, a hands-on trial flight, high-value scenery and trails, with driving days that remain credible.  
 **Parked alternative:** the earlier Sydney–Tasmania–New Zealand plan remains intact in `parked-tasmania-plan/`.
 
+**Navigation convention:** every name shown in backticks is the exact phrase to paste into Google Maps. Where a stop involves walking, the plan names the intended car park separately instead of using a vague town or lakefront pin.
+
 ## What is confirmed
 
 | Item | Status | Practical consequence |
@@ -130,16 +132,16 @@ Use a guided four-wheel-drive tour. The value is access, film-location interpret
 | Time | Plan |
 |---|---|
 | 07:30–08:15 | Breakfast, check-out and supplies for Milford. |
-| 08:15–10:45 | **Drive: Queenstown → Te Anau, about 171 km / allow 2 h 30 with one stop.** Search destination: `Te Anau Visitor Centre`. Use SH6/SH97/SH94. |
+| 08:15–10:45 | **Drive: Queenstown → Te Anau, about 171 km / allow 2 h 30 with one stop.** Navigate first to the booked accommodation. If luggage cannot be left yet, use [`Fiordland National Park Visitor Centre, 1 Lakefront Drive`](https://www.google.com/maps/search/?api=1&query=Fiordland+National+Park+Visitor+Centre%2C+1+Lakefront+Drive%2C+Te+Anau). Use SH6/SH97/SH94. |
 | 10:45–11:00 | Leave bags at the accommodation if the room is not ready. |
-| 11:00–11:45 | **Te Anau Bird Sanctuary / Punanga Manu o Te Ana**, short lakeside visit; look for takahē. Drive there to minimise walking. |
+| 11:00–11:45 | **[`Punanga Manu o Te Anau / Te Anau Bird Sanctuary`](https://www.google.com/maps/search/?api=1&query=Punanga+Manu+o+Te+Anau)**. Drive to the small entrance car park rather than beginning at the visitor centre; walk only around the aviaries and takahē enclosure, about 500–800 m at your own pace. Parking is limited in peak summer, so skip rather than forcing the group into the 20-minute lakeside approach walk. |
 | 12:00–13:00 | Proper lunch in Te Anau. |
-| 13:00–13:30 | Reach the RealNZ Visitor Centre at `85 Lakefront Drive`; park and complete the required check-in. |
+| 13:00–13:30 | Reach [`RealNZ Visitor Centre, 85 Lakefront Drive`](https://www.google.com/maps/search/?api=1&query=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau); park and complete the required check-in. RealNZ asks guests to arrive 30 minutes before departure. |
 | **14:00–16:30** | **TARGET — Te Anau Glowworm Caves. Book in advance.** Return lake cruise plus the guided cave and glowworm-grotto experience. The cave is not a long-distance walk, but it contains steps, wet surfaces and a low entrance requiring significant bending. |
-| **17:00–17:32** | **Ata Whenua – Shadowland at Fiordland Cinema.** Thirty-two-minute aerial film over remote Fiordland; the published 28 December schedule includes a 17:00 screening. Allow a few minutes to transfer from the RealNZ waterfront to `7 The Lane`. |
+| **17:00–17:32** | **Ata Whenua – Shadowland at [`Fiordland Cinema, 7 The Lane`](https://www.google.com/maps/search/?api=1&query=Fiordland+Cinema%2C+7+The+Lane%2C+Te+Anau).** Thirty-two-minute aerial film over remote Fiordland. Allow a few minutes to transfer from the RealNZ waterfront. |
 | 17:45–19:15 | Proper dinner, then fuel the car and prepare offline Milford Road navigation. |
-| **20:45–21:50 · optional** | Easy lakefront sunset outing if the sky is clear; sunset is around 21:40. This is the best low-effort evening activity and needs no booking. |
-| **After about 23:00 · optional** | Stargaze only if the sky is clear and everyone is still awake. Summer twilight lasts late, so earlier is not genuinely dark. Do not sacrifice sleep before the Milford Road drive. |
+| **20:50–21:50 · optional** | **Exact sunset stop: [`Te Anau Lions Park, 15 Mokonui Street`](https://www.google.com/maps/search/?api=1&query=Te+Anau+Lions+Park%2C+15+Mokonui+Street%2C+Te+Anau).** Park beside the playground, cross to the lake edge and choose any short section of the flat waterfront path. This is a 0–800 m choose-your-own-distance outing, not a required lakefront hike; sunset is around 21:40. |
+| **After about 23:00 · optional** | Stargaze only if the sky is clear and everyone is still awake. For a darker, car-accessible spot search [`Te Anau Boat Harbour, 177 Te Anau Terrace`](https://www.google.com/maps/search/?api=1&query=Te+Anau+Boat+Harbour%2C+177+Te+Anau+Terrace%2C+Te+Anau). Summer twilight lasts late, so earlier is not genuinely dark. Do not sacrifice sleep before Milford Road. |
 
 **Driving:** about 171 km / 2 h 30.  
 **Overnight:** Te Anau.  
@@ -169,18 +171,24 @@ This is the longest sightseeing day but the road itself is one of the trip's maj
 
 | Time | Plan |
 |---|---|
-| 09:00–10:00 | Breakfast and check-out. |
-| 10:00–11:45 | **Drive: Te Anau → Kingston, about 122 km / 1 h 40–1 h 50.** Stop for a proper rest and lake view; there is no second driver before Wellington. |
-| 11:45–13:15 | Continue to Frankton/Cromwell; about 100 km / 1 h 20. Use a proper lunch stop. |
-| 13:15–14:00 | Optional **Cromwell Heritage Precinct** walk if the group wants a break; otherwise continue. |
-| 14:00–15:00 | **Cromwell → Wānaka, about 55 km / 50–60 min.** |
-| 15:00–16:00 | Check in and rest. |
-| 16:00–18:00 | Wānaka lakefront, That Wānaka Tree and town centre, roughly 3 km flat return. |
-| 18:00 onward | Dinner in Wānaka. |
+| 08:45–09:30 | Breakfast, check-out and obtain lunch/snacks if needed. |
+| 09:30–11:15 | **Te Anau → [`Kingston Flyer Station`](https://www.google.com/maps/search/?api=1&query=Kingston+Flyer+Station%2C+New+Zealand), about 120 km / allow 1 h 45.** Use the station/lakefront area for a 20-minute toilet, photo and driver break. |
+| 11:35–12:25 | **Kingston → Frankton, about 48 km / 45–50 min.** |
+| 12:25–13:20 | Proper sit-down lunch in Frankton. This is the main driver rest, not food eaten while moving. |
+| 13:20–14:00 | **Frankton → [`Crown Range Summit`](https://www.google.com/maps/search/?api=1&query=Crown+Range+Summit%2C+New+Zealand).** Stop only in the signed lookout parking area for 10–15 minutes; the road is sealed but steep and winding. |
+| 14:00–14:35 | **Crown Range Summit → [`Cardrona Hotel`](https://www.google.com/maps/search/?api=1&query=Cardrona+Hotel%2C+New+Zealand).** Optional 15–20-minute historic-hotel/photo stop; continue immediately if the group wants more Wānaka time. |
+| 14:55–15:25 | **Cardrona → Wānaka accommodation.** Check in and take a short reset. |
+| 16:00–16:40 | **Iconic low-walking stop:** park at [`Wānaka Marina Car Park`](https://www.google.com/maps/search/?api=1&query=Wanaka+Marina+Car+Park), then follow the lake edge 3–5 minutes to [`#ThatWanakaTree`](https://www.google.com/maps/search/?api=1&query=That+Wanaka+Tree). Return the same way; no 3 km lakefront walk is required. |
+| 16:50–17:20 | Drive to [`Wānaka War Memorial and Lookout`](https://www.google.com/maps/search/?api=1&query=Wanaka+War+Memorial+and+Lookout) for an elevated town-and-lake view with only a short walk from the car. |
+| 16:00–17:15 · wet-weather replacement | Instead of the tree and lookout, use [`Puzzling World, 188 Wānaka–Luggate Highway`](https://www.google.com/maps/search/?api=1&query=Puzzling+World%2C+188+Wanaka-Luggate+Highway). Reach it by about 16:15 because last admission is 16:30. It is mostly indoor, low-walking and does not require advance booking. |
+| 17:30–18:30 · optional | **Low-walking scenery:** drive the sealed lakeshore road to [`Glendhu Bay`](https://www.google.com/maps/search/?api=1&query=Glendhu+Bay%2C+Wanaka) and back, stopping only at legal signed pull-offs. Skip if the group is hungry or arrival ran late. |
+| 18:30 onward | Proper dinner in central Wānaka. The waterfront after dinner is optional, not another assigned walk. |
 
-**Driving:** about 227 km / 3 h 15–3 h 40.  
+**Driving:** about 230 km / roughly 3 h 30 of wheel time, plus the Kingston, lunch, Crown Range and Cardrona stops.
 **Overnight:** Wānaka.  
-**First cut:** Cromwell precinct; **second cut:** extended lakefront walk.
+**Why Wānaka is here:** it is more than a sleep stop: Crown Range/Cardrona, the famous tree, a drive-to lookout and Glendhu Bay give the group the landscape without forcing a major hike.
+**Weather/road fallback:** if Crown Range is unsafe or closed, use SH6 through Cromwell; this adds roughly 45–60 minutes and removes Crown Range/Cardrona.
+**First cut:** Glendhu Bay; **second cut:** Cardrona Hotel. Preserve the proper lunch and driver breaks.
 
 ## Day 7 — Thursday 31 December: Wānaka → Lindis Pass → Clay Cliffs → Twizel
 
@@ -188,7 +196,8 @@ The day preserves scenery without committing the group to Roys Peak.
 
 | Time | Plan |
 |---|---|
-| 09:00–10:00 | Breakfast and check-out. |
+| 07:15–08:55 · optional solo | **Mount Iron Track** for Howard only if weather and legs are good: park at the signed [`Mount Iron Track Car Park`](https://www.google.com/maps/search/?api=1&query=Mount+Iron+Track+Car+Park%2C+Wanaka). The official circuit is 4.5 km / about 1.5 hours and steep in places. Your friend can sleep; return to the accommodation before breakfast and check-out. |
+| 09:00–10:00 | Breakfast and check-out. If the solo walk happened, keep this hour calm. |
 | 10:00–11:45 | **Drive: Wānaka → Lindis Pass Viewpoint, about 103 km / 1 h 25–1 h 40.** Use the signed lookout, 15–25 minutes. |
 | 12:10–13:00 | Lunch in Omarama. |
 | 13:00–13:30 | **Drive to Clay Cliffs access, about 18 km / 25–30 min.** Confirm the private-road access/payment method and rental gravel permission before entering. |
