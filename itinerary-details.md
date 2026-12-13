@@ -129,18 +129,22 @@ Use a guided four-wheel-drive tour. The value is access, film-location interpret
 
 | Time | Plan |
 |---|---|
-| 09:00–10:00 | Breakfast, check-out and supplies for Milford. |
-| 10:00–12:30 | **Drive: Queenstown → Te Anau, about 171 km / allow 2 h 30 with one stop.** Search destination: `Te Anau Visitor Centre`. Use SH6/SH97/SH94. |
-| 12:30–13:30 | Lunch in Te Anau. |
-| 13:30–14:00 | Check in or leave bags if the room is not ready. |
-| 14:00–15:00 | **Te Anau Bird Sanctuary / Punanga Manu o Te Ana**, short lakeside visit; look for takahē. |
-| 15:00–17:00 | Choose one: easy lakefront walk, rest, or the Te Anau Glowworm Caves if the group wants another paid attraction and a suitable departure remains. |
-| 17:00–18:00 | Buy water, breakfast and cruise-day snacks; confirm the Milford road and cruise check-in. |
-| 18:00 onward | Proper dinner and an early-ish night. |
+| 07:30–08:15 | Breakfast, check-out and supplies for Milford. |
+| 08:15–10:45 | **Drive: Queenstown → Te Anau, about 171 km / allow 2 h 30 with one stop.** Search destination: `Te Anau Visitor Centre`. Use SH6/SH97/SH94. |
+| 10:45–11:00 | Leave bags at the accommodation if the room is not ready. |
+| 11:00–11:45 | **Te Anau Bird Sanctuary / Punanga Manu o Te Ana**, short lakeside visit; look for takahē. Drive there to minimise walking. |
+| 12:00–13:00 | Proper lunch in Te Anau. |
+| 13:00–13:30 | Reach the RealNZ Visitor Centre at `85 Lakefront Drive`; park and complete the required check-in. |
+| **14:00–16:30** | **TARGET — Te Anau Glowworm Caves. Book in advance.** Return lake cruise plus the guided cave and glowworm-grotto experience. The cave is not a long-distance walk, but it contains steps, wet surfaces and a low entrance requiring significant bending. |
+| **17:00–17:32** | **Ata Whenua – Shadowland at Fiordland Cinema.** Thirty-two-minute aerial film over remote Fiordland; the published 28 December schedule includes a 17:00 screening. Allow a few minutes to transfer from the RealNZ waterfront to `7 The Lane`. |
+| 17:45–19:15 | Proper dinner, then fuel the car and prepare offline Milford Road navigation. |
+| **20:45–21:50 · optional** | Easy lakefront sunset outing if the sky is clear; sunset is around 21:40. This is the best low-effort evening activity and needs no booking. |
+| **After about 23:00 · optional** | Stargaze only if the sky is clear and everyone is still awake. Summer twilight lasts late, so earlier is not genuinely dark. Do not sacrifice sleep before the Milford Road drive. |
 
 **Driving:** about 171 km / 2 h 30.  
 **Overnight:** Te Anau.  
-**Must-do:** position for Milford; other stops are flexible.
+**Must-do:** position for Milford, Glowworm Caves and Ata Whenua.  
+**First cut:** late stargazing; **second cut:** sunset outing. Preserve sleep and Milford readiness.
 
 ## Day 5 — Tuesday 29 December: Milford Road + Milford Sound cruise
 
