@@ -174,7 +174,7 @@ This is the longest sightseeing day but the road itself is one of the trip's maj
 | 08:45–09:30 | Breakfast, check-out and obtain lunch/snacks if needed. |
 | 09:30–11:15 | **Te Anau → [`Kingston Flyer Station`](https://www.google.com/maps/search/?api=1&query=Kingston+Flyer+Station%2C+New+Zealand), about 120 km / allow 1 h 45.** Use the station/lakefront area for a 20-minute toilet, photo and driver break. |
 | 11:35–12:25 | **Kingston → Frankton, about 48 km / 45–50 min.** |
-| 12:25–13:20 | Proper sit-down lunch in Frankton. This is the main driver rest, not food eaten while moving. |
+| 12:25–13:20 | Proper sit-down lunch at [`Remarkables Park Town Centre`](https://www.google.com/maps/search/?api=1&query=Remarkables+Park+Town+Centre%2C+Frankton). It gives you easy parking, toilets and several food choices. This is the main driver rest, not food eaten while moving. |
 | 13:20–14:00 | **Frankton → [`Crown Range Summit`](https://www.google.com/maps/search/?api=1&query=Crown+Range+Summit%2C+New+Zealand).** Stop only in the signed lookout parking area for 10–15 minutes; the road is sealed but steep and winding. |
 | 14:00–14:35 | **Crown Range Summit → [`Cardrona Hotel`](https://www.google.com/maps/search/?api=1&query=Cardrona+Hotel%2C+New+Zealand).** Optional 15–20-minute historic-hotel/photo stop; continue immediately if the group wants more Wānaka time. |
 | 14:55–15:25 | **Cardrona → Wānaka accommodation.** Check in and take a short reset. |
