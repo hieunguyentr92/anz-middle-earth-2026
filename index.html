@@ -8,7 +8,7 @@
   <script>
     if(window.self!==window.top){
       const embeddedDay=new URLSearchParams(window.location.search).get('day');
-      window.location.replace('anz-middle-earth-route.html?v=20261214d'+(embeddedDay?'&day='+encodeURIComponent(embeddedDay):''));
+      window.location.replace('anz-middle-earth-route.html?v=20261214e'+(embeddedDay?'&day='+encodeURIComponent(embeddedDay):''));
     }
   </script>
   <style>
@@ -56,8 +56,8 @@
     </div>
     <div class="map-shell wrap">
       <div class="map-top"><h2>Route map + far-south comparison</h2><p>Use the three active-trip views or Far-south compare. Switch between a familiar street map and satellite imagery; driving lines follow roads when the live router is available.</p></div>
-      <iframe class="route-frame" id="route-map" src="anz-middle-earth-route.html?v=20261214d" title="Interactive Queenstown to Auckland route map" loading="eager"></iframe>
-      <div class="map-bottom"><span>Day 4 and Day 6 now include their exact local stops. Blue dots are active; yellow dots are optional or weather fallbacks. Tap a dot to zoom in and open its Google Maps destination.</span><a id="full-map-link" href="anz-middle-earth-route.html?v=20261214d">Open map full-screen</a></div>
+      <iframe class="route-frame" id="route-map" src="anz-middle-earth-route.html?v=20261214e" title="Interactive Queenstown to Auckland route map" loading="eager"></iframe>
+      <div class="map-bottom"><span>Exact stops are mapped. Blue dots are active; yellow dots are optional breaks or weather fallbacks—including Five Rivers on 28 December and Knobs Flat on the Milford return. Tap a dot to zoom in and open its Google Maps destination.</span><a id="full-map-link" href="anz-middle-earth-route.html?v=20261214e">Open map full-screen</a></div>
     </div>
     <section class="wrap" id="day-by-day">
       <div class="section-head"><h2>Day by day</h2><p>The active plan begins in Queenstown, takes the same confirmed Omega hybrid across Cook Strait, and finishes at an Auckland Airport hotel before NZ105.</p></div>
@@ -113,7 +113,7 @@
     function openDayCard(card){
       const day=card.dataset.day;
       document.querySelectorAll('.day[data-day]').forEach(item=>item.setAttribute('aria-current',String(item===card)));
-      const detailUrl='anz-middle-earth-route.html?v=20261214d&day='+encodeURIComponent(day);
+      const detailUrl='anz-middle-earth-route.html?v=20261214e&day='+encodeURIComponent(day);
       if(window.matchMedia('(max-width:720px)').matches){window.location.href=detailUrl;return}
       pendingDay=day;sendDayToMap();
       fullMapLink.href=detailUrl;

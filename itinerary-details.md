@@ -132,7 +132,9 @@ Use a guided four-wheel-drive tour. The value is access, film-location interpret
 | Time | Plan |
 |---|---|
 | 07:30–08:15 | Breakfast, check-out and supplies for Milford. |
-| 08:15–10:45 | **Drive: Queenstown → Te Anau, about 171 km / allow 2 h 30 with one stop.** Navigate first to the booked accommodation. If luggage cannot be left yet, use [`Fiordland National Park Visitor Centre, 1 Lakefront Drive`](https://www.google.com/maps/search/?api=1&query=Fiordland+National+Park+Visitor+Centre%2C+1+Lakefront+Drive%2C+Te+Anau). Use SH6/SH97/SH94. |
+| 08:15–09:35 | **Queenstown → [`Five Rivers Café`](https://www.google.com/maps/search/?api=1&query=Five+Rivers+Cafe%2C+Southland%2C+New+Zealand), about 100 km / allow 1 h 20.** It lies directly beside the active SH6/SH97 route, so this is not a sightseeing detour. |
+| **09:35–09:55 · optional** | **Recommended single break: Five Rivers Café.** Use it for toilets, coffee and a 15–20-minute driver stretch. If everyone is comfortable and the café is closed or crowded, simply continue—the stop is useful rather than compulsory. |
+| 09:55–10:45 | **Five Rivers → Te Anau, about 70 km / allow 50–60 min.** Navigate first to the booked accommodation. If luggage cannot be left yet, use [`Fiordland National Park Visitor Centre, 1 Lakefront Drive`](https://www.google.com/maps/search/?api=1&query=Fiordland+National+Park+Visitor+Centre%2C+1+Lakefront+Drive%2C+Te+Anau). Use SH97/SH94. |
 | 10:45–11:00 | Leave bags at the accommodation if the room is not ready. |
 | 11:00–11:45 | **[`Punanga Manu o Te Anau / Te Anau Bird Sanctuary`](https://www.google.com/maps/search/?api=1&query=Punanga+Manu+o+Te+Anau)**. Drive to the small entrance car park rather than beginning at the visitor centre; walk only around the aviaries and takahē enclosure, about 500–800 m at your own pace. Parking is limited in peak summer, so skip rather than forcing the group into the 20-minute lakeside approach walk. |
 | 12:00–13:00 | Proper lunch in Te Anau. |
@@ -159,7 +161,10 @@ This is the longest sightseeing day but the road itself is one of the trip's maj
 | 10:45–11:30 | Homer Tunnel/Chasm-area stop only where officially open and signed; continue if parking is chaotic. |
 | 11:30–12:15 | Arrive, park, walk to the terminal and check in. |
 | About 12:45–15:00 | **Milford Sound cruise.** Choose a nature-focused cruise of roughly two hours rather than the shortest harbour loop. |
-| 15:00–18:30 | Return to Te Anau. The primary renter is the sole driver: take a proper rest before leaving Milford and another short break on SH94 if needed. Use a missed morning stop only if fully alert; otherwise drive directly to Te Anau. |
+| 15:00–15:20 | **Driver reset before departure.** Use the Milford terminal toilets, drink water and eat a small snack before starting the return drive. |
+| 15:20–16:40 | **Milford → [`Knobs Flat amenity centre and toilets`](https://www.google.com/maps/search/?api=1&query=Knobs+Flat+amenity+centre+and+toilets%2C+Te+Anau+Milford+Highway), about 65 km / allow 1 h 20.** This is directly on SH94 and has public toilets. |
+| **16:40–16:55 · optional** | **Recommended return break: Knobs Flat.** Stop for 10–15 minutes if the sole driver needs a reset; skip it and continue only if fully alert. Do not turn a missed morning viewpoint into a compulsory return stop. |
+| 16:55–18:30 | **Knobs Flat → Te Anau, about 65 km / allow up to 1 h 35.** The bare drive is normally shorter; the extra margin covers summer traffic and a cautious pace. |
 | 18:30 onward | Dinner in Te Anau. |
 
 **Driving:** about 236 km / allow 5 h 30 including scenic stops.  
