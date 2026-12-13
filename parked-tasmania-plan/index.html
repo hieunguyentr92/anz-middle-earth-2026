@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="High-level map and route for a Sydney, Tasmania and New Zealand holiday from 25 December 2026 to 9 January 2027.">
+  <title>ANZ: Journey to Middle-earth — route overview</title>
+  <style>
+    :root {
+      --ink: #102b2b;
+      --muted: #5b6d69;
+      --paper: #f7f3ea;
+      --surface: #fffdf8;
+      --line: #d8d7ca;
+      --green: #075f56;
+      --green-2: #0d8073;
+      --orange: #e66d37;
+      --blue: #397ea2;
+      --gold: #d7a932;
+      --shadow: 0 16px 42px rgba(31, 52, 49, .11);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 82% 3%, rgba(215,169,50,.15), transparent 25rem),
+        linear-gradient(180deg, #eaf4f0 0, var(--paper) 31rem);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.5;
+    }
+    a { color: inherit; }
+    button { font: inherit; }
+
+    .wrap { width: min(1180px, calc(100% - 32px)); margin: 0 auto; }
+    .hero { padding: 54px 0 32px; }
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--orange);
+      font-size: .78rem;
+      font-weight: 850;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    h1 {
+      max-width: 900px;
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.55rem, 7vw, 5.5rem);
+      font-weight: 500;
+      letter-spacing: -.055em;
+      line-height: .96;
+    }
+    .hero-copy {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 28px;
+      align-items: end;
+      margin-top: 26px;
+    }
+    .lede { max-width: 690px; margin: 0; color: var(--muted); font-size: 1.08rem; }
+    .detail-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 46px;
+      padding: 0 18px;
+      border-radius: 999px;
+      color: white;
+      background: var(--green);
+      font-size: .9rem;
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 0 8px 22px rgba(7,95,86,.22);
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1px;
+      overflow: hidden;
+      margin: 10px auto 28px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--line);
+      box-shadow: var(--shadow);
+    }
+    .stat { padding: 18px 20px; background: var(--surface); }
+    .stat strong { display: block; font-family: Georgia, serif; font-size: 1.65rem; font-weight: 500; }
+    .stat span { color: var(--muted); font-size: .78rem; font-weight: 750; letter-spacing: .04em; text-transform: uppercase; }
+
+    .map-shell {
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+    .map-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 14px;
+      align-items: center;
+      padding: 16px 18px;
+      border-bottom: 1px solid var(--line);
+    }
+    .map-top h2 { margin: 0; font-family: Georgia, serif; font-size: 1.35rem; font-weight: 500; }
+    .map-top p { max-width: 560px; margin: 0; color: var(--muted); font-size: .82rem; }
+    .route-frame {
+      display: block;
+      width: 100%;
+      height: min(860px, 82vh);
+      min-height: 620px;
+      border: 0;
+      background: #f4f7f4;
+    }
+    .map-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 18px;
+      color: var(--muted);
+      background: #fff;
+      font-size: .78rem;
+    }
+
+    section { padding: 52px 0; }
+    .section-head {
+      display: grid;
+      grid-template-columns: 1fr minmax(260px, 460px);
+      gap: 28px;
+      align-items: end;
+      margin-bottom: 22px;
+    }
+    .section-head h2 { margin: 0; font-family: Georgia, serif; font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 500; letter-spacing: -.035em; }
+    .section-head p { margin: 0; color: var(--muted); }
+
+    .journey { position: relative; }
+    .phase { margin: 28px 0 12px; color: var(--green); font-size: .78rem; font-weight: 900; letter-spacing: .13em; text-transform: uppercase; }
+    .days { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .day {
+      min-height: 186px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: rgba(255,253,248,.9);
+    }
+    .day-top { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+    .day-no { color: var(--orange); font-size: .75rem; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; }
+    .date { color: var(--muted); font-size: .72rem; font-weight: 700; }
+    .day h3 { margin: 22px 0 7px; font-family: Georgia, serif; font-size: 1.22rem; font-weight: 500; line-height: 1.15; }
+    .day p { margin: 0; color: var(--muted); font-size: .86rem; }
+    .day.anchor { border-color: rgba(230,109,55,.55); background: #fff8ef; }
+    .tag {
+      display: inline-flex;
+      margin-top: 13px;
+      border-radius: 999px;
+      padding: 4px 8px;
+      color: var(--green);
+      background: #e1f0eb;
+      font-size: .67rem;
+      font-weight: 850;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+    }
+    .anchor .tag { color: #8e3512; background: #fee5d5; }
+
+    .priorities { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .priority {
+      display: grid;
+      grid-template-columns: 48px 1fr;
+      gap: 14px;
+      padding: 20px;
+      border-radius: 18px;
+      color: white;
+      background: var(--green);
+    }
+    .priority:nth-child(2) { background: var(--orange); }
+    .priority:nth-child(3) { color: var(--ink); background: #dcece7; }
+    .priority:nth-child(4) { color: var(--ink); background: #f1dfaf; }
+    .icon { font-size: 2rem; line-height: 1; }
+    .priority h3 { margin: 0 0 4px; font-family: Georgia, serif; font-size: 1.2rem; font-weight: 500; }
+    .priority p { margin: 0; font-size: .84rem; opacity: .86; }
+
+    .checks {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      overflow: hidden;
+      border-radius: 22px;
+      color: white;
+      background: var(--ink);
+      box-shadow: var(--shadow);
+    }
+    .checks > div { padding: 30px; }
+    .checks .warning { color: var(--ink); background: var(--gold); }
+    .checks h2 { margin: 0 0 14px; font-family: Georgia, serif; font-size: 2rem; font-weight: 500; }
+    .checks ul { margin: 0; padding-left: 20px; }
+    .checks li + li { margin-top: 9px; }
+
+    footer { padding: 26px 0 48px; color: var(--muted); font-size: .78rem; }
+    footer .wrap { display: flex; justify-content: space-between; gap: 20px; border-top: 1px solid var(--line); padding-top: 18px; }
+
+    @media (max-width: 900px) {
+      .hero-copy, .section-head { grid-template-columns: 1fr; align-items: start; }
+      .stats { grid-template-columns: 1fr 1fr; }
+      .days { grid-template-columns: 1fr 1fr; }
+      .route-frame { height: 760px; min-height: 560px; }
+    }
+    @media (max-width: 580px) {
+      .wrap { width: min(100% - 20px, 1180px); }
+      .hero { padding-top: 36px; }
+      .stats, .days, .priorities, .checks { grid-template-columns: 1fr; }
+      .map-top { align-items: flex-start; }
+      .route-frame { height: 680px; min-height: 500px; }
+      .checks > div { padding: 24px; }
+      footer .wrap { flex-direction: column; }
+    }
+    @media print {
+      body { background: white; }
+      .detail-link { display: none !important; }
+      .wrap { width: 100%; }
+      .route-frame { height: 680px; }
+      .map-shell, .stats { box-shadow: none; }
+      .day { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero wrap">
+    <p class="eyebrow">25 Dec 2026 → 9 Jan 2027 · 16 days</p>
+    <h1>ANZ: Journey to<br>Middle-earth</h1>
+    <div class="hero-copy">
+      <p class="lede">A point-to-point holiday from Sydney through Tasmania and both islands of New Zealand—built around Middle-earth, a hands-on flight in Rotorua, and a safe return connection in Sydney.</p>
+      <a class="detail-link" href="details.html">Read detailed itinerary →</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="stats wrap" aria-label="Trip summary">
+      <div class="stat"><strong>16</strong><span>calendar days</span></div>
+      <div class="stat"><strong>3</strong><span>flight hops</span></div>
+      <div class="stat"><strong>1</strong><span>vehicle ferry</span></div>
+      <div class="stat"><strong>2</strong><span>rental cars</span></div>
+    </div>
+
+    <div class="map-shell wrap">
+      <div class="map-top">
+        <h2>Full ANZ route</h2>
+        <p>The original equal-area map is now extended from Sydney through Tasmania and New Zealand, then back to Sydney. Flights, drives and the Cook Strait ferry use distinct route styles.</p>
+      </div>
+      <iframe class="route-frame" src="anz-middle-earth-route.html" title="Interactive Australia, Tasmania and New Zealand route map" loading="eager"></iframe>
+      <div class="map-bottom">
+        <span>Select any marker for its planning note; scroll or pinch to zoom, reveal more stop names, then drag to pan.</span>
+        <a href="anz-middle-earth-route.html">Open the map full-screen →</a>
+      </div>
+    </div>
+
+    <section class="wrap journey" id="journey">
+      <div class="section-head">
+        <h2>Day by day</h2>
+        <p>Every card names the day's anchor and travel load; the detail page gives the exact access point, walking sequence, kilometres and timed cut rule. Flexible days use the long summer evening.</p>
+      </div>
+
+      <p class="phase">Part 1 · Sydney arrival</p>
+      <div class="days">
+        <article class="day"><div class="day-top"><span class="day-no">Day 1</span><span class="date">Fri 25 Dec</span></div><h3>Sydney</h3><p>Use the free 15-minute T1 pick-up, reset in Punchbowl, then drive to a signed unticketed Glebe/Forest Lodge bay for the 2 km USyd loop.</p><span class="tag">Car + campus</span></article>
+      </div>
+
+      <p class="phase">Part 2 · Tasmania</p>
+      <div class="days">
+        <article class="day anchor"><div class="day-top"><span class="day-no">Day 2</span><span class="date">Sat 26 Dec</span></div><h3>Launceston → Cradle</h3><p>176 km core drive; Cataract Gorge, Sheffield, drive-up Lake Cethana, two short Cradle walks and Devils feeding. Clear-weather sunset drive is optional.</p><span class="tag">Wildlife anchor</span></article>
+        <article class="day anchor"><div class="day-top"><span class="day-no">Day 3</span><span class="date">Sun 27 Dec</span></div><h3>Cradle → Hobart</h3><p>348 km / 6 h 20 drive; 6 km clockwise Dove Lake, target 14:00 Marakoopa glow-worm tour, then Oatlands.</p><span class="tag">Mountain + cave</span></article>
+        <article class="day anchor"><div class="day-top"><span class="day-no">Day 4</span><span class="date">Mon 28 Dec</span></div><h3>Tasman Peninsula</h3><p>236 km loop; three coastal geology stops, focused Port Arthur, Remarkable Cave, Richmond Bridge and St John's.</p><span class="tag">Coast + history</span></article>
+        <article class="day"><div class="day-top"><span class="day-no">Day 5</span><span class="date">Tue 29 Dec</span></div><h3>Hobart → Auckland</h3><p>Drive-up Mount Nelson panorama before HBA, then target seasonal nonstop; confirm the 29 Dec flight before booking around it.</p><span class="tag">Critical flight</span></article>
+      </div>
+
+      <p class="phase">Part 3 · North Island</p>
+      <div class="days">
+        <article class="day anchor"><div class="day-top"><span class="day-no">Day 6</span><span class="date">Wed 30 Dec</span></div><h3>Hobbiton → Rotorua</h3><p>257 km drive; 2.5-hour preserved-set route, 2 km Redwoods loop and 1.5 km Kuirau geothermal boardwalk.</p><span class="tag">LOTR anchor</span></article>
+        <article class="day anchor"><div class="day-top"><span class="day-no">Day 7</span><span class="date">Thu 31 Dec</span></div><h3>Fly → Mordor</h3><p>241 km drive; target 10:00 trial flight, noon Aratiatia release, Huka, Tawhai Falls and Bruce Road volcanic views.</p><span class="tag">Flying anchor</span></article>
+        <article class="day"><div class="day-top"><span class="day-no">Day 8</span><span class="date">Fri 1 Jan</span></div><h3>Tongariro → Wellington</h3><p>397 km / 6 h 25 drive; 6 km Taranaki Falls, 450 m Rivendell route and 1.5 km Mount Victoria film woods.</p><span class="tag">Three LOTR landscapes</span></article>
+        <article class="day anchor"><div class="day-top"><span class="day-no">Day 9</span><span class="date">Sat 2 Jan</span></div><h3>Wētā → Cook Strait</h3><p>90-minute Wētā tour, target 13:30 ferry, then 157 km to Kaikōura only if the ship and driver are on time.</p><span class="tag">Ferry anchor</span></article>
+      </div>
+
+      <p class="phase">Part 4 · South Island</p>
+      <div class="days">
+        <article class="day"><div class="day-top"><span class="day-no">Day 10</span><span class="date">Sun 3 Jan</span></div><h3>Kaikōura → Christchurch</h3><p>188 km drive; 3 km Point Kean clifftop out-and-back, real recovery time, then a 5 km central city loop.</p><span class="tag">Buffer day</span></article>
+        <article class="day anchor"><div class="day-top"><span class="day-no">Day 11</span><span class="date">Mon 4 Jan</span></div><h3>Edoras → Tekapo</h3><p>362 km / 6 h 30 drive; 3 km Mount Sunday climb, then direct via Mount Somers/Geraldine/Fairlie.</p><span class="tag">Hardest road day</span></article>
+        <article class="day"><div class="day-top"><span class="day-no">Day 12</span><span class="date">Tue 5 Jan</span></div><h3>Pukaki → Aoraki</h3><p>185 km drive; Peter's Lookout, 10 km Hooker Valley and 1.3 km Tasman Glacier View before Twizel.</p><span class="tag">Full alpine day</span></article>
+        <article class="day"><div class="day-top"><span class="day-no">Day 13</span><span class="date">Wed 6 Jan</span></div><h3>Clay Cliffs → Wānaka</h3><p>168 km drive; 2 km inside Clay Cliffs, signed Lindis lookout and a 3 km Wānaka lakefront route.</p><span class="tag">High-return detour</span></article>
+        <article class="day"><div class="day-top"><span class="day-no">Day 14</span><span class="date">Thu 7 Jan</span></div><h3>Arrowtown → Queenstown</h3><p>134 km drive; Arrow River, Kawarau gorge, a 1.6 km Ithilien route at Twelve Mile Delta and the Gardens loop.</p><span class="tag">LOTR scenery</span></article>
+        <article class="day anchor"><div class="day-top"><span class="day-no">Day 15</span><span class="date">Fri 8 Jan</span></div><h3>Deer Park → Glenorchy</h3><p>Five-kilometre self-drive, target 13:30 four-hour-15-minute guided LOTR tour, then final lake evening.</p><span class="tag">LOTR finale</span></article>
+        <article class="day"><div class="day-top"><span class="day-no">Day 16</span><span class="date">Sat 9 Jan</span></div><h3>Queenstown → Sydney</h3><p>8 km to ZQN; target flight arriving about 15:05 for Australian entry and separate-ticket 20:05 Scoot.</p><span class="tag">Protect connection</span></article>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="section-head">
+        <h2>What earns its place</h2>
+        <p>The plan favours experiences that are unique to this route. Anything generic, exhausting or easy to substitute stays optional.</p>
+      </div>
+      <div class="priorities">
+        <article class="priority"><div class="icon" aria-hidden="true">🧙</div><div><h3>Middle-earth</h3><p>Hobbiton, Mordor, Rivendell, Wētā, Edoras, Arrow River, Deer Park and Glenorchy form the route's narrative spine.</p></div></article>
+        <article class="priority"><div class="icon" aria-hidden="true">✈</div><div><h3>Hands on the controls</h3><p>Rotorua's trial flight replaces the unreliable Christmas Day Bankstown idea and gets a weather buffer.</p></div></article>
+        <article class="priority"><div class="icon" aria-hidden="true">◉</div><div><h3>Drive-to scenery</h3><p>Tasman Peninsula, Huka Falls, Peter's Lookout, Clay Cliffs and Deer Park add variety without consuming another day.</p></div></article>
+        <article class="priority"><div class="icon" aria-hidden="true">⌁</div><div><h3>Real buffers</h3><p>Christchurch reset time, a ferry contingency and the earlier Sydney arrival keep the ambitious route credible.</p></div></article>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="checks">
+        <div>
+          <h2>Book in this order</h2>
+          <ul>
+            <li>Visa and re-entry eligibility.</li>
+            <li>Critical flights, especially HBA–AKL and ZQN–SYD.</li>
+            <li>Interisland rental approval plus vehicle ferry.</li>
+            <li>Hobbiton, Rotorua flight, Wētā, Deer Park and Glenorchy.</li>
+            <li>Constrained holiday accommodation.</li>
+          </ul>
+        </div>
+        <div class="warning">
+          <h2>One hard rule</h2>
+          <p>Do not choose the Queenstown flight arriving Sydney at 18:10 for an independently ticketed 20:05 Scoot departure. The target is the service arriving around 15:05.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>Working plan · version 12 September 2026</span>
+      <span>Roads, schedules, prices and holiday openings must be reconfirmed.</span>
+    </div>
+  </footer>
+
+</body>
+</html>

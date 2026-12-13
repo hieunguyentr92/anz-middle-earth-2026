@@ -1,0 +1,2027 @@
+<!doctype html>
+<html lang="en" data-visualize-standalone>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src 'unsafe-inline' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Anz Middle Earth Route</title>
+<style>:root{color-scheme:light dark;background:light-dark(rgb(255 255 255), rgb(24 24 24))}html,body{margin:0}body{box-sizing:border-box;padding:1rem;background:inherit}iframe{display:block;width:100%;height:calc(100vh - 2rem);margin:0 auto;border:0}</style>
+</head>
+<body>
+<iframe sandbox="allow-scripts" referrerpolicy="no-referrer" title="Anz Middle Earth Route" srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot; data-visualize-standalone&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;meta name=&quot;referrer&quot; content=&quot;no-referrer&quot;&gt;
+&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#39;none&#39;; script-src &#39;unsafe-inline&#39; &#39;unsafe-eval&#39; &#39;wasm-unsafe-eval&#39; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src &#39;unsafe-inline&#39; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src &#39;none&#39;; object-src &#39;none&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;&quot;&gt;
+&lt;title&gt;Anz Middle Earth Route&lt;/title&gt;
+&lt;style&gt;:root {
+  color-scheme: light dark;
+  background-color: var(
+    --background,
+    var(--color-background-primary, light-dark(rgb(255 255 255), rgb(24 24 24)))
+  ) !important;
+
+  /* Agent-facing contract; keep in sync with SKILL.md. */
+  --background: var(
+    --color-background-primary,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --card: color-mix(in oklab, var(--foreground) 5%, var(--background));
+  --card-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --popover: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255), rgb(45 45 45))
+  );
+  --popover-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --primary: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --primary-foreground: var(
+    --color-text-inverse,
+    light-dark(rgb(255 255 255), rgb(13 13 13))
+  );
+  --secondary: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255 / 96%), rgb(54 54 54 / 96%))
+  );
+  --secondary-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --muted: color-mix(in srgb, var(--foreground) 10%, transparent);
+  --muted-foreground: var(
+    --color-text-secondary,
+    light-dark(rgb(26 28 31 / 49.4%), rgb(255 255 255 / 49.8%))
+  );
+  --accent: var(
+    --color-background-info,
+    light-dark(rgb(229 242 255), rgb(13 39 63))
+  );
+  --accent-foreground: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --destructive: var(
+    --color-text-warning,
+    light-dark(rgb(226 85 7), rgb(255 133 73))
+  );
+  --border: var(
+    --color-border-secondary,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+  --input: var(
+    --color-border-primary,
+    light-dark(
+      rgb(26 28 31 / 11.8%),
+      color-mix(in oklab, rgb(0 0 0) 10%, transparent)
+    )
+  );
+  --ring: var(
+    --color-ring-primary,
+    light-dark(rgb(51 156 255), rgb(131 195 255 / 76%))
+  );
+  --font-size-base: var(--font-text-md-size, 14px);
+  --blue: light-dark(rgb(51 156 255), rgb(51 156 255));
+  --orange: light-dark(rgb(226 85 7), rgb(251 106 34));
+  --green: light-dark(rgb(0 162 64), rgb(64 201 119));
+  --red: light-dark(rgb(224 46 42), rgb(255 103 100));
+  --purple: light-dark(rgb(146 79 247), rgb(173 123 249));
+  --yellow: light-dark(rgb(255 195 0), rgb(255 210 64));
+  --viz-series-1: var(--primary);
+  --viz-series-2: light-dark(rgb(243 136 59), rgb(245 154 86));
+  --viz-series-3: light-dark(rgb(93 201 119), rgb(116 213 139));
+  --viz-series-4: light-dark(rgb(235 119 177), rgb(240 143 192));
+  --viz-series-5: light-dark(rgb(155 121 236), rgb(170 145 239));
+  --viz-series-6: light-dark(rgb(58 185 177), rgb(90 203 194));
+
+  /* Internal implementation variables; not part of the agent contract. */
+  --font-sans: -apple-system, system-ui, &quot;Segoe UI&quot;, sans-serif;
+  --font-mono:
+    ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;,
+    monospace;
+  --font-size-normal: max(11px, var(--font-size-base));
+  --font-size-tooltip: calc(var(--font-size-base) - 1px);
+  --font-size-small: max(11px, calc(var(--font-size-base) - 2px));
+  --font-size-h1: calc(var(--font-size-normal) * 1.7142857143);
+  --font-size-h2: calc(var(--font-size-normal) * 1.4285714286);
+  --font-size-h3: calc(var(--font-size-normal) * 1.2857142857);
+  --font-weight-normal: 430;
+  --font-weight-medium: 500;
+  --icon-size: 16px;
+  --line-height-normal: calc(var(--font-size-normal) * 1.5);
+  --line-height-tooltip: calc(var(--font-size-tooltip) * 1.4285714286);
+  --line-height-small: calc(var(--font-size-small) + 4px);
+  --corner-shape: round;
+  --radius: var(--border-radius-lg, 10px);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-2xl: calc(var(--radius) * 1.6);
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px -1px rgb(0 0 0 / 8%);
+  --checkmark-image: url(&quot;data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; viewBox=&#39;0 0 17 17&#39;%3E%3Cpath d=&#39;M12.8961 3.64101C13.1297 3.41418 13.4984 3.37523 13.7779 3.56581C14.0571 3.75635 14.1554 4.11331 14.0299 4.41347L13.9615 4.53847L7.71151 13.7045C7.59411 13.8767 7.4063 13.9877 7.19881 14.0072C6.99136 14.0267 6.78564 13.9533 6.63826 13.806L2.88826 10.056L2.79842 9.9457C2.6192 9.67407 2.64927 9.30496 2.88826 9.06581C3.12738 8.82669 3.49647 8.79676 3.76815 8.97597L3.8785 9.06581L7.03084 12.2182L12.8053 3.74941L12.8961 3.64101Z&#39;/%3E%3C/svg%3E&quot;);
+
+  /* Legacy aliases; not part of the current agent contract. */
+  --viz-bg: transparent;
+  --viz-panel: var(--card);
+  --viz-border: var(--border);
+  --viz-text: var(--foreground);
+  --viz-muted: var(--muted-foreground);
+  --viz-accent: var(--primary);
+  --viz-accent-text: var(--primary-foreground);
+  --viz-accent-bg: var(--accent);
+  --viz-font-size: var(--font-size-base);
+  --viz-warning: var(--destructive);
+}
+
+:root[data-theme=&quot;light&quot;] {
+  color-scheme: light;
+}
+
+:root[data-theme=&quot;dark&quot;] {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html &gt; body {
+  /* Preserve MCP aliases for older inline renderers without creating :root cycles. */
+  --color-background-primary: var(
+    --background,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --color-text-primary: var(
+    --foreground,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --color-border-secondary: var(
+    --border,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+
+  margin: 0;
+  padding: var(--visualize-paint-gutter, 0px);
+  color: var(--foreground);
+  background: transparent !important;
+  font-family: var(--font-sans) !important;
+  font-size: var(--font-size-normal);
+  font-weight: var(--font-weight-normal);
+  line-height: var(--line-height-normal);
+}
+
+a {
+  color: color-mix(in srgb, var(--viz-accent) 80%, var(--viz-text) 20%);
+  cursor: pointer;
+  font-weight: var(--font-weight-medium, 500);
+  text-decoration: none;
+  text-underline-offset: 2px;
+}
+
+a:is(:hover, :focus-visible) {
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-thickness: 0.5px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-block: 0;
+}
+
+h1 {
+  font-size: var(--font-size-h1);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+h2 {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+h3,
+h4,
+h5,
+h6 {
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.3;
+}
+
+b,
+strong,
+th {
+  font-weight: var(--font-weight-medium);
+}
+
+code:not(pre code) {
+  display: inline;
+  padding: 1px 6px;
+  border-radius: var(--radius-sm);
+  corner-shape: var(--corner-shape);
+  background: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  word-break: break-word;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--foreground);
+  font: inherit;
+  text-align: start;
+}
+
+.table :is(th, td) {
+  padding-block: 10px;
+  padding-inline: 0 24px;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid var(--border);
+  text-align: start;
+  vertical-align: top;
+}
+
+.table-responsive &gt; .table :is(th, td) {
+  overflow-wrap: break-word;
+}
+
+.table :is(th, td):last-child {
+  padding-inline-end: 0;
+}
+
+.table :is(caption, thead th) {
+  font-weight: 600;
+}
+
+.table thead th {
+  padding-block: 8px;
+  border-bottom-color: color-mix(in srgb, var(--foreground) 16%, transparent);
+}
+
+.table tbody tr:last-child :is(th, td) {
+  border-bottom: 0;
+}
+
+.table.table-sm :is(th, td) {
+  padding-block: 6px;
+}
+
+.table.table-sm :is(th, td):not(:last-child) {
+  padding-inline-end: 16px;
+}
+
+.table :is(.text-end, [align=&quot;right&quot;]) {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.table :is(.text-center, [align=&quot;center&quot;]) {
+  text-align: center;
+}
+
+.table .text-nowrap {
+  white-space: nowrap;
+}
+
+#widget {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  background: transparent !important;
+}
+
+.card {
+  min-width: 0;
+  padding: 12px;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  border-radius: var(--radius-2xl);
+  corner-shape: var(--corner-shape);
+  color: var(--card-foreground);
+  background: var(--card);
+}
+
+#widget &gt; :not(.card, .progress) {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.tooltip {
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  width: max-content;
+  max-width: min(
+    20rem,
+    var(--tooltip-available-width, calc(100vw - 10px)),
+    calc(100vw - 10px)
+  );
+  max-height: min(
+    var(--tooltip-available-height, calc(100vh - 10px)),
+    calc(100vh - 10px)
+  );
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  color: var(--popover-foreground);
+  background: var(--popover);
+  box-shadow: none;
+  font-size: var(--font-size-tooltip);
+  line-height: var(--line-height-tooltip);
+  overflow-wrap: break-word;
+  white-space: normal;
+  pointer-events: none;
+  user-select: none;
+}
+
+.viz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(max(180px, 24%), 1fr));
+  gap: 10px;
+}
+
+.viz-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.viz-stat-value {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+.viz-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+hr {
+  width: 100%;
+  height: 1px;
+  margin-block: 6px;
+  border: 0;
+  background: var(--border);
+}
+
+.nav {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 4px;
+}
+
+.progress {
+  display: flex;
+  height: 8px;
+  margin-block: calc((var(--line-height-normal, 1.5em) - 8px) / 2);
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+}
+
+.progress-bar:only-child {
+  border-radius: var(--radius-full);
+}
+
+.progress-bar {
+  height: 100%;
+  flex-shrink: 0;
+  border: 0;
+  background: var(--viz-series-1);
+}
+
+.viz-badge {
+  padding: 3px 8px;
+  border-radius: var(--radius-full);
+  color: var(--accent-foreground);
+  background: var(--accent);
+  font-weight: var(--font-weight-medium);
+}
+
+small,
+.text-small,
+.viz-badge {
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+}
+
+.text-muted {
+  color: var(--muted-foreground);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.viz-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.viz-controls &gt; .form-label {
+  display: grid;
+  min-width: min(100%, 260px);
+  flex: 1 1 280px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 2px 12px;
+  margin-bottom: 0;
+}
+
+.viz-controls &gt; .form-label &gt; :is(.form-control, .form-range, .form-select) {
+  grid-column: 1 / -1;
+}
+
+.btn,
+.nav-link,
+.form-check-input,
+.form-control,
+.form-range,
+.form-select {
+  font: inherit;
+}
+
+.btn,
+.nav-link {
+  appearance: button;
+  display: inline-flex;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  min-height: 28px;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 0;
+  padding: 0 8px;
+  -webkit-app-region: no-drag;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+  cursor: var(--cursor-interaction, pointer);
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+.btn:is(.btn-block, .viz-tile) {
+  inline-size: 100%;
+}
+
+.btn.viz-tile {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+a.btn {
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn:not(:disabled):hover,
+.nav-link:not(:disabled):not([aria-disabled=&quot;true&quot;]):hover {
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.btn-primary {
+  border-color: transparent;
+  color: var(--primary-foreground);
+  background: var(--foreground);
+  background-clip: padding-box;
+}
+
+.btn-primary .text-muted {
+  color: color-mix(in srgb, var(--primary-foreground) 50%, transparent);
+}
+
+.btn-primary:not(:disabled):hover {
+  background: color-mix(in srgb, var(--foreground) 80%, transparent);
+  background-clip: padding-box;
+}
+
+.btn-ghost {
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.btn-ghost:not(:disabled):hover {
+  color: var(--foreground);
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.nav-pills .nav-link {
+  min-width: 0;
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.nav-justified .nav-link {
+  flex: 1 1 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.nav-pills .nav-link.active {
+  color: var(--foreground);
+  background: var(--muted);
+}
+
+.btn:disabled,
+.nav-link:disabled,
+.nav-link[aria-disabled=&quot;true&quot;] {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+[data-lucide] {
+  stroke-width: 1.6;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--foreground);
+}
+
+.form-control {
+  display: block;
+  width: 100%;
+  min-height: 28px;
+  padding: 0 8px;
+  outline: none;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  background: var(--secondary);
+}
+
+.form-control::placeholder {
+  color: var(--muted-foreground);
+}
+
+.form-control[type=&quot;file&quot;] {
+  padding: 0;
+  overflow: hidden;
+  cursor: var(--cursor-interaction, pointer);
+}
+
+.form-control[type=&quot;file&quot;]::file-selector-button {
+  min-height: 26px;
+  margin-right: 8px;
+  padding: 0 8px;
+  border: 0;
+  border-right: 1px solid var(--input);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+  cursor: inherit;
+  font: inherit;
+}
+
+.form-control[type=&quot;file&quot;]:not(:disabled):hover::file-selector-button {
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.form-control-color[type=&quot;color&quot;] {
+  width: 40px;
+  height: 28px;
+  padding: 3px;
+  cursor: var(--cursor-interaction, pointer);
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch {
+  border: 0;
+  border-radius: calc(var(--radius-lg) - 4px);
+  corner-shape: var(--corner-shape);
+}
+
+textarea.form-control {
+  height: auto;
+  min-height: 72px;
+  padding: 8px 10px;
+  resize: vertical;
+}
+
+.form-control:focus-visible {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-control:disabled,
+.form-select:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.form-select {
+  appearance: none;
+  display: block;
+  width: 100%;
+  min-height: 28px;
+  margin: 0;
+  padding: 0 32px 0 8px;
+  outline: none;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  background-color: var(--secondary);
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--muted-foreground) 50%),
+    linear-gradient(135deg, var(--muted-foreground) 50%, transparent 50%);
+  background-position:
+    calc(100% - 14px) 50%,
+    calc(100% - 10px) 50%;
+  background-repeat: no-repeat;
+  background-size: 4px 4px;
+  cursor: var(--cursor-interaction, default);
+}
+
+.form-select:not(:disabled):hover {
+  background-color: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.form-select:focus-visible {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-check {
+  display: flex;
+  min-height: 20px;
+  align-items: center;
+  gap: 6px;
+}
+
+.form-check-input {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+  margin: 0;
+  border: 1px solid var(--input);
+  color: var(--primary-foreground);
+  background-color: transparent;
+  cursor: var(--cursor-interaction, default);
+  transition:
+    background-color 150ms,
+    border-color 150ms,
+    box-shadow 150ms;
+}
+
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;] {
+  border-color: var(--input);
+  border-radius: var(--radius-sm);
+  corner-shape: var(--corner-shape);
+  background-color: var(--secondary);
+  box-shadow: var(--shadow-sm);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input:not(:disabled):not(:checked):hover {
+  background-color: var(--card);
+}
+
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;]:checked {
+  border-color: var(--primary);
+  background-color: var(--primary);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:checked::before {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--primary-foreground);
+  content: &quot;&quot;;
+  mask: var(--checkmark-image) center / 12px 12px no-repeat;
+}
+
+.form-check-input[type=&quot;radio&quot;] {
+  width: 14px;
+  height: 14px;
+  border-radius: var(--radius-full);
+}
+
+.form-check-input[type=&quot;radio&quot;]:checked {
+  border: 2px solid var(--primary);
+  background:
+    radial-gradient(circle, var(--primary-foreground) 0 2.5px, transparent 3px),
+    var(--primary);
+}
+
+.form-check:not(.form-switch) .form-check-input:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled {
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+}
+
+.form-switch .form-check-input:disabled,
+.form-switch .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.form-check-label {
+  color: var(--foreground);
+  cursor: var(--cursor-interaction, default);
+}
+
+.form-switch .form-check-input {
+  position: relative;
+  width: 32px;
+  height: 20px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+  box-shadow: none;
+  transition: background-color 200ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.form-switch .form-check-input::before {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+  border: 1px solid light-dark(var(--primary-foreground), var(--foreground));
+  border-radius: var(--radius-full);
+  background: light-dark(var(--primary-foreground), var(--foreground));
+  box-shadow: var(--shadow-sm);
+  content: &quot;&quot;;
+  transform: translate(2px, -50%);
+  transition: transform 200ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.form-switch .form-check-input:checked {
+  background: var(--primary);
+}
+
+.form-switch .form-check-input:checked::before {
+  transform: translate(14px, -50%);
+}
+
+.form-switch .form-check-input:focus-visible {
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.form-range {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 28px;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+  outline: none;
+  border: 0;
+  accent-color: var(--primary);
+  background: linear-gradient(
+      color-mix(in srgb, var(--foreground) 7%, transparent),
+      color-mix(in srgb, var(--foreground) 7%, transparent)
+    )
+    center / 100% 2px no-repeat;
+}
+
+.form-range::-webkit-slider-runnable-track {
+  height: 28px;
+  background: transparent;
+}
+
+.form-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  margin-top: 4px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  background: light-dark(var(--primary-foreground), var(--foreground));
+}
+
+.form-range:focus-visible::-webkit-slider-thumb {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-range::-moz-range-track {
+  height: 28px;
+  background: transparent;
+}
+
+.form-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  background: light-dark(var(--primary-foreground), var(--foreground));
+}
+
+.form-range:focus-visible::-moz-range-thumb {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-range:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.btn:not(.btn-primary, .viz-tile):is(
+  [aria-pressed=&quot;true&quot;],
+  [aria-selected=&quot;true&quot;],
+  .is-selected
+) {
+  border-color: var(--primary);
+  color: var(--primary-foreground);
+  background: var(--primary);
+}
+
+.btn.viz-tile:is([aria-pressed=&quot;true&quot;], [aria-selected=&quot;true&quot;], .is-selected) {
+  border-color: var(--primary);
+  box-shadow: inset 0 0 0 1px var(--primary);
+}
+
+.btn:focus-visible,
+.nav-link:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+@media (pointer: coarse) {
+  .btn,
+  .nav-link,
+  .form-control,
+  .form-select {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  /* Keep small-screen WebKit from zooming when a text field receives focus. */
+  .form-control,
+  .form-select {
+    font-size: max(16px, var(--font-size-normal));
+  }
+
+  .form-control[type=&quot;file&quot;]::file-selector-button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .form-control-color[type=&quot;color&quot;] {
+    width: 44px;
+    height: 44px;
+  }
+
+  .form-control:is(
+    [type=&quot;date&quot;],
+    [type=&quot;datetime-local&quot;],
+    [type=&quot;month&quot;],
+    [type=&quot;time&quot;],
+    [type=&quot;week&quot;]
+  ) {
+    min-width: 0;
+    max-width: 100%;
+    padding-block: 8px;
+  }
+
+  .form-check {
+    min-height: 44px;
+    padding-inline: 15px;
+  }
+
+  .form-check-input {
+    position: relative;
+  }
+
+  .form-check-input::after {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 44px;
+    height: 44px;
+    content: &quot;&quot;;
+    transform: translate(-50%, -50%);
+  }
+
+  .form-check-label {
+    display: inline-flex;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+  }
+
+  .form-range {
+    height: 44px;
+    touch-action: pan-y;
+  }
+
+  .form-range::-webkit-slider-runnable-track {
+    height: 44px;
+  }
+
+  .form-range::-moz-range-track {
+    height: 44px;
+  }
+
+  .form-range::-webkit-slider-thumb {
+    margin-top: 12px;
+  }
+}
+
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+#widget &gt; svg {
+  width: 100%;
+}
+
+/* Model-authored chart rules can otherwise stretch icons after these styles load. */
+svg.lucide {
+  display: block;
+  width: var(--icon-size) !important;
+  height: var(--icon-size) !important;
+  flex: none;
+  margin: 0 !important;
+  stroke-width: 1.6;
+}
+
+.text-warning,
+.text-destructive {
+  color: var(--destructive);
+}
+
+html&gt;body{padding:0}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;div id=&quot;anz-middle-earth-route&quot;&gt;
+  &lt;style&gt;
+    #anz-middle-earth-route {
+      width: 100%;
+      color: var(--foreground);
+      background: transparent;
+    }
+    #anz-middle-earth-route .route-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    #anz-middle-earth-route .route-head h2,
+    #anz-middle-earth-route .route-head p { margin: 0; }
+    #anz-middle-earth-route .route-head p { color: var(--muted-foreground); }
+    #anz-middle-earth-route .views { margin: 8px 0; }
+    #anz-middle-earth-route .map-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 16px;
+      flex-wrap: wrap;
+    }
+    #anz-middle-earth-route .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 15px;
+      align-items: center;
+      margin: 8px 0 4px;
+      color: var(--muted-foreground);
+    }
+    #anz-middle-earth-route .zoom-controls { margin: 4px 0; }
+    #anz-middle-earth-route .zoom-readout {
+      min-width: 42px;
+      text-align: center;
+      color: var(--muted-foreground);
+    }
+    #anz-middle-earth-route .legend-item {
+      display: inline-flex;
+      gap: 6px;
+      align-items: center;
+    }
+    #anz-middle-earth-route .swatch {
+      width: 11px;
+      height: 11px;
+      display: inline-block;
+      transform: rotate(45deg);
+      background: var(--viz-series-1);
+    }
+    #anz-middle-earth-route .swatch.flight-stop {
+      transform: none;
+      border-radius: 50%;
+      background: var(--viz-series-2);
+    }
+    #anz-middle-earth-route .swatch.nature {
+      transform: none;
+      border-radius: 50%;
+      background: transparent;
+      border: 2px solid var(--viz-series-4);
+      box-sizing: border-box;
+    }
+    #anz-middle-earth-route .map-wrap { width: 100%; }
+    #anz-middle-earth-route svg {
+      display: block;
+      width: 100%;
+      overflow: hidden;
+      touch-action: none;
+      cursor: grab;
+    }
+    #anz-middle-earth-route svg:active { cursor: grabbing; }
+    #anz-middle-earth-route .country {
+      fill: color-mix(in srgb, var(--muted) 64%, transparent);
+      stroke: var(--border);
+      stroke-width: 1.25;
+    }
+    #anz-middle-earth-route .road,
+    #anz-middle-earth-route .ferry,
+    #anz-middle-earth-route .air {
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    #anz-middle-earth-route .country,
+    #anz-middle-earth-route .road,
+    #anz-middle-earth-route .ferry,
+    #anz-middle-earth-route .air { vector-effect: non-scaling-stroke; }
+    #anz-middle-earth-route .road {
+      stroke: var(--viz-series-1);
+      stroke-width: 3;
+    }
+    #anz-middle-earth-route .ferry {
+      stroke: var(--viz-series-3);
+      stroke-width: 3;
+      stroke-dasharray: 8 6;
+    }
+    #anz-middle-earth-route .air {
+      stroke: var(--viz-series-2);
+      stroke-width: 2.5;
+      stroke-dasharray: 2 7;
+    }
+    #anz-middle-earth-route .flight-label {
+      fill: var(--muted-foreground);
+      font-size: 11px;
+      paint-order: stroke;
+      stroke: var(--background);
+      stroke-width: 4px;
+      stroke-linejoin: round;
+    }
+    #anz-middle-earth-route .marker-halo {
+      fill: var(--background);
+      stroke: var(--border);
+      stroke-width: 1.5;
+    }
+    #anz-middle-earth-route .marker-core.lotr { fill: var(--viz-series-1); }
+    #anz-middle-earth-route .marker-core.flight { fill: var(--viz-series-2); }
+    #anz-middle-earth-route .marker-core.transit { fill: var(--foreground); }
+    #anz-middle-earth-route .marker-core.nature {
+      fill: var(--background);
+      stroke: var(--viz-series-4);
+      stroke-width: 2.5;
+    }
+    #anz-middle-earth-route .leader {
+      stroke: var(--border);
+      stroke-width: 1;
+    }
+    #anz-middle-earth-route .place-label {
+      fill: var(--foreground);
+      font-size: 12px;
+      font-weight: 500;
+      paint-order: stroke;
+      stroke: var(--background);
+      stroke-width: 4px;
+      stroke-linejoin: round;
+    }
+    #anz-middle-earth-route .date-label {
+      fill: var(--muted-foreground);
+      font-size: 11px;
+      font-weight: 400;
+      paint-order: stroke;
+      stroke: var(--background);
+      stroke-width: 4px;
+      stroke-linejoin: round;
+    }
+    #anz-middle-earth-route .region-label {
+      fill: var(--muted-foreground);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+    }
+    #anz-middle-earth-route .stop-hit { cursor: pointer; }
+    #anz-middle-earth-route .stop-hit:hover .marker-halo,
+    #anz-middle-earth-route .stop-hit.is-selected .marker-halo {
+      stroke: var(--ring);
+      stroke-width: 3;
+    }
+    #anz-middle-earth-route .detail {
+      margin-top: 8px;
+      display: grid;
+      grid-template-columns: minmax(150px, 0.85fr) minmax(240px, 2fr);
+      gap: 8px 18px;
+      align-items: start;
+    }
+    #anz-middle-earth-route .detail h3,
+    #anz-middle-earth-route .detail p { margin: 0; }
+    #anz-middle-earth-route .detail .when {
+      color: var(--muted-foreground);
+      margin-top: 2px;
+    }
+    #anz-middle-earth-route .detail .why { color: var(--foreground); }
+    #anz-middle-earth-route .source-note {
+      margin-top: 8px;
+      color: var(--muted-foreground);
+    }
+    @media (max-width: 520px) {
+      #anz-middle-earth-route .detail { grid-template-columns: 1fr; }
+      #anz-middle-earth-route .route-head { align-items: start; }
+    }
+  &lt;/style&gt;
+
+  &lt;div class=&quot;route-head&quot;&gt;
+    &lt;div&gt;
+      &lt;h2&gt;ANZ: Journey to Middle-earth&lt;/h2&gt;
+      &lt;p&gt;25 Dec 2026 – 9 Jan 2027 &#183; Sydney → Tasmania → New Zealand → Sydney&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;text-small text-muted&quot;&gt;Select any stop for the plan&lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;views nav nav-pills&quot; role=&quot;tablist&quot; aria-label=&quot;Map view&quot;&gt;
+    &lt;button class=&quot;nav-link active&quot; id=&quot;anz-view-all&quot; type=&quot;button&quot; role=&quot;tab&quot; aria-controls=&quot;anz-map-panel&quot; aria-selected=&quot;true&quot; data-map-view=&quot;all&quot;&gt;Everything&lt;/button&gt;
+    &lt;button class=&quot;nav-link&quot; id=&quot;anz-view-tas&quot; type=&quot;button&quot; role=&quot;tab&quot; aria-controls=&quot;anz-map-panel&quot; aria-selected=&quot;false&quot; data-map-view=&quot;tas&quot;&gt;Tasmania&lt;/button&gt;
+    &lt;button class=&quot;nav-link&quot; id=&quot;anz-view-nz&quot; type=&quot;button&quot; role=&quot;tab&quot; aria-controls=&quot;anz-map-panel&quot; aria-selected=&quot;false&quot; data-map-view=&quot;nz&quot;&gt;New Zealand&lt;/button&gt;
+  &lt;/div&gt;
+
+  &lt;div id=&quot;anz-map-panel&quot; role=&quot;tabpanel&quot; aria-labelledby=&quot;anz-view-all&quot;&gt;
+    &lt;div class=&quot;map-toolbar&quot;&gt;
+      &lt;div class=&quot;legend text-small&quot; aria-label=&quot;Map legend&quot;&gt;
+        &lt;span class=&quot;legend-item&quot;&gt;&lt;span class=&quot;swatch&quot;&gt;&lt;/span&gt;LOTR priority&lt;/span&gt;
+        &lt;span class=&quot;legend-item&quot;&gt;&lt;span class=&quot;swatch flight-stop&quot;&gt;&lt;/span&gt;Trial flight&lt;/span&gt;
+        &lt;span class=&quot;legend-item&quot;&gt;&lt;span class=&quot;swatch nature&quot;&gt;&lt;/span&gt;Nature / scenery&lt;/span&gt;
+        &lt;span class=&quot;legend-item&quot;&gt;━ drive&lt;/span&gt;
+        &lt;span class=&quot;legend-item&quot;&gt;┄ ferry&lt;/span&gt;
+        &lt;span class=&quot;legend-item&quot;&gt;&#183;&#183;&#183; flight&lt;/span&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;zoom-controls viz-row&quot; aria-label=&quot;Map zoom controls&quot;&gt;
+        &lt;button class=&quot;btn btn-ghost&quot; id=&quot;anz-zoom-out&quot; type=&quot;button&quot; aria-label=&quot;Zoom out&quot; data-tooltip=&quot;Zoom out&quot;&gt;−&lt;/button&gt;
+        &lt;span class=&quot;zoom-readout text-small tabular-nums&quot; id=&quot;anz-zoom-readout&quot; aria-live=&quot;polite&quot;&gt;100%&lt;/span&gt;
+        &lt;button class=&quot;btn btn-ghost&quot; id=&quot;anz-zoom-in&quot; type=&quot;button&quot; aria-label=&quot;Zoom in&quot; data-tooltip=&quot;Zoom in&quot;&gt;+&lt;/button&gt;
+        &lt;button class=&quot;btn btn-ghost&quot; id=&quot;anz-zoom-reset&quot; type=&quot;button&quot;&gt;Reset&lt;/button&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;map-wrap&quot;&gt;
+      &lt;svg id=&quot;anz-route-map&quot; role=&quot;img&quot; aria-labelledby=&quot;anz-route-title anz-route-desc&quot;&gt;
+        &lt;title id=&quot;anz-route-title&quot;&gt;Australia, Tasmania and New Zealand holiday route&lt;/title&gt;
+        &lt;desc id=&quot;anz-route-desc&quot;&gt;A continuous route from Sydney by air to Launceston, by road through Tasmania, by air from Hobart to Auckland, by road and ferry through both islands of New Zealand to Queenstown, and by air back to Sydney.&lt;/desc&gt;
+      &lt;/svg&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;card detail&quot; aria-live=&quot;polite&quot;&gt;
+    &lt;div&gt;
+      &lt;h3 id=&quot;anz-detail-title&quot;&gt;Sydney&lt;/h3&gt;
+      &lt;p class=&quot;when text-small&quot; id=&quot;anz-detail-when&quot;&gt;25 Dec and 9 Jan &#183; Flight hub&lt;/p&gt;
+    &lt;/div&gt;
+    &lt;p class=&quot;why&quot; id=&quot;anz-detail-why&quot;&gt;25 Dec: allow 90 minutes for entry, reset in Punchbowl, then walk the precise 2 km USyd exterior loop. 9 Jan: target the Queenstown flight arriving about 15:05 for the separate 20:05 Scoot ticket.&lt;/p&gt;
+  &lt;/div&gt;
+
+  &lt;p class=&quot;source-note text-small&quot;&gt;Scroll or pinch to zoom; drag to pan. More stop names appear as you zoom while labels stay readable. North-up equal-area projection. Coastlines: Natural Earth / @d3-maps; stop coordinates: OpenStreetMap contributors. Route lines are schematic.&lt;/p&gt;
+
+  &lt;script src=&quot;https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js&quot;&gt;&lt;/script&gt;
+  &lt;script type=&quot;module&quot;&gt;
+    import { feature } from &quot;https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/+esm&quot;;
+    import world from &quot;https://esm.sh/@d3-maps/atlas@1.0.0/world/countries/countries-10m&quot;;
+
+    const root = document.getElementById(&quot;anz-middle-earth-route&quot;);
+    const svg = d3.select(root.querySelector(&quot;#anz-route-map&quot;));
+    const detailTitle = root.querySelector(&quot;#anz-detail-title&quot;);
+    const detailWhen = root.querySelector(&quot;#anz-detail-when&quot;);
+    const detailWhy = root.querySelector(&quot;#anz-detail-why&quot;);
+    const zoomIn = root.querySelector(&quot;#anz-zoom-in&quot;);
+    const zoomOut = root.querySelector(&quot;#anz-zoom-out&quot;);
+    const zoomReset = root.querySelector(&quot;#anz-zoom-reset&quot;);
+    const zoomReadout = root.querySelector(&quot;#anz-zoom-readout&quot;);
+
+    const stops = [
+      { id: &quot;sydney&quot;, name: &quot;Sydney&quot;, date: &quot;25 Dec and 9 Jan&quot;, type: &quot;transit&quot;, coords: [151.2093, -33.8688], label: true, dx: -14, dy: -15, anchor: &quot;end&quot;, why: &quot;25 Dec: use the free 15-minute T1 Public Pick-up only after the passenger is ready, reset in Punchbowl, then drive to a legal unticketed Glebe/Forest Lodge bay for the 2 km USyd exterior loop. 9 Jan: target the Queenstown flight arriving about 15:05 for the separate 20:05 Scoot ticket.&quot; },
+      { id: &quot;launceston&quot;, name: &quot;Launceston&quot;, date: &quot;26 Dec&quot;, type: &quot;transit&quot;, coords: [147.1441, -41.4332], label: true, dx: 15, dy: -13, anchor: &quot;start&quot;, why: &quot;Target the early nonstop, collect the P2-approved car and groceries, then use the route-compatible Cataract Gorge stop before Sheffield.&quot; },
+      { id: &quot;cataract&quot;, name: &quot;Cataract Gorge&quot;, date: &quot;26 Dec&quot;, type: &quot;nature&quot;, coords: [147.1202, -41.4448], label: false, dx: 20, dy: 17, anchor: &quot;start&quot;, why: &quot;Airport to Basin Road is about 15 km / 20 min. Allow 45 minutes for the free inclinator or path, First Basin, Alexandra Suspension Bridge and the garden/pool edge; Sheffield is then about 87 km / 1 h 15.&quot; },
+      { id: &quot;sheffield&quot;, name: &quot;Sheffield&quot;, date: &quot;26 Dec&quot;, type: &quot;nature&quot;, coords: [146.3380, -41.3830], label: false, dx: -15, dy: -10, anchor: &quot;end&quot;, why: &quot;Park on High Street for the permanent Stillness and Warmth mural, then walk to the current Mural Fest panels behind the Visitor Information Centre. Allow 35 minutes plus packed lunch; Cataract Gorge is about 87 km away.&quot; },
+      { id: &quot;cethana&quot;, name: &quot;Lake Cethana&quot;, date: &quot;26 Dec&quot;, type: &quot;nature&quot;, coords: [146.1476, -41.4799], label: false, dx: 22, dy: -12, anchor: &quot;start&quot;, why: &quot;A genuine drive-up addition on the Sheffield–Cradle corridor: about 29 km / 35 min from Sheffield, then 15 minutes at the formed dam lookout for the hydro storage and steep Forth valley. Cradle Visitor Centre is about 35 km / 40 min onward.&quot; },
+      { id: &quot;cradle&quot;, name: &quot;Cradle Mountain&quot;, date: &quot;26–27 Dec&quot;, type: &quot;nature&quot;, coords: [145.9496, -41.6461], label: true, dx: -15, dy: -15, anchor: &quot;end&quot;, why: &quot;Validate the pass, shuttle to Ronny Creek for the 1.4 km bridge out-and-back, drive 2 km to Enchanted Walk, check in, then attend Devils@Cradle. A clear-weather Dove Lake sunset drive is optional only after private access reopens around 19:30; leave by 20:15 and complete the full circuit next morning.&quot; },
+      { id: &quot;marakoopa&quot;, name: &quot;Marakoopa Cave&quot;, date: &quot;27 Dec&quot;, type: &quot;nature&quot;, coords: [146.2780, -41.5800], label: false, dx: 22, dy: 18, anchor: &quot;start&quot;, why: &quot;After the 6 km clockwise Dove Lake circuit, drive about 71 km / allow 2 h on slow winding roads. Target the 14:00, 45-minute Underground Rivers and Glow Worms tour; lower parking adds an 800 m uphill walk.&quot; },
+      { id: &quot;oatlands&quot;, name: &quot;Oatlands&quot;, date: &quot;27 Dec&quot;, type: &quot;nature&quot;, coords: [147.3710, -42.3000], label: false, dx: 15, dy: -8, anchor: &quot;start&quot;, why: &quot;Marakoopa is about 193 km / 3 h 10 away. Allow 30 minutes for Callington Mill exterior and roughly 500 m of High Street, then about 84 km / 1 h 10 to Hobart.&quot; },
+      { id: &quot;hobart&quot;, name: &quot;Hobart&quot;, date: &quot;27–29 Dec&quot;, type: &quot;transit&quot;, coords: [147.3257, -42.8826], label: true, dx: -15, dy: 18, anchor: &quot;end&quot;, why: &quot;Two-night base for the 236 km Tasman Peninsula/Richmond loop. On 29 Dec use the drive-up Mount Nelson panorama before HBA and the target seasonal nonstop to Auckland.&quot; },
+      { id: &quot;eaglehawk&quot;, name: &quot;Eaglehawk Neck&quot;, date: &quot;28 Dec&quot;, type: &quot;nature&quot;, coords: [147.9220, -43.0100], label: false, dx: 15, dy: -10, anchor: &quot;start&quot;, why: &quot;Compact geology sequence: about 600 m at Tessellated Pavement, short Blowhole access, then roughly 1 km linking Tasman Arch and Devil&#39;s Kitchen. Verify 2026 works have reopened.&quot; },
+      { id: &quot;portarthur&quot;, name: &quot;Port Arthur&quot;, date: &quot;28 Dec&quot;, type: &quot;nature&quot;, coords: [147.8508, -43.1391], label: true, dx: 15, dy: 14, anchor: &quot;start&quot;, why: &quot;Allow 3 h 20 for one introductory talk, the Penitentiary, Separate Prison and included 20-minute harbour cruise. Add the 1 km Remarkable Cave/Maingon route only if on time.&quot; },
+      { id: &quot;richmond&quot;, name: &quot;Richmond&quot;, date: &quot;28 Dec&quot;, type: &quot;nature&quot;, coords: [147.4379, -42.7355], label: false, dx: 20, dy: -12, anchor: &quot;start&quot;, why: &quot;On the return from Remarkable Cave, allow 45 minutes / about 1.3 km for the 1825 bridge riverbank view, the bridge crossing and St John&#39;s Church exterior. Hobart is then about 28 km / 30 min.&quot; },
+      { id: &quot;mountnelson&quot;, name: &quot;Mount Nelson&quot;, date: &quot;29 Dec&quot;, type: &quot;nature&quot;, coords: [147.3000, -42.9216], label: false, dx: -22, dy: 20, anchor: &quot;end&quot;, why: &quot;A 25-minute drive-up stop before the airport: signal-station terrace, interpretation and wide Derwent/Storm Bay/Bruny views. Hobart to the lookout is about 7 km; HBA is about 24 km onward.&quot; },
+      { id: &quot;akl&quot;, name: &quot;Auckland&quot;, date: &quot;29–30 Dec&quot;, type: &quot;transit&quot;, coords: [174.7632, -36.8521], label: true, dx: -15, dy: -15, anchor: &quot;end&quot;, why: &quot;Collect the ferry-approved one-way rental and sleep within about 10 km of the airport. Next morning allow roughly 170 km / 2 h 30 to The Shire&#39;s Rest.&quot; },
+      { id: &quot;hobbiton&quot;, name: &quot;Hobbiton&quot;, date: &quot;30 Dec&quot;, type: &quot;lotr&quot;, coords: [175.6809, -37.8579], label: true, dx: -15, dy: -6, anchor: &quot;end&quot;, why: &quot;Target the 2.5-hour Signature Tour: Shire lanes, Bag End exterior, Bagshot Row interior, Mill/bridge and Green Dragon, then about 75 km / 1 h 10 to Rotorua.&quot; },
+      { id: &quot;rotorua&quot;, name: &quot;Rotorua flight&quot;, date: &quot;30–31 Dec&quot;, type: &quot;flight&quot;, coords: [176.3171, -38.1109], label: true, dx: 15, dy: 10, anchor: &quot;start&quot;, why: &quot;Target 10:00: 20-minute briefing, 30-minute dual-instruction flight and debrief. Confirm rear-seat passenger and weather policy; carry food so you can drive directly to the noon Aratiatia release.&quot; },
+      { id: &quot;aratiatia&quot;, name: &quot;Aratiatia Rapids&quot;, date: &quot;31 Dec&quot;, type: &quot;nature&quot;, coords: [176.1434, -38.6171], label: false, dx: 20, dy: -12, anchor: &quot;start&quot;, why: &quot;Drive about 82 km / 1 h 10 from Rotorua Airport and be parked before noon. The upper lookout is about five minutes away; watch the scheduled release refill the gorge, then drive 12 km / 15 min to Huka. Reconfirm the summer release and obey all sirens/barriers.&quot; },
+      { id: &quot;huka&quot;, name: &quot;Huka Falls&quot;, date: &quot;31 Dec&quot;, type: &quot;nature&quot;, coords: [176.0916, -38.6493], label: false, dx: 18, dy: 6, anchor: &quot;start&quot;, why: &quot;A 30-minute route stop: use the signed lookouts to see the Waikato River squeeze through the gorge before lunch in Taupō.&quot; },
+      { id: &quot;tongariro&quot;, name: &quot;Tongariro / Mordor&quot;, date: &quot;31 Dec–1 Jan&quot;, type: &quot;lotr&quot;, coords: [175.5399, -39.2011], label: true, dx: -15, dy: 18, anchor: &quot;end&quot;, why: &quot;Day 7: roughly 1.3 km Tawhai Falls plus a 12 km Bruce Road return. Day 8: 6 km Taranaki Falls via the sheltered lower track, waterfall steps and panoramic upper return.&quot; },
+      { id: &quot;kaitoke&quot;, name: &quot;Kaitoke / Rivendell&quot;, date: &quot;1 Jan&quot;, type: &quot;lotr&quot;, coords: [175.1710, -41.0710], label: false, dx: 18, dy: -8, anchor: &quot;start&quot;, why: &quot;Whakapapa is about 330 km / allow 5 h with a break. Follow the marked 450 m / 15-minute Rivendell route and, if on time, the separate 450 m forest loop before driving 43 km to Wellington.&quot; },
+      { id: &quot;wellington&quot;, name: &quot;Wellington + Wētā&quot;, date: &quot;1–2 Jan&quot;, type: &quot;lotr&quot;, coords: [174.7772, -41.2888], label: true, dx: 15, dy: -11, anchor: &quot;start&quot;, why: &quot;Walk about 1.5 km through Mount Victoria film woods in the evening. Next morning use the 90-minute Wētā tour from 1 Weka Street, then reach Bluebridge vehicle check-in by the ticketed deadline.&quot; },
+      { id: &quot;picton&quot;, name: &quot;Picton&quot;, date: &quot;2 Jan&quot;, type: &quot;transit&quot;, coords: [174.0069, -41.2909], label: false, dx: -15, dy: 15, anchor: &quot;end&quot;, why: &quot;Bluebridge arrival point. Continue only if the ferry is timely and the driver is rested.&quot; },
+      { id: &quot;kaikoura&quot;, name: &quot;Kaikōura&quot;, date: &quot;2–3 Jan&quot;, type: &quot;nature&quot;, coords: [173.6814, -42.4008], label: true, dx: 15, dy: -10, anchor: &quot;start&quot;, why: &quot;At Point Kean keep 20 m from seals, walk 200 m to the waka viewpoint, then up to 3 km return along the clifftop toward Whalers Bay. Christchurch is about 183 km / 2 h 45 after the stop.&quot; },
+      { id: &quot;christchurch&quot;, name: &quot;Christchurch&quot;, date: &quot;3–4 Jan&quot;, type: &quot;transit&quot;, coords: [172.6364, -43.5310], label: true, dx: 15, dy: -8, anchor: &quot;start&quot;, why: &quot;Use the afternoon for laundry/rest, then a 5 km Botanic Gardens–Arts Centre–Riverside–Cathedral Square–New Regent Street loop. Prepare food/water for Edoras.&quot; },
+      { id: &quot;edoras&quot;, name: &quot;Mount Sunday / Edoras&quot;, date: &quot;4 Jan&quot;, type: &quot;lotr&quot;, coords: [170.8929, -43.5478], label: true, dx: -15, dy: -20, anchor: &quot;end&quot;, why: &quot;The hard road day is about 362 km / 6 h 30. Walk roughly 3 km return to the Edoras summit, retrace 48 km to Mount Somers, then continue 141 km via Geraldine/Fairlie to Tekapo—never back to Christchurch.&quot; },
+      { id: &quot;tekapo&quot;, name: &quot;Lake Tekapo&quot;, date: &quot;4–5 Jan&quot;, type: &quot;nature&quot;, coords: [170.4777, -44.0045], label: false, dx: -15, dy: 20, anchor: &quot;end&quot;, why: &quot;A scenic overnight after Edoras; stargazing stays optional.&quot; },
+      { id: &quot;pukaki&quot;, name: &quot;Peter&#39;s Lookout&quot;, date: &quot;5 Jan&quot;, type: &quot;nature&quot;, coords: [170.1519, -44.1690], label: false, dx: -15, dy: 15, anchor: &quot;end&quot;, why: &quot;A high-reward drive-to Lake Pukaki viewpoint on the road to Aoraki.&quot; },
+      { id: &quot;mtcook&quot;, name: &quot;Aoraki / Mt Cook&quot;, date: &quot;5 Jan&quot;, type: &quot;nature&quot;, coords: [170.0977, -43.7349], label: false, dx: -15, dy: -2, anchor: &quot;end&quot;, why: &quot;In suitable weather allow 3 h 30 for the 10 km Hooker Valley return: three bridges, Mueller/Mount Sefton views and Hooker Lake. Bad-weather fallback is 2 km / 45 minutes to the first bridge and back.&quot; },
+      { id: &quot;tasmanview&quot;, name: &quot;Tasman Glacier View&quot;, date: &quot;5 Jan&quot;, type: &quot;nature&quot;, coords: [170.1550, -43.6980], label: false, dx: 18, dy: -10, anchor: &quot;start&quot;, why: &quot;A 40-minute-return stair climb to a moraine viewpoint above Tasman Lake and New Zealand&#39;s longest glacier.&quot; },
+      { id: &quot;twizel&quot;, name: &quot;Twizel&quot;, date: &quot;5–6 Jan&quot;, type: &quot;transit&quot;, coords: [170.1000, -44.2600], label: true, dx: 15, dy: 15, anchor: &quot;start&quot;, why: &quot;A practical overnight that avoids paying Aoraki prices and sets up the Lindis Pass drive.&quot; },
+      { id: &quot;claycliffs&quot;, name: &quot;Ōmārama Clay Cliffs&quot;, date: &quot;6 Jan&quot;, type: &quot;nature&quot;, coords: [169.8601, -44.4884], label: false, dx: 18, dy: -8, anchor: &quot;start&quot;, why: &quot;Take the short unsealed spur and spend about an hour walking between the pinnacles and narrow ravines; current entry is NZ$10 per car.&quot; },
+      { id: &quot;lindis&quot;, name: &quot;Lindis Pass&quot;, date: &quot;6 Jan&quot;, type: &quot;nature&quot;, coords: [169.6369, -44.5866], label: false, dx: -15, dy: 15, anchor: &quot;end&quot;, why: &quot;A short roadside viewpoint with very little walking.&quot; },
+      { id: &quot;wanaka&quot;, name: &quot;Wānaka&quot;, date: &quot;6–7 Jan&quot;, type: &quot;nature&quot;, coords: [169.1365, -44.6942], label: false, dx: -15, dy: -17, anchor: &quot;end&quot;, why: &quot;After the roughly 168 km Twizel–Clay Cliffs–Lindis route, use a 3 km lakefront out-and-back from That Wānaka Tree toward Waterfall Creek. Roy&#39;s Peak is excluded as poor time ROI.&quot; },
+      { id: &quot;arrowtown&quot;, name: &quot;Arrowtown&quot;, date: &quot;7 Jan&quot;, type: &quot;lotr&quot;, coords: [168.8357, -44.9383], label: false, dx: 24, dy: -22, anchor: &quot;start&quot;, why: &quot;Park near Ramshaw Lane: 500 m Chinese Settlement loop, then about 2.5 km along Arrow River past Wilcox Green toward the Ford of Bruinen landscape.&quot; },
+      { id: &quot;kawarau&quot;, name: &quot;Kawarau&quot;, date: &quot;7 Jan&quot;, type: &quot;lotr&quot;, coords: [168.9180, -45.0550], label: false, dx: 15, dy: 15, anchor: &quot;start&quot;, why: &quot;Allow 40 minutes / roughly 800 m from the Bungy Centre to the historic bridge decks for public Anduin/Argonath gorge context. Pillars were CGI; Chard Farm is optional only with confirmed safe access.&quot; },
+      { id: &quot;queenstown&quot;, name: &quot;Queenstown&quot;, date: &quot;7–9 Jan&quot;, type: &quot;transit&quot;, coords: [168.6610, -45.0322], label: true, dx: -24, dy: 24, anchor: &quot;end&quot;, why: &quot;The final base. Take the flight scheduled to reach Sydney around 15:05, not the 18:10 arrival.&quot; },
+      { id: &quot;twelvemile&quot;, name: &quot;Twelve Mile Delta / Ithilien&quot;, date: &quot;7 Jan&quot;, type: &quot;lotr&quot;, coords: [168.5465, -45.0674], label: false, dx: -24, dy: -14, anchor: &quot;end&quot;, why: &quot;From designated campsite/track parking follow the Twelve Mile Delta–Bob&#39;s Cove Track west for up to 800 m, then return. This is the official Ithilien battle-view and coney-cooking area; there is no surviving set. Allow about 1.6 km / 50 min plus 12 km each way from Queenstown.&quot; },
+      { id: &quot;deerpark&quot;, name: &quot;Deer Park Heights&quot;, date: &quot;8 Jan&quot;, type: &quot;lotr&quot;, coords: [168.7040, -45.0040], label: false, dx: 24, dy: 10, anchor: &quot;start&quot;, why: &quot;Book the 5 km one-way self-drive and allow two hours for numbered LOTR stops, tarn and summit panorama. The car supplies roughly 500 m elevation gain; walking is short.&quot; },
+      { id: &quot;glenorchy&quot;, name: &quot;Glenorchy / Paradise&quot;, date: &quot;8 Jan&quot;, type: &quot;lotr&quot;, coords: [168.3852, -44.8497], label: true, dx: -15, dy: -7, anchor: &quot;end&quot;, why: &quot;Target the 13:30, 4 h 15 guided tour for the red shed/wharf, Lothl&#243;rien forest, Isengard/Amon Hen context and private Arcadia Station access. Verify the 2027 meeting point and itinerary.&quot; }
+    ];
+
+    const byId = new Map(stops.map(d =&gt; [d.id, d]));
+    const waypoints = new Map([
+      [&quot;mount-somers&quot;, [171.4024, -43.7056]],
+      [&quot;geraldine&quot;, [171.2426, -44.0921]],
+      [&quot;fairlie&quot;, [170.8289, -44.0976]]
+    ]);
+    const coordsFor = id =&gt; byId.get(id)?.coords ?? waypoints.get(id);
+    const lineFeature = ids =&gt; ({ type: &quot;LineString&quot;, coordinates: ids.map(coordsFor) });
+    const tasRoad = [&quot;launceston&quot;, &quot;cataract&quot;, &quot;sheffield&quot;, &quot;cethana&quot;, &quot;cradle&quot;, &quot;marakoopa&quot;, &quot;oatlands&quot;, &quot;hobart&quot;, &quot;eaglehawk&quot;, &quot;portarthur&quot;, &quot;richmond&quot;, &quot;hobart&quot;, &quot;mountnelson&quot;, &quot;hobart&quot;];
+    const northRoad = [&quot;akl&quot;, &quot;hobbiton&quot;, &quot;rotorua&quot;, &quot;aratiatia&quot;, &quot;huka&quot;, &quot;tongariro&quot;, &quot;kaitoke&quot;, &quot;wellington&quot;];
+    const southRoad = [&quot;picton&quot;, &quot;kaikoura&quot;, &quot;christchurch&quot;, &quot;mount-somers&quot;, &quot;edoras&quot;, &quot;mount-somers&quot;, &quot;geraldine&quot;, &quot;fairlie&quot;, &quot;tekapo&quot;, &quot;pukaki&quot;, &quot;mtcook&quot;, &quot;tasmanview&quot;, &quot;twizel&quot;, &quot;claycliffs&quot;, &quot;lindis&quot;, &quot;wanaka&quot;, &quot;arrowtown&quot;, &quot;kawarau&quot;, &quot;queenstown&quot;, &quot;twelvemile&quot;, &quot;queenstown&quot;, &quot;deerpark&quot;, &quot;queenstown&quot;, &quot;glenorchy&quot;, &quot;queenstown&quot;];
+    const roads = [lineFeature(tasRoad), lineFeature(northRoad), lineFeature(southRoad)];
+    const ferry = lineFeature([&quot;wellington&quot;, &quot;picton&quot;]);
+    const flights = [
+      { ids: [&quot;sydney&quot;, &quot;launceston&quot;], label: &quot;26 Dec&quot; },
+      { ids: [&quot;hobart&quot;, &quot;akl&quot;], label: &quot;29 Dec&quot; },
+      { ids: [&quot;queenstown&quot;, &quot;sydney&quot;], label: &quot;9 Jan&quot; }
+    ];
+
+    const allCountries = feature(world, world.objects.features).features;
+    const countryId = d =&gt; d.properties.id ?? d.id;
+    const rectangle = ([west, north, east, south]) =&gt; ({
+      type: &quot;Polygon&quot;,
+      coordinates: [[[west, north], [east, north], [east, south], [west, south], [west, north]]]
+    });
+    const anchorLabels = stops.filter(d =&gt; d.label).map(d =&gt; d.id);
+    const anchorLabelsFor = ids =&gt; anchorLabels.filter(id =&gt; ids.includes(id));
+    const views = {
+      all: {
+        frame: rectangle([143, -31.8, 179.4, -47.2]),
+        countries: [&quot;AUS&quot;, &quot;NZL&quot;],
+        stops: stops.map(d =&gt; d.id),
+        labels: [&quot;sydney&quot;, &quot;launceston&quot;, &quot;cradle&quot;, &quot;hobart&quot;, &quot;akl&quot;, &quot;wellington&quot;, &quot;christchurch&quot;, &quot;edoras&quot;, &quot;twizel&quot;, &quot;queenstown&quot;],
+        roads,
+        ferry: true,
+        flights,
+        parallels: [-34, -46],
+        rotate: [-161, 0],
+        center: [0, -40]
+      },
+      tas: {
+        frame: rectangle([144.5, -40.3, 148.8, -43.8]),
+        countries: [&quot;AUS&quot;],
+        stops: tasRoad,
+        labels: [...anchorLabelsFor(tasRoad), &quot;marakoopa&quot;, &quot;oatlands&quot;],
+        roads: [lineFeature(tasRoad)],
+        ferry: false,
+        flights: [],
+        parallels: [-41, -43],
+        rotate: [-146.7, 0],
+        center: [0, -42]
+      },
+      nz: {
+        frame: rectangle([166.0, -33.7, 179.4, -47.7]),
+        countries: [&quot;NZL&quot;],
+        stops: [...northRoad, ...southRoad].filter(id =&gt; byId.has(id)),
+        labels: anchorLabelsFor([...northRoad, ...southRoad]),
+        roads: [lineFeature(northRoad), lineFeature(southRoad)],
+        ferry: true,
+        flights: [],
+        parallels: [-37.5, -45],
+        rotate: [-173, 0],
+        center: [0, -41]
+      }
+    };
+    let activeView = &quot;all&quot;;
+    let selectedId = &quot;sydney&quot;;
+    let zoomBehavior = null;
+    let currentZoom = d3.zoomIdentity;
+    let scene = null;
+
+    function category(type) {
+      return type === &quot;lotr&quot; ? &quot;LOTR priority&quot; : type === &quot;flight&quot; ? &quot;Trial flight&quot; : type === &quot;nature&quot; ? &quot;Nature / scenery&quot; : &quot;Transit / flight hub&quot;;
+    }
+
+    function selectStop(stop) {
+      selectedId = stop.id;
+      detailTitle.textContent = stop.name;
+      detailWhen.textContent = `${stop.date} &#183; ${category(stop.type)}`;
+      detailWhy.textContent = stop.why;
+      svg.selectAll(&quot;.stop-hit&quot;).classed(&quot;is-selected&quot;, d =&gt; d.id === stop.id);
+    }
+
+    function applyZoom(transform) {
+      currentZoom = transform;
+      zoomReadout.textContent = `${Math.round(transform.k * 100)}%`;
+      if (!scene) return;
+      scene.baseLayer.attr(&quot;transform&quot;, transform.toString());
+      scene.groups.attr(&quot;transform&quot;, d =&gt; `translate(${transform.apply(scene.projection(d.coords))})`);
+      scene.groups.selectAll(&quot;.leader, .place-label, .date-label&quot;)
+        .attr(&quot;display&quot;, d =&gt; scene.showLabel(d, transform.k) ? null : &quot;none&quot;);
+      scene.flightLabels
+        .attr(&quot;x&quot;, d =&gt; transform.apply(d.point)[0])
+        .attr(&quot;y&quot;, d =&gt; transform.apply(d.point)[1]);
+      scene.regionLabels
+        .attr(&quot;x&quot;, d =&gt; transform.apply(d.point)[0])
+        .attr(&quot;y&quot;, d =&gt; transform.apply(d.point)[1]);
+    }
+
+    function draw() {
+      const view = views[activeView];
+      const width = Math.max(320, root.querySelector(&quot;.map-wrap&quot;).getBoundingClientRect().width);
+      const narrow = width &lt; 480;
+      const height = activeView === &quot;nz&quot;
+        ? (narrow ? 620 : Math.max(650, Math.min(850, width * 0.85)))
+        : activeView === &quot;tas&quot;
+          ? (narrow ? 500 : Math.max(520, Math.min(680, width * 0.7)))
+          : (narrow ? 390 : Math.max(500, Math.min(650, width * 0.72)));
+      const side = narrow ? 18 : 34;
+      const top = narrow ? 20 : 28;
+      const bottom = narrow ? 28 : 36;
+      svg.attr(&quot;viewBox&quot;, `0 0 ${width} ${height}`).attr(&quot;height&quot;, height);
+      svg.selectAll(&quot;g.map-layer, defs.route-defs&quot;).remove();
+
+      const projection = d3.geoConicEqualArea()
+        .parallels(view.parallels)
+        .rotate(view.rotate)
+        .center(view.center)
+        .fitExtent([[side, top], [width - side, height - bottom]], view.frame)
+        .clipExtent([[2, 2], [width - 2, height - 2]]);
+      const path = d3.geoPath(projection);
+      const baseLayer = svg.append(&quot;g&quot;).attr(&quot;class&quot;, &quot;map-layer map-base&quot;);
+      const overlayLayer = svg.append(&quot;g&quot;).attr(&quot;class&quot;, &quot;map-layer map-overlay&quot;);
+
+      baseLayer.selectAll(&quot;path.country&quot;)
+        .data(allCountries.filter(d =&gt; view.countries.includes(countryId(d))))
+        .join(&quot;path&quot;)
+        .attr(&quot;class&quot;, &quot;country&quot;)
+        .attr(&quot;d&quot;, path);
+
+      baseLayer.selectAll(&quot;path.road&quot;)
+        .data(view.roads)
+        .join(&quot;path&quot;)
+        .attr(&quot;class&quot;, &quot;road&quot;)
+        .attr(&quot;d&quot;, path);
+
+      if (view.ferry) baseLayer.append(&quot;path&quot;).datum(ferry).attr(&quot;class&quot;, &quot;ferry&quot;).attr(&quot;d&quot;, path);
+
+      baseLayer.selectAll(&quot;path.air&quot;)
+        .data(view.flights)
+        .join(&quot;path&quot;)
+        .attr(&quot;class&quot;, &quot;air&quot;)
+        .attr(&quot;d&quot;, d =&gt; path(lineFeature(d.ids)));
+
+      const flightAnnotations = [];
+      const labelFlight = (flight, fraction, dx, dy) =&gt; {
+        const a = projection(coordsFor(flight.ids[0]));
+        const b = projection(coordsFor(flight.ids[1]));
+        flightAnnotations.push({
+          text: flight.label,
+          point: [a[0] + (b[0] - a[0]) * fraction + dx, a[1] + (b[1] - a[1]) * fraction + dy]
+        });
+      };
+      const regionAnnotations = [];
+      if (!narrow &amp;&amp; activeView === &quot;all&quot;) {
+        labelFlight(view.flights[0], .52, 0, -8);
+        labelFlight(view.flights[1], .5, 0, -9);
+        labelFlight(view.flights[2], .45, 0, 14);
+        const tasLabel = projection([146.55, -40.25]);
+        const nzLabel = projection([172.9, -35.1]);
+        regionAnnotations.push({ text: &quot;TASMANIA&quot;, point: tasLabel }, { text: &quot;NEW ZEALAND&quot;, point: nzLabel });
+      }
+      const flightLabels = overlayLayer.selectAll(&quot;text.flight-label&quot;)
+        .data(flightAnnotations)
+        .join(&quot;text&quot;)
+        .attr(&quot;class&quot;, &quot;flight-label&quot;)
+        .attr(&quot;x&quot;, d =&gt; d.point[0])
+        .attr(&quot;y&quot;, d =&gt; d.point[1])
+        .attr(&quot;text-anchor&quot;, &quot;middle&quot;)
+        .text(d =&gt; d.text);
+      const regionLabels = overlayLayer.selectAll(&quot;text.region-label&quot;)
+        .data(regionAnnotations)
+        .join(&quot;text&quot;)
+        .attr(&quot;class&quot;, &quot;region-label&quot;)
+        .attr(&quot;x&quot;, d =&gt; d.point[0])
+        .attr(&quot;y&quot;, d =&gt; d.point[1])
+        .attr(&quot;text-anchor&quot;, &quot;middle&quot;)
+        .text(d =&gt; d.text);
+
+      const labelLayout = d =&gt; {
+        if (activeView === &quot;tas&quot;) {
+          if (d.id === &quot;cradle&quot;) return { ...d, dx: -22, dy: -20, anchor: &quot;end&quot; };
+          if (d.id === &quot;launceston&quot;) return { ...d, dx: 18, dy: -12, anchor: &quot;start&quot; };
+          if (d.id === &quot;cataract&quot;) return { ...d, dx: -22, dy: 20, anchor: &quot;end&quot; };
+          if (d.id === &quot;cethana&quot;) return { ...d, dx: 24, dy: -10, anchor: &quot;start&quot; };
+          if (d.id === &quot;marakoopa&quot;) return { ...d, dx: 24, dy: 20, anchor: &quot;start&quot; };
+          if (d.id === &quot;oatlands&quot;) return { ...d, dx: 18, dy: -7, anchor: &quot;start&quot; };
+          if (d.id === &quot;hobart&quot;) return { ...d, dx: -18, dy: -10, anchor: &quot;end&quot; };
+          if (d.id === &quot;portarthur&quot;) return { ...d, dx: 18, dy: 15, anchor: &quot;start&quot; };
+          if (d.id === &quot;richmond&quot;) return { ...d, dx: 20, dy: -13, anchor: &quot;start&quot; };
+          if (d.id === &quot;mountnelson&quot;) return { ...d, dx: -24, dy: 22, anchor: &quot;end&quot; };
+          return { ...d, dx: 18, dy: 8, anchor: &quot;start&quot; };
+        }
+        if (activeView === &quot;nz&quot;) {
+          const nz = {
+            akl: [-18, -18, &quot;end&quot;], hobbiton: [-18, -8, &quot;end&quot;], rotorua: [18, 5, &quot;start&quot;],
+            aratiatia: [20, -14, &quot;start&quot;], huka: [18, 8, &quot;start&quot;], tongariro: [-18, 4, &quot;end&quot;], kaitoke: [18, -16, &quot;start&quot;],
+            wellington: [18, 10, &quot;start&quot;], kaikoura: [18, 9, &quot;start&quot;],
+            picton: [-18, 16, &quot;end&quot;], christchurch: [18, 0, &quot;start&quot;], edoras: [-18, -28, &quot;end&quot;],
+            tekapo: [-18, 26, &quot;end&quot;], pukaki: [-18, -20, &quot;end&quot;], mtcook: [-18, -2, &quot;end&quot;], tasmanview: [18, -16, &quot;start&quot;],
+            twizel: [18, 18, &quot;start&quot;], claycliffs: [24, -16, &quot;start&quot;], lindis: [-36, 12, &quot;end&quot;], wanaka: [-18, -22, &quot;end&quot;],
+            arrowtown: [28, -30, &quot;start&quot;], kawarau: [28, 30, &quot;start&quot;], queenstown: [-24, 24, &quot;end&quot;], twelvemile: [-28, -18, &quot;end&quot;],
+            deerpark: [30, 2, &quot;start&quot;], glenorchy: [-18, -4, &quot;end&quot;]
+          }[d.id] ?? [16, -8, &quot;start&quot;];
+          if (narrow &amp;&amp; d.id === &quot;wellington&quot;) return { ...d, dx: -16, dy: -8, anchor: &quot;end&quot; };
+          if (narrow &amp;&amp; d.id === &quot;edoras&quot;) return { ...d, dx: 16, dy: -25, anchor: &quot;start&quot; };
+          if (narrow &amp;&amp; d.id === &quot;glenorchy&quot;) return { ...d, dx: 16, dy: -9, anchor: &quot;start&quot; };
+          return { ...d, dx: nz[0], dy: nz[1], anchor: nz[2] };
+        }
+        if (activeView === &quot;all&quot; &amp;&amp; d.id === &quot;launceston&quot;) return { ...d, dx: 15, dy: -24, anchor: &quot;start&quot; };
+        if (activeView === &quot;all&quot; &amp;&amp; d.id === &quot;cradle&quot;) return { ...d, dx: -14, dy: 11, anchor: &quot;end&quot; };
+        if (activeView === &quot;all&quot; &amp;&amp; d.id === &quot;wellington&quot;) return { ...d, dx: -14, dy: -11, anchor: &quot;end&quot; };
+        if (activeView === &quot;all&quot; &amp;&amp; d.id === &quot;twizel&quot;) return { ...d, dx: 16, dy: -2, anchor: &quot;start&quot; };
+        if (activeView === &quot;all&quot; &amp;&amp; d.id === &quot;queenstown&quot;) return { ...d, dx: 14, dy: 24, anchor: &quot;start&quot; };
+        if (activeView === &quot;all&quot; &amp;&amp; d.id === &quot;hobart&quot;) return { ...d, dx: 14, dy: 18, anchor: &quot;start&quot; };
+        if (!narrow) return d;
+        if (d.id === &quot;sydney&quot;) return { ...d, dx: -10, dy: -11, anchor: &quot;end&quot; };
+        if (d.id === &quot;cradle&quot;) return { ...d, dx: 12, dy: -12, anchor: &quot;start&quot; };
+        if (d.id === &quot;hobart&quot;) return { ...d, dx: 12, dy: 16, anchor: &quot;start&quot; };
+        if (d.id === &quot;akl&quot;) return { ...d, dx: -12, dy: -10, anchor: &quot;end&quot; };
+        if (d.id === &quot;wellington&quot;) return { ...d, dx: -12, dy: -8, anchor: &quot;end&quot; };
+        if (d.id === &quot;edoras&quot;) return { ...d, dx: -12, dy: -14, anchor: &quot;end&quot; };
+        if (d.id === &quot;arrowtown&quot;) return { ...d, dx: 16, dy: -18, anchor: &quot;start&quot; };
+        if (d.id === &quot;queenstown&quot;) return { ...d, dx: -16, dy: 22, anchor: &quot;end&quot; };
+        return { ...d, dx: 12, dy: -10, anchor: &quot;start&quot; };
+      };
+      const narrowLabels = activeView === &quot;all&quot;
+        ? [&quot;sydney&quot;, &quot;cradle&quot;, &quot;hobart&quot;, &quot;akl&quot;, &quot;wellington&quot;, &quot;edoras&quot;, &quot;twizel&quot;, &quot;queenstown&quot;]
+        : activeView === &quot;tas&quot;
+          ? tasRoad
+          : [&quot;akl&quot;, &quot;hobbiton&quot;, &quot;rotorua&quot;, &quot;tongariro&quot;, &quot;wellington&quot;, &quot;christchurch&quot;, &quot;edoras&quot;, &quot;twizel&quot;, &quot;queenstown&quot;, &quot;glenorchy&quot;];
+      const labelThreshold = d =&gt; {
+        const primary = view.labels.includes(d.id);
+        if (activeView === &quot;nz&quot;) {
+          if (primary) return narrow &amp;&amp; !narrowLabels.includes(d.id) ? 1.35 : 1;
+          return ({
+            picton: 1.25,
+            tekapo: 1.3,
+            mtcook: 1.3,
+            twizel: 1.45,
+            wanaka: 1.45,
+            aratiatia: 2.1,
+            huka: 1.8,
+            kaitoke: 1.8,
+            tasmanview: 2.4,
+            claycliffs: 1.8,
+            deerpark: 2.4,
+            pukaki: 1.75,
+            lindis: 1.75,
+            arrowtown: 2.1,
+            kawarau: 2.4,
+            twelvemile: 2.4
+          })[d.id] ?? 2.2;
+        }
+        if (activeView === &quot;tas&quot;) {
+          if (primary) return narrow &amp;&amp; !narrowLabels.includes(d.id) ? 1.3 : 1;
+          return ({ cataract: 2.2, sheffield: 1.35, cethana: 1.8, richmond: 1.8, mountnelson: 2.5, eaglehawk: 1.35 })[d.id] ?? 2;
+        }
+        if (primary) return narrow &amp;&amp; !narrowLabels.includes(d.id) ? 1.8 : 1;
+        return 2.5;
+      };
+      const showLabel = (d, scale = currentZoom.k) =&gt; scale &gt;= labelThreshold(d);
+      const visibleStops = stops.filter(d =&gt; view.stops.includes(d.id));
+
+      const groups = overlayLayer.selectAll(&quot;g.stop-hit&quot;)
+        .data(visibleStops)
+        .join(&quot;g&quot;)
+        .attr(&quot;class&quot;, d =&gt; `stop-hit${d.id === selectedId ? &quot; is-selected&quot; : &quot;&quot;}`)
+        .attr(&quot;transform&quot;, d =&gt; `translate(${projection(d.coords)})`)
+        .attr(&quot;data-tooltip&quot;, d =&gt; `${d.date} — ${d.name}`)
+        .on(&quot;click&quot;, (_, d) =&gt; selectStop(d));
+
+      groups.append(&quot;line&quot;)
+        .attr(&quot;class&quot;, &quot;leader&quot;)
+        .attr(&quot;x1&quot;, d =&gt; labelLayout(d).dx &gt; 0 ? 7 : -7)
+        .attr(&quot;y1&quot;, 0)
+        .attr(&quot;x2&quot;, d =&gt; labelLayout(d).dx &gt; 0 ? labelLayout(d).dx - 4 : labelLayout(d).dx + 4)
+        .attr(&quot;y2&quot;, d =&gt; labelLayout(d).dy)
+        .attr(&quot;display&quot;, d =&gt; showLabel(d) ? null : &quot;none&quot;);
+
+      groups.append(&quot;circle&quot;).attr(&quot;class&quot;, &quot;marker-halo&quot;).attr(&quot;r&quot;, narrow ? 7 : 8);
+      groups.append(&quot;circle&quot;).attr(&quot;class&quot;, d =&gt; `marker-core ${d.type}`).attr(&quot;r&quot;, narrow ? 4 : 4.5);
+
+      groups.append(&quot;text&quot;)
+        .attr(&quot;class&quot;, &quot;place-label&quot;)
+        .attr(&quot;x&quot;, d =&gt; labelLayout(d).dx)
+        .attr(&quot;y&quot;, d =&gt; labelLayout(d).dy - 2)
+        .attr(&quot;text-anchor&quot;, d =&gt; labelLayout(d).anchor)
+        .attr(&quot;display&quot;, d =&gt; showLabel(d) ? null : &quot;none&quot;)
+        .text(d =&gt; activeView === &quot;all&quot; ? ({
+          cradle: &quot;Cradle&quot;, wellington: &quot;Wellington&quot;, edoras: &quot;Edoras&quot;,
+          queenstown: &quot;Queenstown&quot;
+        }[d.id] ?? d.name) : d.name);
+
+      groups.append(&quot;text&quot;)
+        .attr(&quot;class&quot;, &quot;date-label&quot;)
+        .attr(&quot;x&quot;, d =&gt; labelLayout(d).dx)
+        .attr(&quot;y&quot;, d =&gt; labelLayout(d).dy + 12)
+        .attr(&quot;text-anchor&quot;, d =&gt; labelLayout(d).anchor)
+        .attr(&quot;display&quot;, d =&gt; showLabel(d) ? null : &quot;none&quot;)
+        .text(d =&gt; d.date);
+
+      scene = { projection, baseLayer, groups, flightLabels, regionLabels, showLabel };
+      zoomBehavior = d3.zoom()
+        .scaleExtent([1, 8])
+        .extent([[0, 0], [width, height]])
+        .translateExtent([[0, 0], [width, height]])
+        .on(&quot;zoom&quot;, event =&gt; applyZoom(event.transform));
+      svg.call(zoomBehavior);
+      svg.call(zoomBehavior.transform, currentZoom);
+    }
+
+    const tabs = [...root.querySelectorAll(&quot;[data-map-view]&quot;)];
+    const panel = root.querySelector(&quot;#anz-map-panel&quot;);
+    tabs.forEach(tab =&gt; {
+      tab.addEventListener(&quot;click&quot;, () =&gt; {
+        activeView = tab.dataset.mapView;
+        currentZoom = d3.zoomIdentity;
+        tabs.forEach(item =&gt; {
+          const chosen = item === tab;
+          item.classList.toggle(&quot;active&quot;, chosen);
+          item.setAttribute(&quot;aria-selected&quot;, String(chosen));
+        });
+        panel.setAttribute(&quot;aria-labelledby&quot;, tab.id);
+        const view = views[activeView];
+        if (!view.stops.includes(selectedId)) selectStop(byId.get(view.stops[0]));
+        draw();
+      });
+    });
+
+    const zoomBy = factor =&gt; {
+      if (!zoomBehavior) return;
+      svg.transition().duration(180).call(zoomBehavior.scaleBy, factor);
+    };
+    zoomIn.addEventListener(&quot;click&quot;, () =&gt; zoomBy(1.5));
+    zoomOut.addEventListener(&quot;click&quot;, () =&gt; zoomBy(1 / 1.5));
+    zoomReset.addEventListener(&quot;click&quot;, () =&gt; {
+      if (!zoomBehavior) return;
+      svg.transition().duration(180).call(zoomBehavior.transform, d3.zoomIdentity);
+    });
+
+    const observer = new ResizeObserver(draw);
+    observer.observe(root.querySelector(&quot;.map-wrap&quot;));
+    draw();
+  &lt;/script&gt;
+&lt;/div&gt;
+
+&lt;script src=&quot;https://unpkg.com/@floating-ui/core@1.7.3/dist/floating-ui.core.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;https://unpkg.com/@floating-ui/dom@1.7.4/dist/floating-ui.dom.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  if (window.FloatingUIDOM == null) {
+    return;
+  }
+  const { autoUpdate, computePosition, flip, offset, shift, size } =
+    window.FloatingUIDOM;
+  const tooltipPlacements = new Set([&quot;top&quot;, &quot;right&quot;, &quot;bottom&quot;, &quot;left&quot;]);
+  const tooltipId = `codex-visualization-tooltip-${
+    window.crypto?.randomUUID?.() ?? Date.now().toString(36)
+  }`;
+  const tooltipGap = 5;
+  const hoverDelay = 700;
+  const skipDelay = 300;
+  let activeTrigger = null;
+  let pendingTrigger = null;
+  let tooltip = null;
+  let openTimeout = null;
+  let autoUpdateCleanup = null;
+  let positionRequest = 0;
+  let skipDelayUntil = 0;
+  let lastPointerWasTouch = false;
+  let pinnedByTouch = false;
+
+  const getTrigger = (target) =&gt;
+    target?.nodeType === Node.ELEMENT_NODE
+      ? target.closest(&quot;[data-tooltip]&quot;)
+      : null;
+  const containsTarget = (trigger, target) =&gt;
+    target?.nodeType != null &amp;&amp; trigger.contains(target);
+  const getContent = (trigger) =&gt;
+    trigger.getAttribute(&quot;data-tooltip&quot;)?.trim() ?? &quot;&quot;;
+  const getPlacement = (trigger) =&gt; {
+    const placement = trigger.getAttribute(&quot;data-tooltip-placement&quot;);
+    return tooltipPlacements.has(placement) ? placement : &quot;top&quot;;
+  };
+  const getTooltip = () =&gt; {
+    if (tooltip == null) {
+      tooltip = document.createElement(&quot;div&quot;);
+      tooltip.id = tooltipId;
+      tooltip.className = &quot;tooltip&quot;;
+      tooltip.setAttribute(&quot;role&quot;, &quot;tooltip&quot;);
+    }
+    return tooltip;
+  };
+  const setDescribedBy = (trigger, described) =&gt; {
+    const ids = new Set(
+      (trigger.getAttribute(&quot;aria-describedby&quot;) ?? &quot;&quot;)
+        .split(/\s+/)
+        .filter(Boolean),
+    );
+    if (described) {
+      ids.add(tooltipId);
+    } else {
+      ids.delete(tooltipId);
+    }
+    if (ids.size === 0) {
+      trigger.removeAttribute(&quot;aria-describedby&quot;);
+    } else {
+      trigger.setAttribute(&quot;aria-describedby&quot;, [...ids].join(&quot; &quot;));
+    }
+  };
+  const clearOpenTimeout = () =&gt; {
+    if (openTimeout != null) {
+      window.clearTimeout(openTimeout);
+      openTimeout = null;
+    }
+    pendingTrigger = null;
+  };
+  const closeTooltip = (activateSkipDelay = true) =&gt; {
+    clearOpenTimeout();
+    pinnedByTouch = false;
+    positionRequest += 1;
+    autoUpdateCleanup?.();
+    autoUpdateCleanup = null;
+    if (activeTrigger == null) {
+      return;
+    }
+    setDescribedBy(activeTrigger, false);
+    activeTrigger = null;
+    tooltip?.remove();
+    if (activateSkipDelay) {
+      skipDelayUntil = Date.now() + skipDelay;
+    }
+  };
+  const updatePosition = (trigger, floating) =&gt; {
+    const request = ++positionRequest;
+    void computePosition(trigger, floating, {
+      middleware: [
+        offset(tooltipGap),
+        flip({ padding: tooltipGap }),
+        shift({ padding: tooltipGap }),
+        size({
+          padding: tooltipGap,
+          apply({ availableHeight, availableWidth, elements }) {
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-width&quot;,
+              `${Math.max(0, availableWidth)}px`,
+            );
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-height&quot;,
+              `${Math.max(0, availableHeight)}px`,
+            );
+          },
+        }),
+      ],
+      placement: getPlacement(trigger),
+      strategy: &quot;fixed&quot;,
+    })
+      .then(({ x, y }) =&gt; {
+        if (activeTrigger !== trigger || request !== positionRequest) {
+          return;
+        }
+        const scale = window.devicePixelRatio || 1;
+        floating.style.transform = `translate(${Math.round(x * scale) / scale}px, ${Math.round(y * scale) / scale}px)`;
+        floating.style.visibility = &quot;visible&quot;;
+      })
+      .catch(() =&gt; {
+        if (activeTrigger === trigger &amp;&amp; request === positionRequest) {
+          closeTooltip(false);
+        }
+      });
+  };
+  const openTooltip = (trigger) =&gt; {
+    const content = getContent(trigger);
+    if (!trigger.isConnected || content.length === 0) {
+      return;
+    }
+    clearOpenTimeout();
+    if (activeTrigger === trigger) {
+      return;
+    }
+    closeTooltip();
+    const floating = getTooltip();
+    floating.textContent = content;
+    floating.style.visibility = &quot;hidden&quot;;
+    floating.style.transform = &quot;translate(0, 0)&quot;;
+    document.body.appendChild(floating);
+    activeTrigger = trigger;
+    setDescribedBy(trigger, true);
+    autoUpdateCleanup = autoUpdate(trigger, floating, () =&gt; {
+      updatePosition(trigger, floating);
+    });
+  };
+  const requestOpen = (trigger, immediate = false) =&gt; {
+    if (
+      getContent(trigger).length === 0 ||
+      activeTrigger === trigger ||
+      pendingTrigger === trigger
+    ) {
+      return;
+    }
+    clearOpenTimeout();
+    pendingTrigger = trigger;
+    const delay =
+      immediate || activeTrigger != null || Date.now() &lt; skipDelayUntil
+        ? 0
+        : hoverDelay;
+    if (delay === 0) {
+      openTooltip(trigger);
+      return;
+    }
+    openTimeout = window.setTimeout(() =&gt; {
+      openTimeout = null;
+      pendingTrigger = null;
+      openTooltip(trigger);
+    }, delay);
+  };
+  const handlePointerOpen = (event) =&gt; {
+    if (event.pointerType === &quot;touch&quot;) {
+      return;
+    }
+    const trigger = getTrigger(event.target);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    requestOpen(trigger);
+  };
+  const handlePointer = (event) =&gt; {
+    lastPointerWasTouch =
+      event.type === &quot;pointerdown&quot; &amp;&amp; event.pointerType === &quot;touch&quot;;
+  };
+  const handleTouchClick = (event) =&gt; {
+    const isTouch = event.pointerType === &quot;touch&quot; || lastPointerWasTouch;
+    lastPointerWasTouch = false;
+    if (!isTouch || event.detail === 0) {
+      return;
+    }
+    const trigger = getTrigger(event.target);
+    if (
+      trigger == null ||
+      !trigger.isConnected ||
+      getContent(trigger).length === 0 ||
+      (pinnedByTouch &amp;&amp; activeTrigger === trigger)
+    ) {
+      if (pinnedByTouch) {
+        closeTooltip();
+      }
+      return;
+    }
+    openTooltip(trigger);
+    pinnedByTouch = activeTrigger === trigger;
+    window.setTimeout(() =&gt; {
+      if (activeTrigger === trigger &amp;&amp; !trigger.isConnected) {
+        closeTooltip(false);
+      }
+    }, 0);
+  };
+  const handleLeave = (event) =&gt; {
+    if (pinnedByTouch) {
+      return;
+    }
+    const trigger = getTrigger(event.target);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handleFocusIn = (event) =&gt; {
+    const trigger = getTrigger(event.target);
+    if (trigger?.matches(&quot;:focus-visible&quot;)) {
+      requestOpen(trigger, true);
+    }
+  };
+  const handleKeyDown = (event) =&gt; {
+    if (event.key === &quot;Escape&quot;) {
+      closeTooltip();
+    }
+  };
+  const handleContextMenu = (event) =&gt; {
+    lastPointerWasTouch = false;
+    const trigger = getTrigger(event.target);
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const destroy = () =&gt; {
+    closeTooltip(false);
+    lastPointerWasTouch = false;
+    document.removeEventListener(&quot;pointerover&quot;, handlePointerOpen);
+    document.removeEventListener(&quot;pointerdown&quot;, handlePointer);
+    document.removeEventListener(&quot;pointercancel&quot;, handlePointer);
+    document.removeEventListener(&quot;click&quot;, handleTouchClick);
+    document.removeEventListener(&quot;pointerout&quot;, handleLeave);
+    document.removeEventListener(&quot;focusin&quot;, handleFocusIn);
+    document.removeEventListener(&quot;focusout&quot;, handleLeave);
+    document.removeEventListener(&quot;keydown&quot;, handleKeyDown);
+    document.removeEventListener(&quot;contextmenu&quot;, handleContextMenu);
+    tooltip = null;
+  };
+
+  document.addEventListener(&quot;pointerover&quot;, handlePointerOpen);
+  document.addEventListener(&quot;pointerdown&quot;, handlePointer);
+  document.addEventListener(&quot;pointercancel&quot;, handlePointer);
+  document.addEventListener(&quot;click&quot;, handleTouchClick);
+  document.addEventListener(&quot;pointerout&quot;, handleLeave);
+  document.addEventListener(&quot;focusin&quot;, handleFocusIn);
+  document.addEventListener(&quot;focusout&quot;, handleLeave);
+  document.addEventListener(&quot;keydown&quot;, handleKeyDown);
+  document.addEventListener(&quot;contextmenu&quot;, handleContextMenu);
+  window.addEventListener(&quot;pagehide&quot;, destroy, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-tabs&quot;&gt;
+(() =&gt; {
+  const selector = &#39;.nav[role=&quot;tablist&quot;] [role=&quot;tab&quot;]&#39;;
+  const disabled = &#39;:disabled,[aria-disabled=&quot;true&quot;]&#39;;
+  const selectTab = (selected) =&gt; {
+    const panelId = selected.getAttribute(&quot;aria-controls&quot;);
+    for (const tab of selected.closest(&#39;[role=&quot;tablist&quot;]&#39;).querySelectorAll(&#39;[role=&quot;tab&quot;]&#39;)) {
+      const active = tab === selected;
+      tab.classList.toggle(&quot;active&quot;, active);
+      tab.setAttribute(&quot;aria-selected&quot;, String(active));
+      const id = tab.getAttribute(&quot;aria-controls&quot;);
+      const panel = id &amp;&amp; document.getElementById(id);
+      if (panel != null) {
+        panel.hidden = id !== panelId;
+        if (!panel.hidden &amp;&amp; selected.id) {
+          panel.setAttribute(&quot;aria-labelledby&quot;, selected.id);
+        }
+      }
+    }
+  };
+  const interact = (event) =&gt; {
+    const tab = event.target?.closest?.(selector);
+    if (event.defaultPrevented || tab == null || tab.matches(disabled)) {
+      return;
+    }
+    if (event.type === &quot;click&quot;) {
+      selectTab(tab);
+      return;
+    }
+    const tabs = Array.from(
+      tab.closest(&#39;[role=&quot;tablist&quot;]&#39;).querySelectorAll(&#39;[role=&quot;tab&quot;]&#39;),
+    ).filter((candidate) =&gt; !candidate.matches(disabled));
+    const current = tabs.indexOf(tab);
+    let next;
+    if (event.key === &quot;ArrowRight&quot; || event.key === &quot;ArrowDown&quot;) {
+      next = (current + 1) % tabs.length;
+    } else if (event.key === &quot;ArrowLeft&quot; || event.key === &quot;ArrowUp&quot;) {
+      next = (current + tabs.length - 1) % tabs.length;
+    } else if (event.key === &quot;Home&quot;) {
+      next = 0;
+    } else if (event.key === &quot;End&quot;) {
+      next = tabs.length - 1;
+    } else {
+      return;
+    }
+    event.preventDefault();
+    tabs[next].focus();
+    selectTab(tabs[next]);
+  };
+
+  for (const list of document.querySelectorAll(&#39;.nav[role=&quot;tablist&quot;]&#39;)) {
+    const selected =
+      list.querySelector(&#39;[role=&quot;tab&quot;][aria-selected=&quot;true&quot;]&#39;) ??
+      list.querySelector(&#39;[role=&quot;tab&quot;].active&#39;) ??
+      list.querySelector(&#39;[role=&quot;tab&quot;]&#39;);
+    if (selected != null) {
+      selectTab(selected);
+    }
+  }
+  document.addEventListener(&quot;click&quot;, interact);
+  document.addEventListener(&quot;keydown&quot;, interact);
+  window.addEventListener(&quot;pagehide&quot;, () =&gt; {
+    document.removeEventListener(&quot;click&quot;, interact);
+    document.removeEventListener(&quot;keydown&quot;, interact);
+  }, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-lucide&quot; async src=&quot;https://unpkg.com/lucide@1.17.0/dist/umd/lucide.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  const initialize = () =&gt; {
+    globalThis.lucide?.createIcons({ attrs: { width: 16, height: 16 } });
+  };
+  if (globalThis.lucide != null) {
+    initialize();
+    return;
+  }
+  document
+    .getElementById(&quot;codex-visualization-lucide&quot;)
+    ?.addEventListener(&quot;load&quot;, initialize, { once: true });
+})();
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe>
+</body>
+</html>
