@@ -35,7 +35,7 @@
 ### Date-sensitive experiences
 
 - Milford Sound cruise on 28 Dec.
-- Glenorchy/Paradise four-wheel-drive LOTR tour on 27 Dec; this avoids taking the rental onto questionable unsealed roads.
+- Guided Glenorchy/Paradise LOTR tour on 27 Dec. The operator carries you in a comfortable 4WD van; you are not booking a self-drive or technical off-road experience. The tour also avoids taking the rental onto questionable unsealed/private approaches.
 - Deer Park Heights self-drive slot on 26 Dec.
 - Wētā Workshop on the first practical 5 Jan tour. The 4 Jan ferry/airport/licence-verification sequence makes a same-day tour unrealistic.
 - Rotorua trial flight on 7 Jan, with a weather/rebooking policy.
@@ -111,7 +111,7 @@ This is a scenic, drive-heavy first day with short walks rather than a punishing
 
 ## Day 3 — Sunday 27 December: Glenorchy and Paradise LOTR day
 
-Use a guided four-wheel-drive tour. The value is access, film-location interpretation and removing rental-contract anxiety on the rougher Paradise approaches.
+Use a guided tour. Pure Glenorchy happens to transport guests in comfortable 4WD vans, but the value is the guide, exclusive Arcadia Station access, film-location interpretation and avoiding rental-contract anxiety on the rougher/private Paradise approaches—not a need for you to drive off-road.
 
 | Time | Plan |
 |---|---|
@@ -120,7 +120,7 @@ Use a guided four-wheel-drive tour. The value is access, film-location interpret
 | 11:00–12:15 | **Proper seated lunch in Queenstown.** Preserve this even if Skyline runs late. |
 | 12:15–13:00 | Return to the hotel or operator area, use toilets and reset before the tour. |
 | 13:15 | Reach the operator's Queenstown meeting point. |
-| **Target 13:30–18:00** | **Pure Glenorchy half-day LOTR tour — book/verify this session.** Guided 4WD access to Glenorchy, Paradise and private Arcadia Station; ask for Isengard/Dart Valley viewpoints, Lothlórien country and short photo stops. Advertised walking is limited to short walks of up to about 15–20 minutes; tell the operator about the group's preference for minimal walking. |
+| **Target 13:30–18:00** | **Pure Glenorchy half-day LOTR tour — book/verify this session.** Travel as passengers in the operator's comfortable 4WD van to Glenorchy, Paradise and its exclusive private Arcadia Station locations. This is primarily a guided scenic/film-location tour, not a technical off-road activity. Ask for Isengard/Dart Valley viewpoints, Lothlórien country and short photo stops. Advertised walking is limited to short walks of up to about 15–20 minutes; tell the operator about the group's preference for minimal walking. |
 | 18:00–19:00 | Return to Queenstown and have a proper early dinner. Skyline is no longer an evening option because the repositioning drive is more valuable. |
 | **19:00–21:15** | **Queenstown → Te Anau, about 171 km / allow 2 h 15.** The guided operator has done the afternoon driving, so use the remaining summer light to reposition. Stop immediately if sleepy; do not compress the road time. Search the booked Te Anau accommodation directly. |
 | 21:15 onward | Check in, shower and sleep. Prepare tomorrow's Milford day-bag tonight only if it has not already been packed. |
