@@ -23,7 +23,7 @@
 
 ### Book immediately
 
-1. **Accommodation:** Queenstown first, then Te Anau, Dunedin, Twizel, Tekapo, Christchurch, Picton, Wellington, National Park/Whakapapa, Taupō, Rotorua and Auckland Airport.
+1. **Accommodation:** Queenstown first, then Te Anau, Invercargill, Dunedin, Twizel, Tekapo, Christchurch, Picton, Wellington, National Park/Whakapapa, Taupō, Rotorua and Auckland Airport.
 2. **Peak attractions:** Deer Park Heights, Glenorchy/Paradise LOTR tour, Milford cruise, Wētā Workshop, Rotorua trial flight, Te Puia evening experience and Hobbiton.
 
 ### Transport already settled
@@ -34,7 +34,7 @@
 
 ### Date-sensitive experiences
 
-- Milford Sound cruise on 29 Dec.
+- Milford Sound cruise on 28 Dec.
 - Glenorchy/Paradise four-wheel-drive LOTR tour on 27 Dec; this avoids taking the rental onto questionable unsealed roads.
 - Deer Park Heights self-drive slot on 26 Dec.
 - Wētā Workshop on the first practical 5 Jan tour. The 4 Jan ferry/airport/licence-verification sequence makes a same-day tour unrealistic.
@@ -66,7 +66,7 @@ The friend does not drive. Any solo extension must begin and end at the same pla
 - **Whakapapa — good split:** the friend waits around the village/lodge area while the primary driver does the Taranaki Falls loop. By this point the joining driver can share later driving only if Omega has completed her licence check.
 - **Redwoods — good split:** use the visitor-centre area as the reunion point; the friend takes the short loop while the primary driver uses a longer trail.
 - **Mount Sunday/Edoras — poor split:** the car park is remote with limited facilities. Keep this as a short shared lower approach, or climb only if the friend explicitly accepts waiting at the car; do not treat it like a café-based split.
-- **Milford Road and Clay Cliffs — stay together:** remote stops and patchy reception make separation poor value.
+- **Catlins solo walks — controlled split only:** the friend may wait in the locked car at Slope Point, McLean Falls or Nugget Point, but agree a firm return time and never leave him without water/phone access. Curio Bay has better visitor facilities.
 
 ## Day 1 — Friday 25 December: Sydney transit → Queenstown
 
@@ -121,99 +121,104 @@ Use a guided four-wheel-drive tour. The value is access, film-location interpret
 | 12:15–13:00 | Return to the hotel or operator area, use toilets and reset before the tour. |
 | 13:15 | Reach the operator's Queenstown meeting point. |
 | **Target 13:30–18:00** | **Pure Glenorchy half-day LOTR tour — book/verify this session.** Guided 4WD access to Glenorchy, Paradise and private Arcadia Station; ask for Isengard/Dart Valley viewpoints, Lothlórien country and short photo stops. Advertised walking is limited to short walks of up to about 15–20 minutes; tell the operator about the group's preference for minimal walking. |
-| 18:00–19:15 | Return to Queenstown and have a proper dinner. |
-| **About 19:30–21:15** | **Fallback only:** use Skyline here only if the morning visit was skipped and everyone still wants it. Otherwise keep the evening free for dinner and rest. |
+| 18:00–19:00 | Return to Queenstown and have a proper early dinner. Skyline is no longer an evening option because the repositioning drive is more valuable. |
+| **19:00–21:15** | **Queenstown → Te Anau, about 171 km / allow 2 h 15.** The guided operator has done the afternoon driving, so use the remaining summer light to reposition. Stop immediately if sleepy; do not compress the road time. Search the booked Te Anau accommodation directly. |
+| 21:15 onward | Check in, shower and sleep. Prepare tomorrow's Milford day-bag tonight only if it has not already been packed. |
 
-**Driving by you:** local only.  
-**Overnight:** Queenstown.  
+**Driving by you:** about 171 km / 2 h 15 after the guided tour.
+
+**Overnight:** Te Anau.
+
 **Must-do:** guided LOTR landscapes.  
 **Weather fallback:** Queenstown indoor/rest afternoon; ask the operator about moving the tour.
 
-## Day 4 — Monday 28 December: Queenstown → Te Anau
+## Day 4 — Monday 28 December: Milford Road + Milford Sound cruise
 
 | Time | Plan |
 |---|---|
-| 07:30–08:15 | Breakfast, check-out and supplies for Milford. |
-| 08:15–09:35 | **Queenstown → [`Five Rivers Café`](https://www.google.com/maps/search/?api=1&query=Five+Rivers+Cafe%2C+Southland%2C+New+Zealand), about 100 km / allow 1 h 20.** It lies directly beside the active SH6/SH97 route, so this is not a sightseeing detour. |
-| **09:35–09:55 · optional** | **Recommended single break: Five Rivers Café.** Use it for toilets, coffee and a 15–20-minute driver stretch. If everyone is comfortable and the café is closed or crowded, simply continue—the stop is useful rather than compulsory. |
-| 09:55–10:45 | **Five Rivers → Te Anau, about 70 km / allow 50–60 min.** Navigate first to the booked accommodation. If luggage cannot be left yet, use [`Fiordland National Park Visitor Centre, 1 Lakefront Drive`](https://www.google.com/maps/search/?api=1&query=Fiordland+National+Park+Visitor+Centre%2C+1+Lakefront+Drive%2C+Te+Anau). Use SH97/SH94. |
-| 10:45–11:00 | Leave bags at the accommodation if the room is not ready. |
-| 11:00–11:45 | **[`Punanga Manu o Te Anau / Te Anau Bird Sanctuary`](https://www.google.com/maps/search/?api=1&query=Punanga+Manu+o+Te+Anau)**. Drive to the small entrance car park rather than beginning at the visitor centre; walk only around the aviaries and takahē enclosure, about 500–800 m at your own pace. Parking is limited in peak summer, so skip rather than forcing the group into the 20-minute lakeside approach walk. |
-| 12:00–13:00 | Proper lunch in Te Anau. |
-| 13:00–13:30 | Reach [`RealNZ Visitor Centre, 85 Lakefront Drive`](https://www.google.com/maps/search/?api=1&query=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau); park and complete the required check-in. RealNZ asks guests to arrive 30 minutes before departure. |
-| **14:00–16:30** | **TARGET — Te Anau Glowworm Caves. Book in advance.** Return lake cruise plus the guided cave and glowworm-grotto experience. The cave is not a long-distance walk, but it contains steps, wet surfaces and a low entrance requiring significant bending. |
-| **17:00–17:32** | **Ata Whenua – Shadowland at [`Fiordland Cinema, 7 The Lane`](https://www.google.com/maps/search/?api=1&query=Fiordland+Cinema%2C+7+The+Lane%2C+Te+Anau).** Thirty-two-minute aerial film over remote Fiordland. Allow a few minutes to transfer from the RealNZ waterfront. |
-| **17:35–18:55 · optional** | **Recommended Lake Manapōuri choice:** drive about 21 km / 20 minutes each way to [`Pearl Harbour car park, View Street, Manapouri`](https://www.google.com/maps/search/?api=1&query=Pearl+Harbour+car+park%2C+View+Street%2C+Manapouri). Look across the lake from the wharf with almost no walking, or use part/all of the easy 30-minute Fraser Beach shoreline loop. Allow about 35–40 minutes at the lake and return to Te Anau; skip in poor weather or if the group needs rest. If Fraser Beach Road is temporarily closed, use Pearl Harbour and do not force the beach-road access. |
-| 19:00–20:15 | Proper dinner, then fuel the car and prepare offline Milford Road navigation. |
-| **20:50–21:50 · optional alternative** | **Choose this only if Manapōuri was skipped:** [`Te Anau Lions Park, 15 Mokonui Street`](https://www.google.com/maps/search/?api=1&query=Te+Anau+Lions+Park%2C+15+Mokonui+Street%2C+Te+Anau). Park beside the playground, cross to the lake edge and choose any short section of the flat waterfront path. This is a 0–800 m choose-your-own-distance outing; sunset is around 21:40. Do not do both lake outings merely to complete the list. |
-| **After about 23:00 · optional** | Stargaze only if the sky is clear and everyone is still awake. For a darker, car-accessible spot search [`Te Anau Boat Harbour, 177 Te Anau Terrace`](https://www.google.com/maps/search/?api=1&query=Te+Anau+Boat+Harbour%2C+177+Te+Anau+Terrace%2C+Te+Anau). Summer twilight lasts late, so earlier is not genuinely dark. Do not sacrifice sleep before Milford Road. |
-
-**Driving:** about 171 km / 2 h 30.  
-**Overnight:** Te Anau.  
-**Must-do:** position for Milford, Glowworm Caves and Ata Whenua.  
-**First cut:** late stargazing; **second cut:** the evening lake outing. Manapōuri is the more distinctive choice; Lions Park is the easier fallback. Preserve sleep and Milford readiness.
-
-## Day 5 — Tuesday 29 December: Milford Road + Milford Sound cruise
-
-This is the longest sightseeing day but the road itself is one of the trip's major experiences.
-
-| Time | Plan |
-|---|---|
-| 07:45 | Leave Te Anau with a full-enough tank and offline maps. Search: `Milford Sound Visitor Terminal`. |
-| 07:45–10:45 | **Te Anau → Milford, about 118 km / allow 3 h with stops.** Use Eglinton Valley and Mirror Lakes first; add Monkey Creek only if parking and weather cooperate. Do not estimate this road using the bare two-hour driving time. |
+| 06:45–07:30 | Breakfast and final weather/road check. The repositioning drive was completed last night, so this is the normal safe Milford departure. |
+| 07:45–10:45 | **Te Anau → Milford, about 118 km / allow 3 h with stops.** Use Eglinton Valley and Mirror Lakes first; add Monkey Creek only if parking and weather cooperate. |
 | 10:45–11:15 | Homer Tunnel/Chasm-area stop only where officially open and signed; continue if parking is chaotic. |
-| **11:15–12:00** | **Proper early lunch in Milford.** Use the Discover Milford Sound Information Centre & Café or a confirmed cruise meal; the visitor-terminal building itself has toilets and vending machines but no café. Do not leave lunch to chance in this remote location. |
-| 12:00–12:20 | Park, walk to the terminal and complete cruise check-in. Preserve the operator's stated cutoff. |
-| About 12:45–15:00 | **Milford Sound cruise.** Choose a nature-focused cruise of roughly two hours rather than the shortest harbour loop. |
-| 15:00–15:20 | **Driver reset before departure.** Use the Milford terminal toilets, drink water and eat a small snack before starting the return drive. |
-| 15:20–16:20 | **Milford → [`Lake Gunn Nature Walk car park`](https://www.google.com/maps/search/?api=1&query=Lake+Gunn+Nature+Walk+Car+Park), about 54 km / allow around 1 h.** |
-| **16:20–17:05 · optional** | **Lake Gunn Nature Walk:** easy, mostly flat 1.4 km / 45-minute forest-and-lake loop. Do it only if the driver is alert and the cruise returned on time; otherwise continue directly to Knobs Flat. |
-| 17:05–17:30 | **Lake Gunn → [`Knobs Flat amenity centre and toilets`](https://www.google.com/maps/search/?api=1&query=Knobs+Flat+amenity+centre+and+toilets%2C+Te+Anau+Milford+Highway).** Use a 10-minute toilet/driver reset if needed. |
-| 17:40–19:10 | **Knobs Flat → Te Anau.** The bare drive is normally shorter; the margin covers summer traffic and a cautious pace. If Lake Gunn was skipped, expect to return roughly 45 minutes earlier. |
-| 19:10 onward | Proper dinner in Te Anau. |
+| **11:15–12:00** | **Proper early lunch in Milford.** Use the Discover Milford Sound Information Centre & Café or a confirmed cruise meal; the visitor-terminal building itself has no café. |
+| 12:00–12:20 | Park, walk to the terminal and complete the operator's required check-in. |
+| About 12:45–15:00 | **Milford Sound nature cruise.** |
+| 15:00–15:20 | Driver reset, toilets, water and snack before departure. |
+| 15:20–16:20 | **Milford → [`Lake Gunn Nature Walk car park`](https://www.google.com/maps/search/?api=1&query=Lake+Gunn+Nature+Walk+Car+Park).** |
+| **16:20–17:05 · optional** | **Lake Gunn Nature Walk:** easy, mostly flat 1.4 km / about 45 minutes. Howard may do it solo while the friend waits, but skip if the cruise is late or the driver needs to continue. |
+| 17:05–17:40 | Continue via [`Knobs Flat amenity centre and toilets`](https://www.google.com/maps/search/?api=1&query=Knobs+Flat+amenity+centre+and+toilets%2C+Te+Anau+Milford+Highway); use a 10-minute reset if required. |
+| 17:40–19:10 | **Knobs Flat → Te Anau.** If Lake Gunn was skipped, expect to return roughly 45 minutes earlier. |
+| 19:10 onward | Proper dinner and sleep in Te Anau. |
 
-**Driving:** about 236 km / allow 5 h 30 including scenic stops.  
+**Driving:** about 236 km / allow 5 h 30 including scenic stops.
 **Overnight:** Te Anau.  
-**Must-do:** cruise and Milford Road.  
-**Cut rule:** roadside stops disappear before the cruise margin does.
+**Must-do:** Milford Road and cruise.
+**Cut rule:** Lake Gunn and roadside stops disappear before the cruise margin or driver rest.
 
-## Day 6 — Wednesday 30 December: Te Anau → Bluff → Invercargill → Dunedin
+## Day 5 — Tuesday 29 December: Te Anau experiences → Invercargill
 
-This is the far-south expansion that is genuinely worth the mileage: two drive-to Bluff viewpoints, Burt Munro's original Indian and a compact Dunedin heritage afternoon. The slower western Southern Scenic Route is deliberately excluded; use the direct sealed SH94/SH6/SH1 line.
+This converts the former positioning day into a low-driving experience day and moves the car south after the fixed Te Anau attractions, creating a genuine Catlins day tomorrow.
 
 | Time | Plan |
 |---|---|
-| 05:50–06:30 | Breakfast, check-out and load the car. Begin with fuel and water; this is not a sleep-in transfer day. |
-| 06:30–08:10 | **Te Anau → Winton, about 130 km / allow 1 h 40.** Use the direct SH94/SH6 route. |
-| 08:10–08:25 | **Driver break in Winton.** Toilets, water and a proper stretch. |
-| 08:25–09:15 | **Winton → [`Bluff Hill/Motupōhue Lookout`](https://www.google.com/maps/search/?api=1&query=Bluff+Hill+Lookout%2C+New+Zealand).** Drive the sealed Flagstaff Road to the summit parking area. |
-| 09:15–09:45 | **Bluff Hill lookout:** panoramic Foveaux Strait, Rakiura/Stewart Island and Southland views with minimal walking. |
-| 09:45–09:55 | **Bluff Hill → [`Stirling Point`](https://www.google.com/maps/search/?api=1&query=Stirling+Point%2C+Bluff%2C+New+Zealand).** |
-| 09:55–10:35 | **Stirling Point:** signpost, chain sculpture and southern-ocean shoreline. Use only a short Foveaux Walkway out-and-back if desired. |
-| 10:35–11:05 | **Bluff → [`E Hayes Motorworks Collection, 168 Dee Street, Invercargill`](https://www.google.com/maps/search/?api=1&query=E+Hayes+Motorworks+Collection%2C+168+Dee+Street%2C+Invercargill).** |
-| 11:05–12:15 | **Original Burt Munro Indian + proper early seated lunch.** The collection is free inside the working E Hayes store; use the on-site café if its 30 December holiday trading is confirmed, otherwise eat nearby before leaving Invercargill. |
-| **12:15 decision** | **Choose one afternoon—do not stack them.** **A · Heritage/default:** drive SH1 to Dunedin with a real break, arriving about 15:00. **B · Coastal upgrade:** divert to Nugget Point, which replaces Toitū and the Octagon. Use B only in clear weather after a good night's sleep. |
-| **A · 12:15–15:00** | **Invercargill → Dunedin, about 205 km / allow 2 h 45.** Stop for 15 minutes around Balclutha, then photograph [`Dunedin Railway Station`](https://www.google.com/maps/search/?api=1&query=Dunedin+Railway+Station%2C+New+Zealand). |
-| **A · 15:15–16:45** | **[`Toitū Otago Settlers Museum, 31 Queens Gardens`](https://www.google.com/maps/search/?api=1&query=Toitu+Otago+Settlers+Museum%2C+Dunedin).** Free, normally open until 17:00 outside Christmas Day and the better wet-weather choice. Reconfirm holiday hours. |
-| **B · 12:15–14:30** | **Invercargill → [`Nugget Point/Tokatā Lighthouse Car Park`](https://www.google.com/maps/search/?api=1&query=Nugget+Point+Lighthouse+Car+Park%2C+New+Zealand), about 157 km / allow 2 h 15.** This uses the faster SH1/Balclutha approach, not a full Curio Bay–Catlins coast crawl. |
-| **B · 14:30–15:10** | **Nugget Point:** DOC rates the lighthouse walk at only 10–20 minutes return. Allow 40 minutes for the lighthouse platform, “nuggets” coastline and possible fur seals. |
-| **B · 15:10–17:00** | **Nugget Point → Dunedin.** Allow about 1 h 45 and photograph the Railway Station exterior on arrival; Toitū will be too tight. |
-| 17:00–17:30 | If option A finished on time, a short loop around [`The Octagon, Dunedin`](https://www.google.com/maps/search/?api=1&query=The+Octagon%2C+Dunedin) is possible. Under option B, go directly to the accommodation after the station photograph. |
-| 18:00 onward | Check in and have a proper seated dinner. Pack tonight for the early Central Otago departure. |
+| 08:00–09:00 | Relaxed breakfast, check-out and load the car. Ask the accommodation to hold the car/luggage until departure if required. |
+| 09:15–10:00 | **[`Punanga Manu o Te Anau / Te Anau Bird Sanctuary`](https://www.google.com/maps/search/?api=1&query=Punanga+Manu+o+Te+Anau).** Use the entrance car park and only the aviary/takahē loop. |
+| 10:15–11:15 | Flexible Te Anau lakefront, supplies and driver rest. Do not add Manapōuri—the repositioning drive matters more. |
+| **11:30–12:30** | **Proper seated lunch in Te Anau.** |
+| 13:00–13:30 | Check in at [`RealNZ Visitor Centre, 85 Lakefront Drive`](https://www.google.com/maps/search/?api=1&query=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau). |
+| **14:00–16:30** | **Te Anau Glowworm Caves — book in advance.** Return lake cruise plus guided cave and glowworm grotto. |
+| **17:00–17:32** | **Ata Whenua – Shadowland** at [`Fiordland Cinema, 7 The Lane`](https://www.google.com/maps/search/?api=1&query=Fiordland+Cinema%2C+7+The+Lane%2C+Te+Anau). |
+| 17:35–17:50 | Toilets, water and final driver reset. Collect the car immediately if it is not already nearby. |
+| **17:50–19:55** | **Te Anau → Invercargill, about 160 km / allow 2 h 05.** Use the direct SH94/SH6 route. Summer light remains, but stop if tired. |
+| 20:00 onward | Check in and have a proper dinner in Invercargill. Confirm tomorrow's Catlins weather and carry food/water only as support—not as a replacement for lunch. |
 
-**Driving:** heritage option about 390–410 km / roughly 5 h 30–6 h; Nugget Point option about 440–455 km / roughly 6 h 30–7 h at the wheel.
+**Driving:** about 160 km / roughly 2 h 05.
+
+**Overnight:** Invercargill.
+
+**Must-do:** Glowworm Caves, Ata Whenua and safe repositioning.
+**First cut:** bird sanctuary; **never cut:** lunch or the driver reset.
+
+## Day 6 — Wednesday 30 December: Bluff + the Catlins → Dunedin
+
+Because the car is already in Invercargill, this is now a genuine far-south touring day rather than a Te Anau transfer with attractions bolted onto it. Your friend can skip each walk; every solo walk begins and ends at the same parked car.
+
+| Time | Plan |
+|---|---|
+| 06:45–07:25 | Breakfast, check-out and load the car. Begin with fuel, water and offline maps. |
+| 07:25–08:00 | **Invercargill → [`Bluff Hill/Motupōhue Lookout`](https://www.google.com/maps/search/?api=1&query=Bluff+Hill+Lookout%2C+New+Zealand).** |
+| 08:00–08:25 | Bluff Hill drive-to panorama over Foveaux Strait and Rakiura. |
+| 08:25–08:35 | Bluff Hill → [`Stirling Point`](https://www.google.com/maps/search/?api=1&query=Stirling+Point%2C+Bluff%2C+New+Zealand). |
+| 08:35–09:10 | Stirling Point signpost and shoreline; keep the walkway extension short. |
+| 09:10–09:40 | Return to [`E Hayes Motorworks Collection, 168 Dee Street, Invercargill`](https://www.google.com/maps/search/?api=1&query=E+Hayes+Motorworks+Collection%2C+168+Dee+Street%2C+Invercargill). |
+| 09:40–10:40 | Burt Munro's original Indian and the compact free collection. Reconfirm 30 December opening. |
+| **10:45–11:45** | **Proper early seated lunch in Invercargill.** This is the last dependable full-service meal until Dunedin; protect it. |
+| 11:45–13:05 | **Invercargill → [`Slope Point Car Park`](https://www.google.com/maps/search/?api=1&query=Slope+Point+Car+Park%2C+New+Zealand).** |
+| **13:05–13:35 · conditional** | **Slope Point solo walk:** Howard uses the easy farmland path; the friend may wait in the car. Skip this first in bad weather or if lunch/traffic ran late because Stirling Point already covers the southern-signpost theme. |
+| 13:35–13:55 | **Slope Point → [`Tumu Toka Curio Bay`](https://www.google.com/maps/search/?api=1&query=Tumu+Toka+Curio+Bay%2C+New+Zealand).** |
+| 13:55–14:40 | **Curio Bay:** Jurassic petrified forest/coast and possible wildlife. The friend can stay around the visitor facilities while Howard uses the short viewing route. |
+| 14:40–15:25 | **Curio Bay → [`McLean Falls Car Park`](https://www.google.com/maps/search/?api=1&query=McLean+Falls+Car+Park%2C+New+Zealand).** |
+| **15:25–16:10** | **McLean Falls solo walk:** official 2.1 km / about 40 minutes. Agree a fixed return time; skip if the driver needs the interval as rest. |
+| 16:10–17:35 | **McLean Falls → [`Nugget Point/Tokatā Lighthouse Car Park`](https://www.google.com/maps/search/?api=1&query=Nugget+Point+Lighthouse+Car+Park%2C+New+Zealand).** Treat the winding road as active driving, not recovery. |
+| 17:35–18:15 | **Nugget Point:** lighthouse platform, dramatic “nuggets” coastline and possible fur seals. Your friend may shorten or skip the walk. |
+| 18:15–19:50 | **Nugget Point → Dunedin accommodation.** |
+| 20:00 onward | Check in, proper dinner and immediate recovery. There is no Dunedin city sightseeing tonight. |
+
+**Driving:** approximately 400–430 km / around 6 h 15–7 h at the wheel.
+
 **Overnight:** Dunedin.
-**Preserved:** Bluff Hill, Stirling Point, Burt Munro, a proper lunch and either meaningful Dunedin heritage time or Nugget Point.
-**Recommendation:** use Nugget Point only as the one coastal upgrade. Curio Bay, Slope Point, waterfalls and Nugget Point together form a proper Catlins day; they are not credible additions before another 440–465 km day. Stewart Island's summer 09:15/14:00/17:30 Bluff departures and 12:00/16:00 Oban returns consume most of the day and would delete Dunedin plus the Crown Range/Wānaka sequence.
-**First cut:** Octagon; **never cut:** driver break or lunch.
+
+**Preserved:** Bluff, Burt Munro, proper lunch, Slope Point, Curio Bay, one major waterfall and Nugget Point.
+
+**Cut order:** Slope Point → McLean Falls. Curio Bay and Nugget Point are the Catlins anchors.
+**Tomorrow consequence:** Clay Cliffs is no longer part of the active 31 December plan; use that time as fatigue and New Year's Eve arrival protection.
 
 ## Day 7 — Thursday 31 December: Dunedin → Crown Range → Wānaka → Lindis → Twizel
 
-This is the most demanding transfer day. It deliberately retains Crown Range, Cardrona, Wānaka and Lindis; Clay Cliffs remains conditional. Mount Iron is removed because adding it would turn a tightly managed road day into an unsafe checklist.
+This is still a demanding transfer day, but removing Clay Cliffs creates the recovery margin earned by last night's Catlins run. Crown Range, Cardrona, proper Wānaka lunch and Lindis remain protected. Mount Iron is also excluded.
 
 | Time | Plan |
 |---|---|
-| 05:45–06:15 | Early breakfast/check-out. Confirm Crown Range weather and the Clay Cliffs access status before departure. |
+| 05:45–06:15 | Early breakfast/check-out. Confirm Crown Range weather before departure. If last night finished unusually late, delay departure up to 30 minutes and cut Cardrona's photo stop. |
 | 06:15–08:45 | **Dunedin → [`Alexandra Visitor Information Centre`](https://www.google.com/maps/search/?api=1&query=Alexandra+Visitor+Information+Centre%2C+New+Zealand), about 200 km / allow 2 h 30.** |
 | 08:45–09:05 | **Alexandra driver break:** toilets, drink and a real stretch. |
 | 09:05–10:35 | **Alexandra → Arrow Junction → [`Crown Range Summit`](https://www.google.com/maps/search/?api=1&query=Crown+Range+Summit%2C+New+Zealand).** Route through Cromwell and Arrow Junction so the drive crosses the scenic Crown Range west-to-east. |
@@ -224,15 +229,15 @@ This is the most demanding transfer day. It deliberately retains Crown Range, Ca
 | 12:50–13:25 | [`#ThatWanakaTree`](https://www.google.com/maps/search/?api=1&query=That+Wanaka+Tree) from [`Wānaka Marina Car Park`](https://www.google.com/maps/search/?api=1&query=Wanaka+Marina+Car+Park), then the drive-to [`Wānaka War Memorial and Lookout`](https://www.google.com/maps/search/?api=1&query=Wanaka+War+Memorial+and+Lookout). Keep both stops short and low-walking. |
 | 13:25–15:00 | **Wānaka → [`Lindis Pass Viewpoint`](https://www.google.com/maps/search/?api=1&query=Lindis+Pass+Viewpoint%2C+New+Zealand), about 103 km / allow 1 h 35.** |
 | 15:00–15:20 | Lindis Pass viewpoint and driver stretch. |
-| 15:20–16:15 | **Lindis → Omarama/Clay Cliffs turnoff.** Reassess fatigue, weather, access and the rental's unsealed-road conditions here. |
-| **16:15–17:25 · conditional** | **[`Omarama Clay Cliffs`](https://www.google.com/maps/search/?api=1&query=Omarama+Clay+Cliffs).** Include only if access is open, the road is suitable and the driver remains fresh. Keep the walk to about 45 minutes. **This is the first cut if anything is running late.** |
-| 17:25–18:15 | **Clay Cliffs/Omarama → Twizel.** If Clay Cliffs was skipped, arrive around 17:00 and use the extra time to rest. |
+| 15:20–16:10 | **Lindis Pass → [`Omarama, New Zealand`](https://www.google.com/maps/search/?api=1&query=Omarama%2C+New+Zealand).** |
+| 16:10–16:30 | **Protected Omarama driver reset:** toilets, drink and stretch. Clay Cliffs is deliberately omitted after the Catlins day. |
+| 16:30–17:10 | **Omarama → Twizel.** Check in and use the saved hour for shower/rest before dinner. |
 | Evening | Check in and have the pre-booked proper New Year's Eve dinner close to the accommodation. No late drive. |
 
-**Driving:** roughly 440–465 km / about 6 h 30–7 h at the wheel, depending on the final access routing.
+**Driving:** roughly 420–440 km / about 6 h 15–6 h 45 at the wheel.
 **Overnight:** Twizel.  
-**Weather fallback:** if Crown Range is unsafe or closed, use Cromwell → Luggate → Wānaka. Preserve Wānaka lunch and Lindis; delete Clay Cliffs.
-**Cut order:** Clay Cliffs → Cardrona photo → one Wānaka photo stop. Never cut the driver break, lunch or safe arrival.
+**Weather fallback:** if Crown Range is unsafe or closed, use Cromwell → Luggate → Wānaka. Preserve Wānaka lunch and Lindis.
+**Cut order:** Cardrona photo → one Wānaka photo stop. Never cut the driver breaks, lunch or safe arrival.
 
 ## Day 8 — Friday 1 January: Aoraki/Mount Cook → Lake Tekapo
 
@@ -415,9 +420,10 @@ This uses the authorised second driver after Omega has sighted her licence. Howa
 
 | Nights | Base | Booking logic |
 |---|---|---|
-| 25–27 Dec | Queenstown, 3 nights | Parking from 26 Dec, easy tour pickup and no hotel changes during the first two activity days. |
-| 28–29 Dec | Te Anau, 2 nights | Protects the Milford day and avoids a dangerous same-day Queenstown return. |
-| 30 Dec | Dunedin, 1 night | Makes Bluff/Invercargill worthwhile and adds Toitū; requires an early, disciplined 31 December departure. |
+| 25–26 Dec | Queenstown, 2 nights | Parking from 26 Dec and easy tour pickup; move to Te Anau after the 27 December tour/dinner. |
+| 27–28 Dec | Te Anau, 2 nights | Positions Milford normally, then retains Glowworms/Ata Whenua before moving south. |
+| 29 Dec | Invercargill, 1 night | The crucial repositioning night that turns 30 December into a genuine Bluff–Catlins day. |
+| 30 Dec | Dunedin, 1 night | Recovery-only overnight after the Catlins; no city sightseeing is promised. |
 | 31 Dec | Twizel, 1 night | Easier New Year's Eve parking/food and positions Aoraki without paying Mount Cook prices. |
 | 1 Jan | Lake Tekapo, 1 night | Natural end after Aoraki; late light and optional stargazing. |
 | 2 Jan | Christchurch, 1 night | Recovery/laundry after Edoras. |
@@ -433,7 +439,7 @@ Choose refundable rates with free parking where a car is held. For Queenstown, T
 ## Fuel plan
 
 - Collect the Omega hybrid with the fuel policy photographed and retain the original condition photos for the entire one-way rental.
-- Refill in **Queenstown/Frankton before Te Anau**, **Te Anau before Milford and again before the Bluff/Dunedin day**, **Invercargill before the long eastbound leg if the gauge warrants it**, **Dunedin before the 31 December Central Otago run**, **Twizel or Tekapo before Edoras**, **Christchurch before Kaikōura/Picton**, **Wellington/Lower Hutt before Tongariro**, and **Rotorua or South Auckland before return**.
+- Refill in **Queenstown/Frankton before the 27 December Te Anau repositioning**, **Te Anau before Milford**, **Invercargill before the Bluff–Catlins day**, **Dunedin before the 31 December Central Otago run**, **Twizel or Tekapo before Edoras**, **Christchurch before Kaikōura/Picton**, **Wellington/Lower Hutt before Tongariro**, and **Rotorua or South Auckland before return**.
 - Do not plan to arrive Milford, Mount Sunday or Tongariro on a near-empty tank.
 - A hybrid reduces cost but does not remove the need to refuel; remote-road station hours can be limited over holidays.
 
@@ -451,15 +457,15 @@ Choose refundable rates with free parking where a car is held. For Queenstown, T
 
 - Deer Park Heights self-drive film locations and animal stops — 26 Dec.
 - Guided Glenorchy/Paradise LOTR day — 27 Dec.
-- Milford Sound nature cruise — 29 Dec.
+- Milford Sound nature cruise — 28 Dec.
 - Wētā Workshop — morning of 5 Jan.
 - Rotorua trial flight — 7 Jan, with a useful weather/rebooking policy.
 - Hobbiton Movie Set — morning of 8 Jan.
 
 ### Included without advance booking
 
-- Arrowtown Chinese Settlement and short Arrow River walk; Kawarau gorge; Te Anau Bird Sanctuary; optional Lake Gunn; Bluff Hill; Stirling Point; E Hayes/Burt Munro collection; Dunedin Railway Station; Toitū; Wānaka lakefront; Lindis Pass; Hooker Valley; optional Tasman Glacier View; Mount Sunday/Edoras; Air Force Museum; Kaikōura Point Kean; Te Papa; Kaitoke/Rivendell; Taranaki Falls; Tawhai Falls/Gollum's Pool; Huka Falls; Aratiatia release; Redwoods and optional Hamilton Gardens.
-- Clay Cliffs remains conditional on access, road condition and the rental terms; it is not allowed to endanger the Aoraki/Tekapo sequence.
+- Arrowtown Chinese Settlement and short Arrow River walk; Kawarau gorge; Te Anau Bird Sanctuary; optional Lake Gunn; Bluff Hill; Stirling Point; E Hayes/Burt Munro collection; Slope Point; Curio Bay; McLean Falls; Nugget Point; Wānaka lakefront; Lindis Pass; Hooker Valley; optional Tasman Glacier View; Mount Sunday/Edoras; Air Force Museum; Kaikōura Point Kean; Te Papa; Kaitoke/Rivendell; Taranaki Falls; Tawhai Falls/Gollum's Pool; Huka Falls; Aratiatia release; Redwoods and optional Hamilton Gardens.
+- Clay Cliffs is deliberately removed from the active plan to pay back fatigue from the Catlins and protect the New Year's Eve arrival.
 
 ### Optional decisions, not missing work
 
@@ -495,46 +501,53 @@ Copy these exact names into Google Maps in sequence:
 3. Kawarau Bungy Centre
 4. Deer Park Heights Queenstown
 5. Glenorchy Waterfront Reserve
-6. Te Anau Visitor Centre
+6. Booked Te Anau accommodation
 7. Milford Sound Visitor Terminal
-8. Bluff Hill/Motupōhue Lookout
-9. Stirling Point
-10. E Hayes Motorworks Collection, 168 Dee Street, Invercargill
-11. Dunedin Railway Station
-12. Toitū Otago Settlers Museum, 31 Queens Gardens, Dunedin
-13. Alexandra Visitor Information Centre
-14. Crown Range Summit
-15. Cardrona Hotel
-16. Wānaka Marina Car Park
-17. Wānaka War Memorial and Lookout
-18. Lindis Pass Viewpoint
-19. Omarama Clay Cliffs
-20. Twizel
-21. Peter's Lookout Lake Pukaki
-22. White Horse Hill Campground
-23. Tasman Glacier Car Park
-24. Church of the Good Shepherd
-25. Verde Cafe, 45c Talbot Street, Geraldine
-26. Mount Sunday Track Car Park
-27. Air Force Museum of New Zealand, 45 Harvard Avenue, Wigram
-28. Point Kean Car Park
-29. Bluebridge Cook Strait Ferry Picton vehicle check-in — follow the private confirmation for the exact entrance
-30. Bluebridge Wellington vehicle terminal
-31. Museum of New Zealand Te Papa Tongarewa, 55 Cable Street, Wellington
-32. Wētā Workshop, 1 Weka Street
-33. Kaitoke Regional Park Rivendell car park
-34. Whakapapa Village Visitor Centre
-35. Sky Waka Gondola, Whakapapa
-36. Tawhai Falls
-37. Aratiatia Rapids
-38. Huka Falls
-39. Redwoods – Whakarewarewa Forest, Long Mile Road
-40. Rotorua Airport
-41. Te Puia, Hemo Road, Rotorua
-42. Hobbiton Movie Set Tours, 501 Buckland Road
-43. Hamilton Gardens
-44. Auckland International Airport
+8. Punanga Manu o Te Anau
+9. RealNZ Visitor Centre, 85 Lakefront Drive, Te Anau
+10. Fiordland Cinema, 7 The Lane, Te Anau
+11. Booked Invercargill accommodation
+12. Bluff Hill/Motupōhue Lookout
+13. Stirling Point
+14. E Hayes Motorworks Collection, 168 Dee Street, Invercargill
+15. Slope Point Car Park
+16. Tumu Toka Curio Bay
+17. McLean Falls Car Park
+18. Nugget Point/Tokatā Lighthouse Car Park
+19. Booked Dunedin accommodation
+20. Alexandra Visitor Information Centre
+21. Crown Range Summit
+22. Cardrona Hotel
+23. Wānaka Marina Car Park
+24. Wānaka War Memorial and Lookout
+25. Lindis Pass Viewpoint
+26. Omarama
+27. Twizel
+28. Peter's Lookout Lake Pukaki
+29. White Horse Hill Campground
+30. Tasman Glacier Car Park
+31. Church of the Good Shepherd
+32. Verde Cafe, 45c Talbot Street, Geraldine
+33. Mount Sunday Track Car Park
+34. Air Force Museum of New Zealand, 45 Harvard Avenue, Wigram
+35. Point Kean Car Park
+36. Bluebridge Cook Strait Ferry Picton vehicle check-in — follow the private confirmation for the exact entrance
+37. Bluebridge Wellington vehicle terminal
+38. Museum of New Zealand Te Papa Tongarewa, 55 Cable Street, Wellington
+39. Wētā Workshop, 1 Weka Street
+40. Kaitoke Regional Park Rivendell car park
+41. Whakapapa Village Visitor Centre
+42. Sky Waka Gondola, Whakapapa
+43. Tawhai Falls
+44. Aratiatia Rapids
+45. Huka Falls
+46. Redwoods – Whakarewarewa Forest, Long Mile Road
+47. Rotorua Airport
+48. Te Puia, Hemo Road, Rotorua
+49. Hobbiton Movie Set Tours, 501 Buckland Road
+50. Hamilton Gardens
+51. Auckland International Airport
 
 ---
 
-**Version:** 14 December 2026 — fully audited route with Dunedin, protected seated lunches, exact drive-to destinations and the confirmed transport anchors. Holiday schedules, road conditions and tour availability still require live confirmation before payment.
+**Version:** 14 December 2026 — active Bluff–Catlins–Dunedin reroute with protected seated lunches, exact drive-to destinations and confirmed transport anchors. Holiday schedules, road conditions and tour availability still require live confirmation before payment.
