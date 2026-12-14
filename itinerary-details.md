@@ -23,8 +23,8 @@
 
 ### Book immediately
 
-1. **Accommodation:** Queenstown first, then Te Anau, Invercargill, Dunedin, Twizel, Tekapo, Christchurch, Picton, Wellington, National Park/Whakapapa, Taupō, Rotorua and Auckland Airport.
-2. **Peak attractions:** Deer Park Heights, Glenorchy/Paradise LOTR tour, Milford cruise, Wētā Workshop, Rotorua trial flight, Te Puia evening experience and Hobbiton.
+1. **Accommodation:** Queenstown first, then Te Anau, Invercargill, Dunedin, Twizel, Christchurch, Westport, Picton, Wellington, National Park/Whakapapa, Taupō, Rotorua and Auckland Airport. Lake Tekapo is now a visit rather than an overnight.
+2. **Peak attractions:** Glenorchy/Paradise LOTR tour, Milford cruise, Te Anau Glowworm Caves, Ata Whenua, Wētā Workshop, Rotorua trial flight, Te Puia evening experience and Hobbiton. Deer Park is handled separately because its booking window and rental-vehicle registration rule prevent normal advance booking.
 
 ### Transport already settled
 
@@ -35,8 +35,9 @@
 ### Date-sensitive experiences
 
 - Milford Sound cruise on 28 Dec.
+- Te Anau Glowworm Caves at 14:00 and Ata Whenua at 17:00 on 29 Dec; book both because the Invercargill drive depends on those sessions finishing on time.
 - Guided Glenorchy/Paradise LOTR tour on 27 Dec. The operator carries you in a comfortable 4WD van; you are not booking a self-drive or technical off-road experience. The tour also avoids taking the rental onto questionable unsealed/private approaches.
-- Deer Park Heights self-drive slot on 26 Dec.
+- Deer Park Heights on 26 Dec: bookings open only seven days ahead, and the official instructions say rental-car users need the actual registration, make and model. Ask Omega whether it can provide the assigned car details before collection; otherwise attempt the booking immediately after the 08:15 pickup and use the documented fallback if sold out.
 - Wētā Workshop on the first practical 5 Jan tour. The 4 Jan ferry/airport/licence-verification sequence makes a same-day tour unrealistic.
 - Rotorua trial flight on 7 Jan, with a weather/rebooking policy.
 - Hobbiton Movie Set tour on 8 Jan, preferably a morning departure.
@@ -47,11 +48,18 @@
 - Generic city attractions and optional short walks.
 - Optional Queenstown activities: Shotover Jet, Nevis Swing and Skyline. Do not let these displace the six core bookings.
 
+### Resolve before treating the route as locked
+
+- **Mount Sunday road permission:** the final roughly 25 km to Edoras is the unsealed Hakatere Potts Road. Omega's public material does not clearly grant general gravel-road permission, so obtain written approval for this named road. If Omega declines or conditions are poor, use the sealed Rakaia Gorge fallback; Gold Cover is not a substitute for permission.
+- **Other named-road permission:** put `Deer Park Heights access road`, `Slope Point Road`, `Rewcastle Road / McLean Falls access` and `Nugget Point Road` in the same written Omega request. Attraction operators allowing 2WD/rental cars does not itself guarantee Omega cover. If Omega does not approve a road, keep the closest sealed-road viewpoint and do not improvise.
+- **Holiday meals:** pre-book Twizel dinner on 31 December, verify a Geraldine lunch venue for 1 January, reserve Westport dinner for 2 January and reserve Kaikōura Sunday lunch for 3 January.
+- **Consecutive long days:** 30 December–3 January is intentionally ambitious. The plan now contains explicit cuts, but the driver must use them instead of chasing the timetable while tired.
+
 ## Operating rules
 
 - **Summer light is useful, not permission to overdrive.** Most South Island evenings remain light until roughly 21:15–21:45, but wildlife, fatigue and mountain weather still matter.
 - **Driver reality:** until Wellington on 4 Jan, the primary renter is the only authorised driver. Take a genuine break every 90–120 minutes and stop immediately if sleepy. The joining driver may share driving only after Omega Wellington sights her physical licence and confirms her as authorised.
-- **No rental car on doubtful gravel solely to save a tour fee.** Glenorchy/Paradise is handled by a guided operator. Mount Sunday is included only after confirming the rental terms and road condition.
+- **No rental car on doubtful gravel solely to save a tour fee.** Glenorchy/Paradise is handled by a guided operator. Deer Park, the Catlins access spurs and Mount Sunday are included only after Omega confirms the named roads and the day-of road condition is acceptable.
 - **Every fixed booking gets a 20–30 minute arrival margin.** Ferry, flight, cruise and tours outrank incidental viewpoints.
 - **A proper seated lunch is protected every day.** It may move earlier or later, but packed snacks do not silently replace it. If timing deteriorates, cut an optional viewpoint or walk before lunch.
 - **Cut order:** optional café/viewpoint → secondary short walk → city loop. Do not sacrifice a ferry, flight, cruise, Hobbiton, Wētā, Edoras or the trial flight.
@@ -61,7 +69,7 @@
 The friend does not drive. Any solo extension must begin and end at the same place, while the friend waits somewhere with shelter, toilets and food; he cannot move the vehicle or collect the walker.
 
 - **Arrowtown — good split:** the friend stays around Buckingham Street/cafés; the primary driver takes an Arrow River out-and-back and returns to town.
-- **Aoraki — workable long split:** leave the friend at Mount Cook Village/visitor facilities, then the primary driver drives to White Horse Hill for Hooker Valley and returns. Confirm holiday opening hours and agree a four-hour reunion time. Only do the full trail after a good night's sleep because the same driver still drives to Tekapo afterward.
+- **Aoraki — workable but conditional long split:** leave the friend at Mount Cook Village/The Hermitage, then the primary driver drives to White Horse Hill for Hooker Valley and returns. Confirm 31 December holiday opening hours and agree a firm reunion time. This follows the long Dunedin drive, so turn at the first or second bridge if the driver is late, tired or the weather is poor; the car must still return to Twizel for the pre-booked New Year's Eve dinner.
 - **Kaikōura — good split:** the friend stays in Kaikōura town; the primary driver drives to Point Kean for an out-and-back, then returns to collect him.
 - **Whakapapa — good split:** the friend waits around the village/lodge area while the primary driver does the Taranaki Falls loop. By this point the joining driver can share later driving only if Omega has completed her licence check.
 - **Redwoods — good split:** use the visitor-centre area as the reunion point; the friend takes the short loop while the primary driver uses a longer trail.
@@ -83,31 +91,34 @@ Christmas Day is an airport-transfer day, not a sightseeing day. The Scoot arriv
 **Fixed anchor:** QF123.  
 **Cut rule:** everything except the flight and hotel transfer.
 
-## Day 2 — Saturday 26 December: Arrowtown + Kawarau + Deer Park Heights
+## Day 2 — Saturday 26 December: Arrowtown → Crown Range → Wānaka → Deer Park Heights
 
-This is a scenic, drive-heavy first day with short walks rather than a punishing hike.
+This deliberately absorbs Crown Range, Cardrona and Wānaka early in the trip, freeing 31 December for Aoraki and the westward crossing. It is a long scenic loop, but almost every attraction is drive-to and the official Deer Park summer entry window runs 07:00–21:00. Lunch is protected; if Deer Park is successfully booked and permitted, it also outranks Wānaka Tree and Kawarau.
 
 | Time | Plan |
 |---|---|
 | 07:15–08:00 | Breakfast after the international travel day. The other passenger can remain at the Queenstown accommodation if only the primary driver goes to collect the car. |
 | 08:15–09:00 | Collect the confirmed Omega hybrid; photograph every panel, wheel, glass surface and the fuel gauge. Confirm Gold Cover and the authorised drivers printed on the agreement, then collect the other passenger from the accommodation. |
-| 09:15–09:45 | **Drive: Queenstown → Arrowtown, about 20 km / 25–30 min.** Search: `Arrowtown Chinese Settlement, Buckingham Street, Arrowtown`. |
-| 09:45–11:30 | Chinese Settlement, Buckingham Street and a **2–3 km Arrow River return walk**. If the group wants less walking, shorten this and use Shotover Jet as a substitution later. |
-| 11:30–12:30 | Proper lunch in Arrowtown. |
-| 12:30–13:00 | **Drive: Arrowtown → Kawarau Suspension Bridge, about 25 km / 25–30 min.** Search: `Kawarau Bungy Centre`. |
-| 13:00–13:45 | View the gorge and bungy platform. Watching is free; only add a jump if someone genuinely wants it. |
-| 13:45–14:15 | **Drive: Kawarau → Deer Park Heights entrance, about 23 km / 25–30 min.** Search: `Deer Park Heights Queenstown`. |
-| 14:15–15:45 | Booking/check-in buffer, a drink and a short rest. If the confirmed Deer Park entry is earlier, move this buffer to the evening; do not arrive late for the booked gate time. |
-| 16:00–18:30 | Prebooked self-drive circuit: film locations, Remarkables and Lake Wakatipu viewpoints, animal stops and short lookout walks. Keep to the booked entry rules. |
-| 18:30–19:00 | Return to Queenstown. |
-| 19:00 onward | Tentative catch-up with Charles if schedules align; otherwise Fergburger or another proper dinner. Queenstown Gardens/lakefront only if everyone still has energy. |
+| 09:00–09:35 | **Queenstown → [`Arrowtown Chinese Settlement`](https://www.google.com/maps/search/?api=1&query=Arrowtown+Chinese+Settlement).** Use Buckingham Street and the settlement; keep the Arrow River extension to 20–30 minutes because this is no longer the walking day. |
+| 09:35–10:05 | **Arrowtown → [`Crown Range Summit`](https://www.google.com/maps/search/?api=1&query=Crown+Range+Summit%2C+New+Zealand).** |
+| 10:05–10:25 | Crown Range drive-to panorama, weather and parking permitting. If the pass is unsafe or closed, use Arrow Junction → Cromwell → Luggate and skip Cardrona. |
+| 10:25–10:50 | **Crown Range → [`Cardrona Hotel`](https://www.google.com/maps/search/?api=1&query=Cardrona+Hotel%2C+New+Zealand).** Short exterior/photo stop only. |
+| 10:50–11:20 | **Cardrona → Wānaka.** Park centrally for lunch. |
+| **11:20–12:20** | **Proper seated lunch in Wānaka.** This is protected even if the summit stop ran late. |
+| 12:20–13:00 | Low-walking Wānaka pair: [`#ThatWānakaTree`](https://www.google.com/maps/search/?api=1&query=That+Wanaka+Tree) and the drive-to [`Wānaka War Memorial and Lookout`](https://www.google.com/maps/search/?api=1&query=Wanaka+War+Memorial+and+Lookout). Skip the tree first if parking is awkward. |
+| 13:00–14:10 | **Wānaka → Cromwell → [`Kawarau Bungy Centre`](https://www.google.com/maps/search/?api=1&query=Kawarau+Bungy+Centre).** Use this as the return route rather than backtracking over Crown Range. |
+| 14:10–14:35 | Historic bridge and gorge viewpoint. Watching is free; do not add a jump unless it was chosen in advance. |
+| 14:35–15:00 | **Kawarau → [`Deer Park Heights Queenstown`](https://www.google.com/maps/search/?api=1&query=Deer+Park+Heights+Queenstown).** |
+| 15:00–17:30 | **Target Deer Park self-drive circuit, only if booking and Omega permission are secured:** film locations, Remarkables and Lake Wakatipu viewpoints, animal stops and short lookout walks. The attraction accepts 2WD/rental vehicles and entry is valid during its published 07:00–21:00 summer window, but its official booking process requires the actual car registration, make and model. |
+| 17:30–18:00 | Return to Queenstown and reset. |
+| 18:30 onward | Tentative catch-up with Charles if schedules align; otherwise Fergburger or another proper dinner. |
 
-**Driving:** about 90 km / 2 h.  
+**Driving:** roughly 200–230 km / about 4 h.
 **Overnight:** Queenstown.  
-**Must-do:** Deer Park Heights.  
-**First cut:** Kawarau; **second cut:** evening lakefront.
+**Priority target:** Deer Park Heights, with a booking/registration dependency rather than a guaranteed slot.
+**Cut order:** Wānaka Tree → Kawarau → Cardrona exterior. Never cut lunch, safe driving or Deer Park.
 
-**Optional substitutions, not additions:** Shotover Jet is the best low-walking alternative if Arrowtown walking is shortened. Nevis Swing is expensive and remote, so only use it if someone strongly wants that specific experience.
+**Deer Park fallback:** if same-day booking fails or Omega does not approve the access road, keep the Wānaka loop, take a longer Kawarau/Arrowtown stop and use Skyline after returning to Queenstown. Shotover Jet fits only by dropping Wānaka; Nevis Swing remains too remote.
 
 ## Day 3 — Sunday 27 December: Glenorchy and Paradise LOTR day
 
@@ -180,7 +191,7 @@ This converts the former positioning day into a low-driving experience day and m
 
 ## Day 6 — Wednesday 30 December: Bluff + the Catlins → Dunedin
 
-Because the car is already in Invercargill, this is now a genuine far-south touring day rather than a Te Anau transfer with attractions bolted onto it. Your friend can skip each walk; every solo walk begins and ends at the same parked car.
+Because the car is already in Invercargill, this is now a genuine far-south touring day rather than a Te Anau transfer with attractions bolted onto it. Your friend can skip each walk; every solo walk begins and ends at the same parked car. The attraction access spurs are subject to Omega's written named-road approval—do not assume Gold Cover makes an unsealed road permissible.
 
 | Time | Plan |
 |---|---|
@@ -193,13 +204,13 @@ Because the car is already in Invercargill, this is now a genuine far-south tour
 | 09:40–10:40 | Burt Munro's original Indian and the compact free collection. Reconfirm 30 December opening. |
 | **10:45–11:45** | **Proper early seated lunch in Invercargill.** This is the last dependable full-service meal until Dunedin; protect it. |
 | 11:45–13:05 | **Invercargill → [`Slope Point Car Park`](https://www.google.com/maps/search/?api=1&query=Slope+Point+Car+Park%2C+New+Zealand).** |
-| **13:05–13:35 · conditional** | **Slope Point solo walk:** Howard uses the easy farmland path; the friend may wait in the car. Skip this first in bad weather or if lunch/traffic ran late because Stirling Point already covers the southern-signpost theme. |
+| **13:05–13:35 · conditional** | **Slope Point solo walk:** only use the signed access if Omega approved Slope Point Road. Howard uses the easy farmland path; the friend may wait in the car. Skip this first in bad weather or if lunch/traffic ran late because Stirling Point already covers the southern-signpost theme. |
 | 13:35–13:55 | **Slope Point → [`Tumu Toka Curio Bay`](https://www.google.com/maps/search/?api=1&query=Tumu+Toka+Curio+Bay%2C+New+Zealand).** |
 | 13:55–14:40 | **Curio Bay:** Jurassic petrified forest/coast and possible wildlife. The friend can stay around the visitor facilities while Howard uses the short viewing route. |
 | 14:40–15:25 | **Curio Bay → [`McLean Falls Car Park`](https://www.google.com/maps/search/?api=1&query=McLean+Falls+Car+Park%2C+New+Zealand).** |
-| **15:25–16:10** | **McLean Falls solo walk:** official 2.1 km / about 40 minutes. Agree a fixed return time; skip if the driver needs the interval as rest. |
+| **15:25–16:10 · conditional** | **McLean Falls solo walk:** only use Rewcastle Road if Omega approved it; official walk 2.1 km / about 40 minutes. Agree a fixed return time; skip if the driver needs the interval as rest. |
 | 16:10–17:35 | **McLean Falls → [`Nugget Point/Tokatā Lighthouse Car Park`](https://www.google.com/maps/search/?api=1&query=Nugget+Point+Lighthouse+Car+Park%2C+New+Zealand).** Treat the winding road as active driving, not recovery. |
-| 17:35–18:15 | **Nugget Point:** lighthouse platform, dramatic “nuggets” coastline and possible fur seals. Your friend may shorten or skip the walk. |
+| 17:35–18:15 | **Nugget Point:** use the access only if Omega approved Nugget Point Road. Lighthouse platform, dramatic “nuggets” coastline and possible fur seals; your friend may shorten or skip the walk. |
 | 18:15–19:50 | **Nugget Point → Dunedin accommodation.** |
 | 20:00 onward | Check in, proper dinner and immediate recovery. There is no Dunedin city sightseeing tonight. |
 
@@ -212,93 +223,97 @@ Because the car is already in Invercargill, this is now a genuine far-south tour
 **Cut order:** Slope Point → McLean Falls. Curio Bay and Nugget Point are the Catlins anchors.
 **Tomorrow consequence:** Clay Cliffs is no longer part of the active 31 December plan; use that time as fatigue and New Year's Eve arrival protection.
 
-## Day 7 — Thursday 31 December: Dunedin → Crown Range → Wānaka → Lindis → Twizel
+## Day 7 — Thursday 31 December: Dunedin → Lindis Pass → Aoraki → Twizel
 
-This is still a demanding transfer day, but removing Clay Cliffs creates the recovery margin earned by last night's Catlins run. Crown Range, Cardrona, proper Wānaka lunch and Lindis remain protected. Mount Iron is also excluded.
+Moving Crown Range, Cardrona and Wānaka to 26 December makes Aoraki possible today without sacrificing the west coast. This is still a demanding day after the Catlins, so the full Hooker Valley Track is conditional rather than a promise. The protected outcome is safe arrival, Omarama lunch, at least a short Aoraki walk and the New Year's Eve dinner in Twizel.
 
 | Time | Plan |
 |---|---|
-| 05:45–06:15 | Early breakfast/check-out. Confirm Crown Range weather before departure. If last night finished unusually late, delay departure up to 30 minutes and cut Cardrona's photo stop. |
+| 05:45–06:15 | Early breakfast/check-out. Confirm SH8, SH80 and Aoraki weather. If last night finished unusually late, delay departure and plan only the first Hooker bridge. |
 | 06:15–08:45 | **Dunedin → [`Alexandra Visitor Information Centre`](https://www.google.com/maps/search/?api=1&query=Alexandra+Visitor+Information+Centre%2C+New+Zealand), about 200 km / allow 2 h 30.** |
 | 08:45–09:05 | **Alexandra driver break:** toilets, drink and a real stretch. |
-| 09:05–10:35 | **Alexandra → Arrow Junction → [`Crown Range Summit`](https://www.google.com/maps/search/?api=1&query=Crown+Range+Summit%2C+New+Zealand).** Route through Cromwell and Arrow Junction so the drive crosses the scenic Crown Range west-to-east. |
-| 10:35–10:55 | Crown Range summit lookout, weather and parking permitting. |
-| 10:55–11:25 | **Crown Range → [`Cardrona Hotel`](https://www.google.com/maps/search/?api=1&query=Cardrona+Hotel%2C+New+Zealand).** Short exterior/photo stop only. |
-| 11:25–11:50 | **Cardrona → Wānaka.** Park centrally for lunch. |
-| **11:50–12:50** | **Proper seated lunch in Wānaka.** This is protected even if an earlier viewpoint ran late. |
-| 12:50–13:25 | [`#ThatWanakaTree`](https://www.google.com/maps/search/?api=1&query=That+Wanaka+Tree) from [`Wānaka Marina Car Park`](https://www.google.com/maps/search/?api=1&query=Wanaka+Marina+Car+Park), then the drive-to [`Wānaka War Memorial and Lookout`](https://www.google.com/maps/search/?api=1&query=Wanaka+War+Memorial+and+Lookout). Keep both stops short and low-walking. |
-| 13:25–15:00 | **Wānaka → [`Lindis Pass Viewpoint`](https://www.google.com/maps/search/?api=1&query=Lindis+Pass+Viewpoint%2C+New+Zealand), about 103 km / allow 1 h 35.** |
-| 15:00–15:20 | Lindis Pass viewpoint and driver stretch. |
-| 15:20–16:10 | **Lindis Pass → [`Omarama, New Zealand`](https://www.google.com/maps/search/?api=1&query=Omarama%2C+New+Zealand).** |
-| 16:10–16:30 | **Protected Omarama driver reset:** toilets, drink and stretch. Clay Cliffs is deliberately omitted after the Catlins day. |
-| 16:30–17:10 | **Omarama → Twizel.** Check in and use the saved hour for shower/rest before dinner. |
-| Evening | Check in and have the pre-booked proper New Year's Eve dinner close to the accommodation. No late drive. |
+| 09:05–10:45 | **Alexandra → Cromwell → [`Lindis Pass Viewpoint`](https://www.google.com/maps/search/?api=1&query=Lindis+Pass+Viewpoint%2C+New+Zealand).** |
+| 10:45–11:05 | Lindis Pass panorama and driver stretch. |
+| 11:05–11:50 | **Lindis Pass → [`Omarama, New Zealand`](https://www.google.com/maps/search/?api=1&query=Omarama%2C+New+Zealand).** |
+| **11:50–12:50** | **Proper seated lunch in Omarama.** Reconfirm 31 December hours and reserve if the restaurant accepts bookings. |
+| 12:50–13:30 | **Omarama → Twizel.** Leave bags only if the accommodation allows it; do not wait for the room to be ready. |
+| 13:30–14:35 | **Twizel → Mount Cook Village → [`White Horse Hill Campground`](https://www.google.com/maps/search/?api=1&query=White+Horse+Hill+Campground%2C+New+Zealand),** including a 10-minute stop at [`Tapataia Mahaka / Peter's Lookout`](https://www.google.com/maps/search/?api=1&query=Tapataia+Mahaka+Peters+Lookout). If splitting, drop the friend at The Hermitage first, then continue the last few minutes to the trailhead. |
+| **14:40–17:55 · conditional** | **Hooker Valley Track:** up to 10 km return / about 3 h–3 h 15. The friend may wait at The Hermitage/Mount Cook Village while Howard drives to White Horse Hill, but agree a firm reunion time. Turn at the first or second bridge if late, tired, hot, windy or wet. Tasman Glacier View is removed from this itinerary. |
+| 18:00–19:10 | **Aoraki → Twizel.** No discretionary stop. |
+| **19:45 onward** | Pre-booked proper New Year's Eve dinner near the accommodation. If the trail ran late, go directly to dinner and complete check-in afterward only if the hotel has confirmed late reception. Twizel is inside the Aoraki Mackenzie International Dark Sky Reserve, so optional stargazing can happen locally after dinner without another drive. |
 
-**Driving:** roughly 420–440 km / about 6 h 15–6 h 45 at the wheel.
+**Driving:** roughly 500 km / about 7 h 15–7 h 45 at the wheel.
 **Overnight:** Twizel.  
-**Weather fallback:** if Crown Range is unsafe or closed, use Cromwell → Luggate → Wānaka. Preserve Wānaka lunch and Lindis.
-**Cut order:** Cardrona photo → one Wānaka photo stop. Never cut the driver breaks, lunch or safe arrival.
+**Weather/fatigue fallback:** Peter's Lookout, Mount Cook Village and the first Hooker bridge; return to Twizel early.
+**Hard rule:** dinner time and alert driving outrank completing Hooker Valley.
 
-## Day 8 — Friday 1 January: Aoraki/Mount Cook → Lake Tekapo
+## Day 8 — Friday 1 January: Twizel → Tekapo + Mount John → Edoras → Christchurch
 
-| Time | Plan |
-|---|---|
-| 08:30–09:20 | Breakfast and check-out. |
-| 09:20–10:25 | **Twizel → White Horse Hill car park, about 67 km / allow 1 h 05 including [`Tapataia Mahaka / Peter's Lookout`](https://www.google.com/maps/search/?api=1&query=Tapataia+Mahaka+Peters+Lookout).** Use a 10–15 minute photograph stop only if Aoraki is visible; search `White Horse Hill Campground` for the trailhead. |
-| 10:30–14:15 | **Hooker Valley Track: about 10 km return / allow 3 h 30–3 h 45.** Cross the three swing bridges to Hooker Lake. If wind, heat or energy is poor, turn around after the first or second bridge. |
-| 14:15–15:00 | **Proper seated lunch at [`Sir Edmund Hillary Café, The Hermitage`](https://www.google.com/maps/search/?api=1&query=Sir+Edmund+Hillary+Cafe%2C+The+Hermitage%2C+Mount+Cook).** Its normal à-la-carte lunch window runs into mid-afternoon; reconfirm New Year's Day hours. Do not rely on the shorter buffet window after Hooker Valley. |
-| 15:00–16:15 | **Tasman Glacier View:** drive to `Tasman Glacier Car Park`, then about 1.3 km / 45–60 min return with stairs. Skip if the Hooker walk ran long. |
-| 16:15–17:25 | **Aoraki → [`Lake Pūkaki Viewpoint Car Park`](https://www.google.com/maps/search/?api=1&query=Lake+Pukaki+Viewpoint+Car+Park), about 58 km / allow 1 h 10.** This is the large southern-shore drive-to view toward Aoraki and has nearby public toilets. |
-| 17:25–17:45 | **Lake Pūkaki southern viewpoint:** photograph and driver stretch. Peter's Lookout and this stop show different angles, so retain both when the mountain is visible; if cloud has erased Aoraki, use this only as the toilet break. |
-| 17:45–18:30 | **Lake Pūkaki → Lake Tekapo, about 48 km / 40–45 min.** |
-| 18:30 onward | Check in, dinner, Church of the Good Shepherd and lakeside light. Stargazing is optional and should not force everyone to stay awake. |
-
-**Driving:** about 175 km / 2 h 45.  
-**Walking:** up to about 11.5 km.  
-**Overnight:** Lake Tekapo.  
-**Weather fallback:** Tasman Glacier View plus Mount Cook Village; do not force Hooker Valley in unsafe wind or rain.
-
-## Day 9 — Saturday 2 January: Lake Tekapo → Mount Sunday/Edoras → Christchurch
-
-This is the hardest road day, but Edoras is one of the journey's central reasons for existing.
+Tekapo remains in the trip but no longer consumes an expensive overnight. Starting in Twizel allows the 09:00 Mount John gate, a proper Geraldine lunch, Edoras and a Christchurch night before the west-coast crossing.
 
 | Time | Plan |
 |---|---|
-| 08:00–08:40 | Breakfast, check-out and load the car. |
-| 08:40–09:00 | Drive to the Mount John summit-road gate via Godley Peaks Road. Do not arrive materially before the published 09:00 opening. |
+| 07:30–08:00 | Breakfast, check-out and load the car. |
+| 08:00–08:40 | **Twizel → [`Church of the Good Shepherd`](https://www.google.com/maps/search/?api=1&query=Church+of+the+Good+Shepherd%2C+Lake+Tekapo).** |
+| 08:40–09:00 | Church/lakefront photograph, then drive to the Mount John summit-road gate. |
 | **09:00–10:00 · weather-dependent** | **Drive to [`Mount John Observatory summit`](https://www.google.com/maps/search/?api=1&query=Mount+John+Observatory%2C+Lake+Tekapo).** The private road is published as 09:00–16:00 and costs about NZ$14 per vehicle at the gate. Allow roughly 15 minutes each way plus 25–30 minutes at the summit; the research telescopes are not a daytime tour. If the road is shut by weather, leave Tekapo at 09:00 and gain an hour of buffer instead. |
 | 10:00–11:25 | **Mount John/Tekapo → [`Verde Cafe, 45c Talbot Street, Geraldine`](https://www.google.com/maps/search/?api=1&query=Verde+Cafe%2C+45c+Talbot+Street%2C+Geraldine).** If Mount John was skipped, arrive earlier and keep the saved time as buffer. |
-| **11:25–12:20** | **Proper seated lunch in Geraldine.** Reconfirm 2 January holiday hours; use another Geraldine café if needed rather than replacing lunch with food in the car. |
-| 12:20–13:50 | **Geraldine → [`Mount Sunday Track Car Park`](https://www.google.com/maps/search/?api=1&query=Mount+Sunday+Track+Car+Park), about 105 km / allow 1 h 30.** Confirm the final road condition, rental permission and weather before committing. |
-| 13:50–15:25 | **Mount Sunday/Edoras Track: about 3–3.5 km return / 1 h 15–1 h 35.** The summit and 360-degree valley view are the objective; there is no film set remaining. Your friend may use a shorter lower approach, but the remote car park has few facilities. |
-| 15:25–18:40 | **Mount Sunday → Christchurch, roughly 170–185 km / allow about 3 h 15 including a real break around Mount Somers or Methven.** The primary renter is the sole driver, so do not compress this leg. |
-| 18:40–19:10 | Check in and genuine rest. |
-| 19:00 onward | Dinner, laundry and only a short central-city walk if desired. |
+| **11:25–12:20** | **Proper seated lunch in Geraldine.** Reconfirm New Year's Day hours; use another open Geraldine café rather than replacing lunch with food in the car. |
+| 12:20–14:20 | **Geraldine → [`Mount Sunday Track Car Park`](https://www.google.com/maps/search/?api=1&query=Mount+Sunday+Track+Car+Park), allow about 2 h.** The final roughly 25 km is unsealed Hakatere Potts Road. Obtain Omega's written permission for this named road before the trip and check weather/road condition; without that confirmation, replace Edoras with Rakaia Gorge. |
+| 14:20–15:35 | **Mount Sunday/Edoras Track: about 3 km return / 1 h–1 h 15.** The summit and 360-degree valley view are the objective; there is no film set remaining. Your friend may use a shorter lower approach, but the remote car park has few facilities. |
+| 15:35–18:35 | **Mount Sunday → Christchurch, allow about 3 h including a real break around Mount Somers or Methven.** The primary renter is the sole driver, so do not compress this leg. |
+| 18:35 onward | Check in at Pavilions or another confirmed property with parking, proper dinner and genuine rest. |
 
-**Driving:** about 375–400 km / roughly 6–6 h 30 including the Mount John access road.
+**Driving:** about 420–450 km / roughly 7–7 h 30 including Mount John, the slow Hakatere Potts Road and the protected return break.
 
 **Overnight:** Christchurch.  
-**Hard cut:** if the Mount Sunday access road is unsuitable, replace Edoras with the sealed-route Rakaia Gorge viewpoint and arrive Christchurch earlier. Mount John disappears before lunch or Edoras if the day starts late.
+**Hard cut:** if Omega does not approve Hakatere Potts Road in writing, or the road/weather is unsuitable, replace Edoras with the sealed-route Rakaia Gorge viewpoint and arrive Christchurch earlier. Mount John disappears before lunch or Edoras if the day starts late.
 
-## Day 10 — Sunday 3 January: Christchurch → Kaikōura → Picton
+## Day 9 — Saturday 2 January: Christchurch → Arthur's Pass → Punakaiki → Westport
+
+This is the extra west-coast day. It preserves the Air Force Museum and adds Arthur's Pass, Greymouth, Pancake Rocks and Cape Foulwind without moving the ferry. The friend can do almost everything from the car or on short formed paths.
 
 | Time | Plan |
 |---|---|
-| 08:00–08:45 | Breakfast and check-out. |
+| 07:00–08:00 | Breakfast at Pavilions, check-out and load the car. |
+| 08:00–08:45 | Final driver reset and departure buffer; leave by 08:45 for Wigram. Do not convert this into another city stop. |
 | 09:15–09:30 | Reach [`Air Force Museum of New Zealand, 45 Harvard Avenue, Wigram`](https://www.google.com/maps/search/?api=1&query=Air+Force+Museum+of+New+Zealand%2C+45+Harvard+Avenue%2C+Wigram) and park in its free car park. |
-| **09:30–10:45** | **Air Force Museum highlights:** use a focused 75-minute visit for the aircraft halls and aviation history. The museum normally opens 09:30–16:30; reconfirm 3 January hours. |
-| 10:45–13:25 | **Wigram → Kaikōura, about 190 km / allow 2 h 40 with a short driver reset.** |
-| **13:25–14:15** | **Proper seated lunch in Kaikōura.** |
-| 14:15–14:55 | **Point Kean Viewpoint:** drive to [`Point Kean Car Park`](https://www.google.com/maps/search/?api=1&query=Point+Kean+Car+Park%2C+Kaikoura). The principal viewpoint is close to the car park; use only a short extension because Picton matters more tonight. |
-| 14:55–15:25 | **Point Kean → [`Ōhau Point Lookout`](https://www.google.com/maps/search/?api=1&query=Ohau+Point+Lookout%2C+State+Highway+1%2C+Kaikoura).** |
-| 15:25–15:45 | **Ōhau Point seal-viewing platform:** stay on the public platform/roadside walkway and keep the signed distance from wildlife. |
-| 15:45–17:55 | **Ōhau Point → Picton, about 130 km / allow 2 h 10.** Continue without another discretionary stop. |
-| 17:55–18:30 | Check in, locate tomorrow's Bluebridge terminal entrance and refuel if required. |
-| Evening | Dinner in Picton and pack a ferry day-bag with medication, valuables and layers. |
+| **09:30–10:45** | **Air Force Museum highlights:** use a focused 75-minute visit for the aircraft halls and aviation history. The museum normally opens 09:30–16:30; reconfirm 2 January public-holiday hours. |
+| 10:45–12:45 | **Wigram → [`Arthur's Pass Cafe and Store`](https://www.google.com/maps/search/?api=1&query=Arthurs+Pass+Cafe+and+Store%2C+New+Zealand).** Include a short driver reset. |
+| **12:45–13:45** | **Proper seated lunch at Arthur's Pass Café; [`The Bealey Hotel`](https://www.google.com/maps/search/?api=1&query=The+Bealey+Hotel%2C+New+Zealand) is the bookable fallback.** Arthur's Pass Café publishes daily 08:00–16:30 and lunch 11:00–14:00, but reconfirm 2 January public-holiday service. |
+| 13:45–14:15 | Short drive-to Arthur's Pass/Otira viewpoints. Do not add a long alpine walk. |
+| 14:15–15:35 | **Arthur's Pass → [`Greymouth i-SITE Visitor Information Centre`](https://www.google.com/maps/search/?api=1&query=Greymouth+i-SITE+Visitor+Information+Centre).** |
+| 15:35–16:00 | Fuel, toilets and a brief riverfront or pounamu stop. Greymouth is a service pause, not a second museum visit. |
+| 16:00–16:45 | **Greymouth → [`Pancake Rocks and Blowholes Walk`](https://www.google.com/maps/search/?api=1&query=Pancake+Rocks+and+Blowholes+Walk%2C+Punakaiki).** |
+| 16:45–17:35 | Punakaiki's formed 1.1 km loop and viewing platforms. There are some steps; the friend may use only the first viewpoints. |
+| 17:35–18:35 | **Great Coast Road → [`Cape Foulwind Car Park`](https://www.google.com/maps/search/?api=1&query=Cape+Foulwind+Car+Park%2C+New+Zealand).** |
+| **18:35–19:05 · optional** | Cape Foulwind viewpoint only if energy, weather and daylight are good. Skip it before risking dinner or fatigue. |
+| 19:15 onward | Check in at the booked Westport motel and have a proper dinner. `Denniston Dog` is the steak/stonegrill first choice; `PortSide Bistro & Bar` is the fallback. Reserve because 2 January is a public holiday. |
 
-**Driving:** about 350 km / 5 h 15–5 h 30.
+**Driving:** about 370–400 km / roughly 6 h–6 h 30.
+**Overnight:** Westport.
+**Cut order:** Cape Foulwind → Greymouth riverfront → extra Arthur's Pass viewpoints. Never cut lunch or the driver reset.
+
+## Day 10 — Sunday 3 January: Westport → Kaikōura → Picton
+
+This is the unavoidable price of adding the west coast before the fixed ferry: a long cross-island day. It still preserves both Kaikōura and Ōhau, but Point Kean remains short and route conditions are checked before leaving.
+
+| Time | Plan |
+|---|---|
+| 07:00–07:30 | Breakfast and check-out. Fill the tank/top up in Westport and carry water. |
+| **07:30–12:15** | **Westport → Kaikōura, about 328 km / official planning time about 4 h 30 plus a protected 15-minute break.** Check the NZTA Journey Planner for SH7/SH1 closures before departure. |
+| **12:15–13:15** | **Proper seated lunch in Kaikōura.** Book a Sunday table at Hiku/Sudima; Pier Hotel is the fallback. Do not rely on Slam Club, which publishes Sunday closure. |
+| 13:15–13:25 | Drive to [`Point Kean Car Park`](https://www.google.com/maps/search/?api=1&query=Point+Kean+Car+Park%2C+Kaikoura). |
+| 13:25–14:05 | **Point Kean Viewpoint:** the principal view is close to the car park. Use only a short extension. |
+| 14:05–14:35 | **Point Kean → [`Ōhau Point Lookout`](https://www.google.com/maps/search/?api=1&query=Ohau+Point+Lookout%2C+State+Highway+1%2C+Kaikoura).** |
+| 14:35–14:55 | **Ōhau Point seal-viewing platform:** remain on the public platform and keep the signed distance from wildlife. |
+| 14:55–17:10 | **Ōhau Point → Picton.** No discretionary detour. |
+| 17:10–18:00 | Check in, locate tomorrow's Bluebridge vehicle entrance and refuel if required. |
+| Evening | Proper dinner in Picton and pack a ferry day-bag with medication, valuables and layers. |
+
+**Driving:** about 480–500 km / roughly 6 h 45–7 h 15 plus breaks.
 **Overnight:** Picton.  
-**First cut:** extended Kaikōura walk; **second cut:** Ōhau only if weather, parking or timing is unsuitable; **never cut:** arriving Picton tonight.
+**First cut:** Point Kean extension; **second cut:** Ōhau only for weather, closure or serious delay; **never cut:** route-condition check, lunch, driver break or Picton arrival.
 
 ## Day 11 — Monday 4 January: Picton → Wellington
 
@@ -424,9 +439,9 @@ This uses the authorised second driver after Omega has sighted her licence. Howa
 | 27–28 Dec | Te Anau, 2 nights | Positions Milford normally, then retains Glowworms/Ata Whenua before moving south. |
 | 29 Dec | Invercargill, 1 night | The crucial repositioning night that turns 30 December into a genuine Bluff–Catlins day. |
 | 30 Dec | Dunedin, 1 night | Recovery-only overnight after the Catlins; no city sightseeing is promised. |
-| 31 Dec | Twizel, 1 night | Easier New Year's Eve parking/food and positions Aoraki without paying Mount Cook prices. |
-| 1 Jan | Lake Tekapo, 1 night | Natural end after Aoraki; late light and optional stargazing. |
-| 2 Jan | Christchurch, 1 night | Recovery/laundry after Edoras. |
+| 31 Dec | Twizel, 1 night | Easier New Year's Eve parking/food; Aoraki is visited that afternoon and optional stargazing remains local. |
+| 1 Jan | Christchurch, 1 night | End point after Tekapo, Mount John and Edoras; live search found Pavilions available at about NZ$172 for two, including taxes before any member discount changes. |
+| 2 Jan | Westport, 1 night | Enables Arthur's Pass, Greymouth and Punakaiki. Live search found several private-room/motel options around NZ$135–167; choose parking, late check-in and refundable terms over a tiny headline saving. |
 | 3 Jan | Picton, 1 night | Essential for the 06:45 vehicle check-in closure; choose easy terminal access and parking. |
 | 4 Jan | Wellington, 1 night | Vehicle ferry arrives 11:15; meet QF193, visit Omega Wellington, then keep the afternoon light. Parking is required. |
 | 5 Jan | National Park/Whakapapa, 1 night | Positions the Tongariro landscape day. |
@@ -434,13 +449,13 @@ This uses the authorised second driver after Omega has sighted her licence. Howa
 | 7 Jan | Rotorua, 1 night | Trial flight and Redwoods. |
 | 8 Jan | Auckland Airport, 1 night | Protects NZ105; avoid CBD traffic. |
 
-Choose refundable rates with free parking where a car is held. For Queenstown, Tekapo and Wellington, compare the total including parking rather than the headline room price.
+Choose refundable rates with free parking where a car is held. For Queenstown, Christchurch, Westport and Wellington, compare the total including parking rather than the headline room price. The 1 January Pavilions and 2 January Westport prices above were live snapshots on 14 December, not held inventory.
 
 ## Fuel plan
 
 - Collect the Omega hybrid with the fuel policy photographed and retain the original condition photos for the entire one-way rental.
-- Refill in **Queenstown/Frankton before the 27 December Te Anau repositioning**, **Te Anau before Milford**, **Invercargill before the Bluff–Catlins day**, **Dunedin before the 31 December Central Otago run**, **Twizel or Tekapo before Edoras**, **Christchurch before Kaikōura/Picton**, **Wellington/Lower Hutt before Tongariro**, and **Rotorua or South Auckland before return**.
-- Do not plan to arrive Milford, Mount Sunday or Tongariro on a near-empty tank.
+- Refill in **Queenstown/Frankton before the 27 December Te Anau repositioning**, **Te Anau before Milford**, **Invercargill before the Bluff–Catlins day**, **Dunedin before the 31 December Central Otago/Aoraki run**, **Twizel before Tekapo/Edoras**, **Christchurch before Arthur's Pass**, **Greymouth as a top-up/service stop**, **Westport before the Kaikōura crossing**, **Picton if required before the ferry**, **Wellington/Lower Hutt before Tongariro**, and **Rotorua or South Auckland before return**.
+- Do not plan to arrive Milford, Mount Sunday, Arthur's Pass/SH73, SH7 or Tongariro on a near-empty tank.
 - A hybrid reduces cost but does not remove the need to refuel; remote-road station hours can be limited over holidays.
 
 ## What the active plan deliberately does not force
@@ -455,17 +470,19 @@ Choose refundable rates with free parking where a car is held. For Queenstown, T
 
 ### Core activities to book
 
-- Deer Park Heights self-drive film locations and animal stops — 26 Dec.
+- Deer Park Heights self-drive film locations and animal stops — target 26 Dec, but booking opens only seven days ahead and needs the rental-car registration/make/model.
 - Guided Glenorchy/Paradise LOTR day — 27 Dec.
 - Milford Sound nature cruise — 28 Dec.
+- Te Anau Glowworm Caves at 14:00 and Ata Whenua at 17:00 — 29 Dec.
 - Wētā Workshop — morning of 5 Jan.
 - Rotorua trial flight — 7 Jan, with a useful weather/rebooking policy.
 - Hobbiton Movie Set — morning of 8 Jan.
 
 ### Included without advance booking
 
-- Arrowtown Chinese Settlement and short Arrow River walk; Kawarau gorge; Te Anau Bird Sanctuary; optional Lake Gunn; Bluff Hill; Stirling Point; E Hayes/Burt Munro collection; Slope Point; Curio Bay; McLean Falls; Nugget Point; Wānaka lakefront; Lindis Pass; Hooker Valley; optional Tasman Glacier View; Mount Sunday/Edoras; Air Force Museum; Kaikōura Point Kean; Te Papa; Kaitoke/Rivendell; Taranaki Falls; Tawhai Falls/Gollum's Pool; Huka Falls; Aratiatia release; Redwoods and optional Hamilton Gardens.
+- Arrowtown Chinese Settlement; Crown Range; Cardrona; Wānaka lakefront; Kawarau gorge; Te Anau Bird Sanctuary; optional Lake Gunn; Bluff Hill; Stirling Point; E Hayes/Burt Munro collection; Slope Point; Curio Bay; McLean Falls; Nugget Point; Lindis Pass; conditional Hooker Valley; Tekapo; Mount John; Mount Sunday/Edoras; Air Force Museum; Arthur's Pass; Greymouth; Punakaiki; optional Cape Foulwind; Kaikōura Point Kean; Ōhau Point; Te Papa; Kaitoke/Rivendell; Taranaki Falls; Tawhai Falls/Gollum's Pool; Huka Falls; Aratiatia release; Redwoods and optional Hamilton Gardens.
 - Clay Cliffs is deliberately removed from the active plan to pay back fatigue from the Catlins and protect the New Year's Eve arrival.
+- Tasman Glacier View is deliberately removed because the 31 December Aoraki window can safely support Hooker Valley or a shortened version, not two separate walks.
 
 ### Optional decisions, not missing work
 
@@ -483,10 +500,13 @@ Choose refundable rates with free parking where a car is held. For Queenstown, T
 - [x] Omega hybrid confirmed, Queenstown Airport 26 Dec 08:15 → Auckland Airport 9 Jan 08:15, Gold Cover.
 - [x] Bluebridge vehicle ferry confirmed, 4 Jan 07:45–11:15; check-in closes 06:45.
 - [x] Second driver named and licence copy supplied; physical licence must be sighted at Omega Wellington before she drives.
-- [ ] All accommodation, beginning with Queenstown and Tekapo.
+- [ ] All accommodation, beginning with Queenstown; also lock Christchurch for 1 Jan, Westport for 2 Jan and Picton for 3 Jan before the remaining flexible bases.
 - [ ] Milford cruise.
+- [ ] Te Anau Glowworm Caves, 29 Dec 14:00.
+- [ ] Ata Whenua – Shadowland, 29 Dec 17:00.
 - [ ] Glenorchy/Paradise LOTR tour.
-- [ ] Deer Park Heights.
+- [ ] Deer Park Heights: request the Omega registration early; booking opens seven days ahead and otherwise must be attempted after pickup.
+- [ ] Written Omega approval for Deer Park Heights access, Slope Point Road, Rewcastle Road/McLean Falls, Nugget Point Road and Hakatere Potts Road.
 - [ ] Wētā Workshop.
 - [ ] Rotorua trial flight.
 - [ ] Te Puia evening/Te Pō experience.
@@ -498,53 +518,59 @@ Copy these exact names into Google Maps in sequence:
 
 1. Queenstown Airport
 2. Arrowtown Chinese Settlement
-3. Kawarau Bungy Centre
-4. Deer Park Heights Queenstown
-5. Glenorchy Waterfront Reserve
-6. Booked Te Anau accommodation
-7. Milford Sound Visitor Terminal
-8. Punanga Manu o Te Anau
-9. RealNZ Visitor Centre, 85 Lakefront Drive, Te Anau
-10. Fiordland Cinema, 7 The Lane, Te Anau
-11. Booked Invercargill accommodation
-12. Bluff Hill/Motupōhue Lookout
-13. Stirling Point
-14. E Hayes Motorworks Collection, 168 Dee Street, Invercargill
-15. Slope Point Car Park
-16. Tumu Toka Curio Bay
-17. McLean Falls Car Park
-18. Nugget Point/Tokatā Lighthouse Car Park
-19. Booked Dunedin accommodation
-20. Alexandra Visitor Information Centre
-21. Crown Range Summit
-22. Cardrona Hotel
-23. Wānaka Marina Car Park
-24. Wānaka War Memorial and Lookout
+3. Crown Range Summit
+4. Cardrona Hotel
+5. That Wānaka Tree
+6. Wānaka War Memorial and Lookout
+7. Kawarau Bungy Centre
+8. Deer Park Heights Queenstown
+9. Glenorchy Waterfront Reserve
+10. Booked Te Anau accommodation
+11. Milford Sound Visitor Terminal
+12. Punanga Manu o Te Anau
+13. RealNZ Visitor Centre, 85 Lakefront Drive, Te Anau
+14. Fiordland Cinema, 7 The Lane, Te Anau
+15. Booked Invercargill accommodation
+16. Bluff Hill/Motupōhue Lookout
+17. Stirling Point
+18. E Hayes Motorworks Collection, 168 Dee Street, Invercargill
+19. Slope Point Car Park
+20. Tumu Toka Curio Bay
+21. McLean Falls Car Park
+22. Nugget Point/Tokatā Lighthouse Car Park
+23. Booked Dunedin accommodation
+24. Alexandra Visitor Information Centre
 25. Lindis Pass Viewpoint
 26. Omarama
 27. Twizel
 28. Peter's Lookout Lake Pukaki
 29. White Horse Hill Campground
-30. Tasman Glacier Car Park
-31. Church of the Good Shepherd
+30. Church of the Good Shepherd
+31. Mount John Observatory summit
 32. Verde Cafe, 45c Talbot Street, Geraldine
 33. Mount Sunday Track Car Park
 34. Air Force Museum of New Zealand, 45 Harvard Avenue, Wigram
-35. Point Kean Car Park
-36. Bluebridge Cook Strait Ferry Picton vehicle check-in — follow the private confirmation for the exact entrance
-37. Bluebridge Wellington vehicle terminal
-38. Museum of New Zealand Te Papa Tongarewa, 55 Cable Street, Wellington
-39. Wētā Workshop, 1 Weka Street
-40. Kaitoke Regional Park Rivendell car park
-41. Whakapapa Village Visitor Centre
-42. Sky Waka Gondola, Whakapapa
-43. Tawhai Falls
-44. Aratiatia Rapids
-45. Huka Falls
-46. Redwoods – Whakarewarewa Forest, Long Mile Road
-47. Rotorua Airport
-48. Te Puia, Hemo Road, Rotorua
-49. Hobbiton Movie Set Tours, 501 Buckland Road
+35. Arthur's Pass Cafe and Store
+36. Greymouth i-SITE Visitor Information Centre
+37. Pancake Rocks and Blowholes Walk, Punakaiki
+38. Cape Foulwind Car Park
+39. Booked Westport accommodation
+40. Point Kean Car Park
+41. Ōhau Point Lookout
+42. Bluebridge Cook Strait Ferry Picton vehicle check-in — follow the private confirmation for the exact entrance
+43. Bluebridge Wellington vehicle terminal
+44. Museum of New Zealand Te Papa Tongarewa, 55 Cable Street, Wellington
+45. Wētā Workshop, 1 Weka Street
+46. Kaitoke Regional Park Rivendell car park
+47. Whakapapa Village Visitor Centre
+48. Sky Waka Gondola, Whakapapa
+49. Tawhai Falls
+50. Aratiatia Rapids
+51. Huka Falls
+52. Redwoods – Whakarewarewa Forest, Long Mile Road
+53. Rotorua Airport
+54. Te Puia, Hemo Road, Rotorua
+55. Hobbiton Movie Set Tours, 501 Buckland Road
 50. Hamilton Gardens
 51. Auckland International Airport
 
