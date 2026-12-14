@@ -173,28 +173,42 @@ This is the longest sightseeing day but the road itself is one of the trip's maj
 **Must-do:** cruise and Milford Road.  
 **Cut rule:** roadside stops disappear before the cruise margin does.
 
-## Day 6 — Wednesday 30 December: Te Anau → Wānaka
+## Day 6 — Wednesday 30 December: Te Anau → Bluff → Wānaka
+
+This is the deliberate high-mileage expansion day. It adds Bluff and a compact Invercargill heritage stop without deleting Wānaka, Lindis, Aoraki or Edoras. Use the direct SH94/SH6 road to Bluff; the western Southern Scenic Route through McCracken's Rest and Gemstone Beach would raise the day to roughly 496 km / 7 h 40 of bare driving and is not part of the active run.
 
 | Time | Plan |
 |---|---|
-| 08:45–09:30 | Breakfast, check-out and obtain lunch/snacks if needed. |
-| 09:30–11:15 | **Te Anau → [`Kingston Flyer Station`](https://www.google.com/maps/search/?api=1&query=Kingston+Flyer+Station%2C+New+Zealand), about 120 km / allow 1 h 45.** Use the station/lakefront area for a 20-minute toilet, photo and driver break. |
-| 11:35–12:25 | **Kingston → Frankton, about 48 km / 45–50 min.** |
-| 12:25–13:20 | Proper sit-down lunch at [`Remarkables Park Town Centre`](https://www.google.com/maps/search/?api=1&query=Remarkables+Park+Town+Centre%2C+Frankton). It gives you easy parking, toilets and several food choices. This is the main driver rest, not food eaten while moving. |
-| 13:20–14:00 | **Frankton → [`Crown Range Summit`](https://www.google.com/maps/search/?api=1&query=Crown+Range+Summit%2C+New+Zealand).** Stop only in the signed lookout parking area for 10–15 minutes; the road is sealed but steep and winding. |
-| 14:00–14:35 | **Crown Range Summit → [`Cardrona Hotel`](https://www.google.com/maps/search/?api=1&query=Cardrona+Hotel%2C+New+Zealand).** Optional 15–20-minute historic-hotel/photo stop; continue immediately if the group wants more Wānaka time. |
-| 14:55–15:25 | **Cardrona → Wānaka accommodation.** Check in and take a short reset. |
-| 16:00–16:40 | **Iconic low-walking stop:** park at [`Wānaka Marina Car Park`](https://www.google.com/maps/search/?api=1&query=Wanaka+Marina+Car+Park), then follow the lake edge 3–5 minutes to [`#ThatWanakaTree`](https://www.google.com/maps/search/?api=1&query=That+Wanaka+Tree). Return the same way; no 3 km lakefront walk is required. |
-| 16:50–17:20 | Drive to [`Wānaka War Memorial and Lookout`](https://www.google.com/maps/search/?api=1&query=Wanaka+War+Memorial+and+Lookout) for an elevated town-and-lake view with only a short walk from the car. |
-| 16:00–17:15 · wet-weather replacement | Instead of the tree and lookout, use [`Puzzling World, 188 Wānaka–Luggate Highway`](https://www.google.com/maps/search/?api=1&query=Puzzling+World%2C+188+Wanaka-Luggate+Highway). Reach it by about 16:15 because last admission is 16:30. It is mostly indoor, low-walking and does not require advance booking. |
-| 17:30–18:30 · optional | **Low-walking scenery:** drive the sealed lakeshore road to [`Glendhu Bay`](https://www.google.com/maps/search/?api=1&query=Glendhu+Bay%2C+Wanaka) and back, stopping only at legal signed pull-offs. Skip if the group is hungry or arrival ran late. |
-| 18:30 onward | Proper dinner in central Wānaka. The waterfront after dinner is optional, not another assigned walk. |
+| 05:50–06:30 | Breakfast, check-out and load the car. Start with sufficient fuel and water; this is not a sleep-in transfer day. |
+| 06:30–08:10 | **Te Anau → Winton, about 130 km / allow 1 h 40.** Use the direct SH94/SH6 route rather than the longer western coast. |
+| 08:10–08:25 | **Winton driver break.** Toilets, water and a proper stretch; do not convert it into sightseeing. |
+| 08:25–09:15 | **Winton → [`Bluff Hill/Motupōhue Lookout`](https://www.google.com/maps/search/?api=1&query=Bluff+Hill+Lookout%2C+New+Zealand), about 55 km / 50 min.** Drive the sealed Flagstaff Road to the summit parking area. |
+| 09:15–09:45 | **Bluff Hill lookout:** panoramic Foveaux Strait, Rakiura/Stewart Island and Southland views with minimal walking. |
+| 09:45–09:55 | **Bluff Hill → [`Stirling Point`](https://www.google.com/maps/search/?api=1&query=Stirling+Point%2C+Bluff%2C+New+Zealand).** |
+| 09:55–10:35 | **Stirling Point:** signpost, chain sculpture and southern-ocean shoreline. Use only a short Foveaux Walkway out-and-back if desired. |
+| 10:35–11:05 | **Bluff → [`E Hayes Motorworks Collection, 168 Dee Street, Invercargill`](https://www.google.com/maps/search/?api=1&query=E+Hayes+Motorworks+Collection%2C+168+Dee+Street%2C+Invercargill).** |
+| 11:05–12:15 | **Original Burt Munro Indian + proper early lunch.** The collection is free inside the working E Hayes store; combine the visit with the on-site café rather than creating a separate museum block. Reconfirm 30 December holiday trading before relying on it. |
+| 12:15–13:25 | **Invercargill → [`Lumsden Railway Precinct`](https://www.google.com/maps/search/?api=1&query=Lumsden+Railway+Precinct%2C+New+Zealand), about 80 km / allow 1 h 10.** |
+| 13:25–13:40 | **Lumsden driver break.** Toilets and a 15-minute reset beside the railway precinct. |
+| 13:40–14:30 | **Lumsden → [`Kingston Flyer Station`](https://www.google.com/maps/search/?api=1&query=Kingston+Flyer+Station%2C+New+Zealand), about 62 km / 50 min.** |
+| 14:30–14:45 | Kingston station/lakefront photograph and stretch. |
+| 14:45–15:50 | **Kingston → [`Crown Range Summit`](https://www.google.com/maps/search/?api=1&query=Crown+Range+Summit%2C+New+Zealand), about 64 km / allow 1 h 05.** |
+| 15:50–16:05 | Crown Range signed lookout, 10–15 minutes. |
+| 16:05–16:35 | **Crown Range → [`Cardrona Hotel`](https://www.google.com/maps/search/?api=1&query=Cardrona+Hotel%2C+New+Zealand).** Use a 10-minute exterior/photo stop only; continue if behind schedule. |
+| 16:35–17:05 | **Cardrona → Wānaka accommodation.** Check in and reset. |
+| 17:35–18:10 | **Iconic low-walking stop:** park at [`Wānaka Marina Car Park`](https://www.google.com/maps/search/?api=1&query=Wanaka+Marina+Car+Park), then walk 3–5 minutes along the lake edge to [`#ThatWanakaTree`](https://www.google.com/maps/search/?api=1&query=That+Wanaka+Tree). |
+| 18:20–18:45 | Drive to [`Wānaka War Memorial and Lookout`](https://www.google.com/maps/search/?api=1&query=Wanaka+War+Memorial+and+Lookout) for a short elevated view. If arrival was late, move both Wānaka stops to the following morning and omit the optional Mount Iron circuit. |
+| 19:00 onward | Proper dinner. [`Glendhu Bay`](https://www.google.com/maps/search/?api=1&query=Glendhu+Bay%2C+Wanaka) remains an optional clear-weather sunset drive only if the driver genuinely wants more road time; it is not required after this 454 km day. |
 
-**Driving:** about 230 km / roughly 3 h 30 of wheel time, plus the Kingston, lunch, Crown Range and Cardrona stops.
-**Overnight:** Wānaka.  
-**Why Wānaka is here:** it is more than a sleep stop: Crown Range/Cardrona, the famous tree, a drive-to lookout and Glendhu Bay give the group the landscape without forcing a major hike.
-**Weather/road fallback:** if Crown Range is unsafe or closed, use SH6 through Cromwell; this adds roughly 45–60 minutes and removes Crown Range/Cardrona.
-**First cut:** Glendhu Bay; **second cut:** Cardrona Hotel. Preserve the proper lunch and driver breaks.
+**Driving:** about 454 km / roughly 6 h 30 of bare wheel time; allow about 10 h 30 from Te Anau departure to Wānaka check-in with all planned stops.
+
+**Overnight:** Wānaka.
+
+**Preserved:** Bluff Hill, Stirling Point, Burt Munro's original Indian, Kingston, Crown Range, Cardrona and Wānaka's two principal low-walking viewpoints.
+
+**Weather/road fallback:** if Crown Range is unsafe or closed, use SH6 through Cromwell; this adds roughly 45–60 minutes, so remove Cardrona and move Wānaka local stops to 31 December.
+
+**First cuts if delayed:** Glendhu Bay, then Cardrona photograph. Never cut the Winton/Lumsden breaks or proper lunch.
 
 ## Day 7 — Thursday 31 December: Wānaka → Lindis Pass → Clay Cliffs → Twizel
 
@@ -204,6 +218,7 @@ The day preserves scenery without committing the group to Roys Peak.
 |---|---|
 | 07:15–08:55 · optional solo | **Mount Iron Track** for Howard only if weather and legs are good: park at the signed [`Mount Iron Track Car Park`](https://www.google.com/maps/search/?api=1&query=Mount+Iron+Track+Car+Park%2C+Wanaka). The official circuit is 4.5 km / about 1.5 hours and steep in places. Your friend can sleep; return to the accommodation before breakfast and check-out. |
 | 09:00–10:00 | Breakfast and check-out. If the solo walk happened, keep this hour calm. |
+| **08:00–09:00 · recovery alternative** | If the 454 km Bluff day reached Wānaka too late for the tree and memorial, **replace Mount Iron** with those two short drive-to stops this morning. In wet weather, use [`Puzzling World, 188 Wānaka–Luggate Highway`](https://www.google.com/maps/search/?api=1&query=Puzzling+World%2C+188+Wanaka-Luggate+Highway) from opening instead and leave by about 10:15. Do not attempt all three alternatives. |
 | 10:00–11:45 | **Drive: Wānaka → Lindis Pass Viewpoint, about 103 km / 1 h 25–1 h 40.** Use the signed lookout, 15–25 minutes. |
 | 12:10–13:00 | Lunch in Omarama. |
 | 13:00–13:30 | **Drive to Clay Cliffs access, about 18 km / 25–30 min.** Confirm the private-road access/payment method and rental gravel permission before entering. |
@@ -401,7 +416,7 @@ Choose refundable rates with free parking where a car is held. For Queenstown, T
 ## Fuel plan
 
 - Collect the Omega hybrid with the fuel policy photographed and retain the original condition photos for the entire one-way rental.
-- Refill in **Queenstown/Frankton before Te Anau**, **Te Anau before Milford**, **Twizel or Tekapo before Edoras**, **Christchurch before the Kaikōura/Picton leg**, **Wellington/Lower Hutt before Tongariro**, and **Rotorua or South Auckland before return**.
+- Refill in **Queenstown/Frankton before Te Anau**, **Te Anau before Milford and again before the 454 km Bluff day**, **Invercargill if the gauge or fuel policy warrants it**, **Twizel or Tekapo before Edoras**, **Christchurch before the Kaikōura/Picton leg**, **Wellington/Lower Hutt before Tongariro**, and **Rotorua or South Auckland before return**.
 - Do not plan to arrive Milford, Mount Sunday or Tongariro on a near-empty tank.
 - A hybrid reduces cost but does not remove the need to refuel; remote-road station hours can be limited over holidays.
 
@@ -426,7 +441,7 @@ Choose refundable rates with free parking where a car is held. For Queenstown, T
 
 ### Included without advance booking
 
-- Arrowtown Chinese Settlement and short Arrow River walk; Kawarau gorge; Te Anau Bird Sanctuary and lakefront; Wānaka lakefront; Lindis Pass; Hooker Valley; optional Tasman Glacier View; Mount Sunday/Edoras; Kaikōura Point Kean; Wellington drive-to lookout; Kaitoke/Rivendell; Taranaki Falls; Tawhai Falls/Gollum's Pool; Huka Falls; optional Aratiatia release; Redwoods and optional Kuirau Park.
+- Arrowtown Chinese Settlement and short Arrow River walk; Kawarau gorge; Te Anau Bird Sanctuary and lakefront; Bluff Hill; Stirling Point; E Hayes/Burt Munro collection; Wānaka lakefront; Lindis Pass; Hooker Valley; optional Tasman Glacier View; Mount Sunday/Edoras; Kaikōura Point Kean; Wellington drive-to lookout; Kaitoke/Rivendell; Taranaki Falls; Tawhai Falls/Gollum's Pool; Huka Falls; optional Aratiatia release; Redwoods and optional Kuirau Park.
 - Clay Cliffs remains conditional on access, road condition and the rental terms; it is not allowed to endanger the Aoraki/Tekapo sequence.
 
 ### Optional decisions, not missing work
