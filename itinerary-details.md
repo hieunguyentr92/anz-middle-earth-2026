@@ -141,14 +141,15 @@ Use a guided four-wheel-drive tour. The value is access, film-location interpret
 | 13:00–13:30 | Reach [`RealNZ Visitor Centre, 85 Lakefront Drive`](https://www.google.com/maps/search/?api=1&query=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau); park and complete the required check-in. RealNZ asks guests to arrive 30 minutes before departure. |
 | **14:00–16:30** | **TARGET — Te Anau Glowworm Caves. Book in advance.** Return lake cruise plus the guided cave and glowworm-grotto experience. The cave is not a long-distance walk, but it contains steps, wet surfaces and a low entrance requiring significant bending. |
 | **17:00–17:32** | **Ata Whenua – Shadowland at [`Fiordland Cinema, 7 The Lane`](https://www.google.com/maps/search/?api=1&query=Fiordland+Cinema%2C+7+The+Lane%2C+Te+Anau).** Thirty-two-minute aerial film over remote Fiordland. Allow a few minutes to transfer from the RealNZ waterfront. |
-| 17:45–19:15 | Proper dinner, then fuel the car and prepare offline Milford Road navigation. |
-| **20:50–21:50 · optional** | **Exact sunset stop: [`Te Anau Lions Park, 15 Mokonui Street`](https://www.google.com/maps/search/?api=1&query=Te+Anau+Lions+Park%2C+15+Mokonui+Street%2C+Te+Anau).** Park beside the playground, cross to the lake edge and choose any short section of the flat waterfront path. This is a 0–800 m choose-your-own-distance outing, not a required lakefront hike; sunset is around 21:40. |
+| **17:35–18:55 · optional** | **Recommended Lake Manapōuri choice:** drive about 21 km / 20 minutes each way to [`Pearl Harbour car park, View Street, Manapouri`](https://www.google.com/maps/search/?api=1&query=Pearl+Harbour+car+park%2C+View+Street%2C+Manapouri). Look across the lake from the wharf with almost no walking, or use part/all of the easy 30-minute Fraser Beach shoreline loop. Allow about 35–40 minutes at the lake and return to Te Anau; skip in poor weather or if the group needs rest. If Fraser Beach Road is temporarily closed, use Pearl Harbour and do not force the beach-road access. |
+| 19:00–20:15 | Proper dinner, then fuel the car and prepare offline Milford Road navigation. |
+| **20:50–21:50 · optional alternative** | **Choose this only if Manapōuri was skipped:** [`Te Anau Lions Park, 15 Mokonui Street`](https://www.google.com/maps/search/?api=1&query=Te+Anau+Lions+Park%2C+15+Mokonui+Street%2C+Te+Anau). Park beside the playground, cross to the lake edge and choose any short section of the flat waterfront path. This is a 0–800 m choose-your-own-distance outing; sunset is around 21:40. Do not do both lake outings merely to complete the list. |
 | **After about 23:00 · optional** | Stargaze only if the sky is clear and everyone is still awake. For a darker, car-accessible spot search [`Te Anau Boat Harbour, 177 Te Anau Terrace`](https://www.google.com/maps/search/?api=1&query=Te+Anau+Boat+Harbour%2C+177+Te+Anau+Terrace%2C+Te+Anau). Summer twilight lasts late, so earlier is not genuinely dark. Do not sacrifice sleep before Milford Road. |
 
 **Driving:** about 171 km / 2 h 30.  
 **Overnight:** Te Anau.  
 **Must-do:** position for Milford, Glowworm Caves and Ata Whenua.  
-**First cut:** late stargazing; **second cut:** sunset outing. Preserve sleep and Milford readiness.
+**First cut:** late stargazing; **second cut:** the evening lake outing. Manapōuri is the more distinctive choice; Lions Park is the easier fallback. Preserve sleep and Milford readiness.
 
 ## Day 5 — Tuesday 29 December: Milford Road + Milford Sound cruise
 
