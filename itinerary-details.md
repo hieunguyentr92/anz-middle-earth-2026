@@ -237,12 +237,14 @@ The day preserves scenery without committing the group to Roys Peak.
 | Time | Plan |
 |---|---|
 | 08:30–09:20 | Breakfast and check-out. |
-| 09:20–10:25 | **Twizel → White Horse Hill car park, about 67 km / allow 1 h 05 including Peter's Lookout.** Search: `White Horse Hill Campground`. |
+| 09:20–10:25 | **Twizel → White Horse Hill car park, about 67 km / allow 1 h 05 including [`Tapataia Mahaka / Peter's Lookout`](https://www.google.com/maps/search/?api=1&query=Tapataia+Mahaka+Peters+Lookout).** Use a 10–15 minute photograph stop only if Aoraki is visible; search `White Horse Hill Campground` for the trailhead. |
 | 10:30–14:15 | **Hooker Valley Track: about 10 km return / allow 3 h 30–3 h 45.** Cross the three swing bridges to Hooker Lake. If wind, heat or energy is poor, turn around after the first or second bridge. |
 | 14:15–15:00 | Lunch brought from Twizel or bought at Mount Cook Village where available. |
 | 15:00–16:15 | **Tasman Glacier View:** drive to `Tasman Glacier Car Park`, then about 1.3 km / 45–60 min return with stairs. Skip if the Hooker walk ran long. |
-| 16:15–18:00 | **Aoraki → Lake Tekapo, about 105 km / 1 h 30–1 h 45.** |
-| 18:00 onward | Check in, dinner, Church of the Good Shepherd and lakeside light. Stargazing is optional and should not force everyone to stay awake. |
+| 16:15–17:25 | **Aoraki → [`Lake Pūkaki Viewpoint Car Park`](https://www.google.com/maps/search/?api=1&query=Lake+Pukaki+Viewpoint+Car+Park), about 58 km / allow 1 h 10.** This is the large southern-shore drive-to view toward Aoraki and has nearby public toilets. |
+| 17:25–17:45 | **Lake Pūkaki southern viewpoint:** photograph and driver stretch. Peter's Lookout and this stop show different angles, so retain both when the mountain is visible; if cloud has erased Aoraki, use this only as the toilet break. |
+| 17:45–18:30 | **Lake Pūkaki → Lake Tekapo, about 48 km / 40–45 min.** |
+| 18:30 onward | Check in, dinner, Church of the Good Shepherd and lakeside light. Stargazing is optional and should not force everyone to stay awake. |
 
 **Driving:** about 175 km / 2 h 45.  
 **Walking:** up to about 11.5 km.  
@@ -255,33 +257,38 @@ This is the hardest road day, but Edoras is one of the journey's central reasons
 
 | Time | Plan |
 |---|---|
-| 08:15–09:00 | Breakfast and check-out. |
-| 09:00–11:45 | **Drive: Tekapo → Mount Sunday car park, roughly 185–200 km / allow 2 h 45.** Search: `Mount Sunday Track Car Park`. Confirm the final road condition, rental permission and weather before committing. |
-| 11:45–13:30 | **Mount Sunday/Edoras Track: about 3–3.5 km return / 1 h 15–1 h 45.** The summit and 360-degree valley view are the objective; there is no film set remaining. |
-| 13:30–14:00 | Packed lunch/water at the car park. |
-| 14:00–17:15 | **Mount Sunday → Christchurch, roughly 170–185 km / allow about 3 h 15 including a real break around Mount Somers or Methven.** The primary renter is the sole driver, so rest before leaving the trailhead and do not compress this leg. |
-| 17:15–18:15 | Check in and genuine rest. |
-| 18:00 onward | Dinner, laundry and only a short central-city walk if desired. |
+| 08:00–08:40 | Breakfast, check-out and load the car. |
+| 08:40–09:00 | Drive to the Mount John summit-road gate via Godley Peaks Road. Do not arrive materially before the published 09:00 opening. |
+| **09:00–10:00 · weather-dependent** | **Drive to [`Mount John Observatory summit`](https://www.google.com/maps/search/?api=1&query=Mount+John+Observatory%2C+Lake+Tekapo).** The private road is published as 09:00–16:00 and costs about NZ$14 per vehicle at the gate. Allow roughly 15 minutes each way plus 25–30 minutes at the summit; the research telescopes are not a daytime tour. If the road is shut by weather, leave Tekapo at 09:00 and gain an hour of buffer instead. |
+| 10:00–12:45 | **Drive: Mount John/Tekapo → Mount Sunday car park, roughly 185–200 km / allow 2 h 45.** Search: `Mount Sunday Track Car Park`. Confirm the final road condition, rental permission and weather before committing. |
+| 12:45–14:30 | **Mount Sunday/Edoras Track: about 3–3.5 km return / 1 h 15–1 h 45.** The summit and 360-degree valley view are the objective; there is no film set remaining. |
+| 14:30–15:00 | Packed lunch/water at the car park and a real driver reset. |
+| 15:00–18:15 | **Mount Sunday → Christchurch, roughly 170–185 km / allow about 3 h 15 including a real break around Mount Somers or Methven.** The primary renter is the sole driver, so do not compress this leg. |
+| 18:15–19:00 | Check in and genuine rest. |
+| 19:00 onward | Dinner, laundry and only a short central-city walk if desired. |
 
-**Driving:** about 360–385 km / 5 h 30–6 h.  
+**Driving:** about 375–400 km / roughly 6–6 h 30 including the Mount John access road.
+
 **Overnight:** Christchurch.  
-**Hard cut:** if the access road is unsuitable, replace Edoras with the sealed-route Rakaia Gorge viewpoint and arrive Christchurch earlier.
+**Hard cut:** if the Mount Sunday access road is unsuitable, replace Edoras with the sealed-route Rakaia Gorge viewpoint and arrive Christchurch earlier. Mount John disappears before Edoras if the day starts late.
 
 ## Day 10 — Sunday 3 January: Christchurch → Kaikōura → Picton
 
 | Time | Plan |
 |---|---|
-| 08:30–09:15 | Breakfast and check-out. |
+| 08:00–08:45 | Breakfast and check-out. |
 | 09:00–12:00 | **Christchurch → Kaikōura, about 181 km / allow 3 h including a 15–20 minute break around Cheviot.** The primary renter remains the sole driver. |
 | 12:00–13:00 | Proper lunch in Kaikōura. |
-| 13:00–14:30 | **Point Kean Viewpoint and Peninsula Walkway:** use a short 2–3 km clifftop out-and-back, not the full peninsula circuit. Search: `Point Kean Car Park`. Keep distance from seals. |
-| 14:30–17:00 | **Kaikōura → Picton, about 157 km / 2 h 20–2 h 40.** Optional 10-minute Ohau Point seal-view stop only if parking is easy. |
-| 17:00–18:00 | Check in, locate the rental return and ferry terminal, and refuel if required. |
+| 13:00–14:15 | **Point Kean Viewpoint and Peninsula Walkway:** the drive-to viewpoint is only about 200 m from the car park. Howard can extend toward Whalers Bay while his friend waits; turn around in time to leave by 14:15. Search: `Point Kean Car Park` and keep at least the signed distance from seals. |
+| 14:15–14:45 | **Point Kean → [`Ōhau Point Lookout`](https://www.google.com/maps/search/?api=1&query=Ohau+Point+Lookout%2C+State+Highway+1%2C+Kaikoura), about 28 km / 25–30 min.** |
+| 14:45–15:05 | **Ōhau Point seal-viewing platform:** this is directly beside SH1 and overlooks a major kekeno/New Zealand fur-seal breeding colony. Stay on the public platform/roadside walkway; the shoreline sanctuary itself is closed to public access. |
+| 15:05–17:05 | **Ōhau Point → Picton, about 130 km / allow around 2 h.** Continue without another discretionary stop if the Kaikōura walk ran late. |
+| 17:05–18:00 | Check in, locate the rental return and ferry terminal, and refuel if required. |
 | Evening | Dinner in Picton and pack a ferry day-bag with medication, valuables and layers. |
 
 **Driving:** about 338 km / 5 h 10.  
 **Overnight:** Picton.  
-**First cut:** extended Kaikōura walk; **never cut:** arriving Picton tonight.
+**First cut:** extended Kaikōura walk; **second cut:** Ōhau only if weather, parking or timing is unsuitable; **never cut:** arriving Picton tonight.
 
 ## Day 11 — Monday 4 January: Picton → Wellington
 

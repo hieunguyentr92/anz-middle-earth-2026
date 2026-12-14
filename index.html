@@ -8,7 +8,7 @@
   <script>
     if(window.self!==window.top){
       const embeddedDay=new URLSearchParams(window.location.search).get('day');
-      window.location.replace('anz-middle-earth-route.html?v=20261214g'+(embeddedDay?'&day='+encodeURIComponent(embeddedDay):''));
+      window.location.replace('anz-middle-earth-route.html?v=20261214h'+(embeddedDay?'&day='+encodeURIComponent(embeddedDay):''));
     }
   </script>
   <style>
@@ -56,8 +56,8 @@
     </div>
     <div class="map-shell wrap">
       <div class="map-top"><h2>Route map + far-south comparison</h2><p>Use the three active-trip views or Far-south compare. Switch between a familiar street map and satellite imagery; driving lines follow roads when the live router is available.</p></div>
-      <iframe class="route-frame" id="route-map" src="anz-middle-earth-route.html?v=20261214g" title="Interactive Queenstown to Auckland route map" loading="eager"></iframe>
-      <div class="map-bottom"><span>The 30 December active route now reaches Bluff before rejoining Lumsden, Kingston, Crown Range, Cardrona and Wānaka. Exact destinations and recovery alternatives are mapped.</span><a id="full-map-link" href="anz-middle-earth-route.html?v=20261214g">Open map full-screen</a></div>
+      <iframe class="route-frame" id="route-map" src="anz-middle-earth-route.html?v=20261214h" title="Interactive Queenstown to Auckland route map" loading="eager"></iframe>
+      <div class="map-bottom"><span>The route now includes Bluff, both Lake Pūkaki viewpoints, weather-dependent Mount John and the Ōhau Point seal platform. Exact destinations and recovery alternatives are mapped.</span><a id="full-map-link" href="anz-middle-earth-route.html?v=20261214h">Open map full-screen</a></div>
     </div>
     <section class="wrap" id="day-by-day">
       <div class="section-head"><h2>Day by day</h2><p>The active plan begins in Queenstown, takes the same confirmed Omega hybrid across Cook Strait, and finishes at an Auckland Airport hotel before NZ105.</p></div>
@@ -73,9 +73,9 @@
       <div class="days">
         <article class="day anchor" role="button" tabindex="0" data-day="day6"><div class="day-top"><span class="day-no">Day 6</span><span class="date">Wed 30 Dec</span></div><h3>Te Anau → Bluff → Wānaka</h3><p>Bluff Hill, Stirling Point and Burt Munro's Indian, then Lumsden, Kingston, Crown Range and Cardrona on the northbound run.</p><span class="tag">Far south + alpine transfer</span></article>
         <article class="day" role="button" tabindex="0" data-day="day7"><div class="day-top"><span class="day-no">Day 7</span><span class="date">Thu 31 Dec</span></div><h3>Lindis + Clay Cliffs</h3><p>About 175 km to Twizel; Clay Cliffs remains conditional on rental gravel permission.</p><span class="tag">Flexible scenery</span></article>
-        <article class="day anchor" role="button" tabindex="0" data-day="day8"><div class="day-top"><span class="day-no">Day 8</span><span class="date">Fri 1 Jan</span></div><h3>Aoraki → Tekapo</h3><p>Hooker Valley, Peter's Lookout and optional Tasman Glacier View using the long summer day.</p><span class="tag">Trail anchor</span></article>
-        <article class="day anchor" role="button" tabindex="0" data-day="day9"><div class="day-top"><span class="day-no">Day 9</span><span class="date">Sat 2 Jan</span></div><h3>Edoras → Christchurch</h3><p>About 370 km with one authorised driver; Mount Sunday then a protected rest break before Christchurch.</p><span class="tag">LOTR anchor</span></article>
-        <article class="day" role="button" tabindex="0" data-day="day10"><div class="day-top"><span class="day-no">Day 10</span><span class="date">Sun 3 Jan</span></div><h3>Kaikōura → Picton</h3><p>338 km; proper lunch, short Point Kean clifftop walk and an early Picton night.</p><span class="tag">Ferry positioning</span></article>
+        <article class="day anchor" role="button" tabindex="0" data-day="day8"><div class="day-top"><span class="day-no">Day 8</span><span class="date">Fri 1 Jan</span></div><h3>Aoraki → Pūkaki → Tekapo</h3><p>Hooker Valley, Peter's Lookout, optional Tasman Glacier View and the southern Lake Pūkaki viewpoint.</p><span class="tag">Trail anchor</span></article>
+        <article class="day anchor" role="button" tabindex="0" data-day="day9"><div class="day-top"><span class="day-no">Day 9</span><span class="date">Sat 2 Jan</span></div><h3>Mount John → Edoras → Christchurch</h3><p>Weather-dependent drive-up summit first, then Mount Sunday and a protected driver break before Christchurch.</p><span class="tag">LOTR anchor</span></article>
+        <article class="day" role="button" tabindex="0" data-day="day10"><div class="day-top"><span class="day-no">Day 10</span><span class="date">Sun 3 Jan</span></div><h3>Kaikōura → Ōhau Point → Picton</h3><p>Proper lunch, a selectable Point Kean walk and the drive-to fur-seal platform before the early Picton night.</p><span class="tag">Ferry positioning</span></article>
         <article class="day anchor" role="button" tabindex="0" data-day="day11"><div class="day-top"><span class="day-no">Day 11</span><span class="date">Mon 4 Jan</span></div><h3>Cook Strait → Wellington</h3><p>Same car on Bluebridge: check-in closes 06:45, sail 07:45–11:15. Meet QF193 at 12:40, then verify the second driver at Omega Wellington.</p><span class="tag">Ferry + joining anchor</span></article>
       </div>
       <p class="phase">Wellington to Auckland</p>
@@ -97,7 +97,7 @@
     <section class="wrap"><div class="parked"><h3>Far south: Bluff is now active; the deeper loop is still comparative</h3><p>The 30 December route now reaches Bluff Hill and Stirling Point, adds Burt Munro's original Indian in Invercargill, then rejoins Lumsden–Kingston–Crown Range–Wānaka. Catlins + Dunedin still needs roughly two additional nights, while Stewart Island consumes most of another day; those remain in the comparison view because adding them would displace Wānaka/Lindis or Aoraki/Edoras.</p></div></section>
     <section class="wrap">
       <div class="checks">
-        <div><h2>Activity coverage</h2><ul><li><strong>Fixed/book:</strong> Deer Park, Glenorchy/Paradise, Te Anau Glowworm Caves, Milford cruise, Wētā, Rotorua trial flight and Hobbiton.</li><li><strong>Flexible/free:</strong> Arrowtown, Kawarau, Te Anau birds, Ata Whenua, Bluff Hill, Stirling Point, E Hayes/Burt Munro, Wānaka, Lindis, Hooker Valley, Tasman Glacier View, Edoras, Point Kean, Kaitoke, Taranaki and Tawhai Falls, Huka, Aratiatia and Redwoods.</li><li><strong>Conditional:</strong> Clay Cliffs only with suitable road/rental conditions; Te Anau sunset, Glendhu Bay and stargazing only if weather and energy cooperate.</li></ul></div>
+        <div><h2>Activity coverage</h2><ul><li><strong>Fixed/book:</strong> Deer Park, Glenorchy/Paradise, Te Anau Glowworm Caves, Milford cruise, Wētā, Rotorua trial flight and Hobbiton.</li><li><strong>Flexible/free:</strong> Arrowtown, Kawarau, Te Anau birds, Ata Whenua, Bluff Hill, Stirling Point, E Hayes/Burt Munro, Wānaka, Lindis, Hooker Valley, both Lake Pūkaki viewpoints, Tasman Glacier View, Edoras, Point Kean, Ōhau Point, Kaitoke, Taranaki and Tawhai Falls, Huka, Aratiatia and Redwoods.</li><li><strong>Conditional:</strong> Mount John only if its private road is open; Clay Cliffs only with suitable road/rental conditions; Te Anau sunset, Glendhu Bay and stargazing only if weather and energy cooperate.</li></ul></div>
         <div class="warning"><h2>Optional, not forgotten</h2><p>Shotover Jet is the best low-walking substitution. Nevis Swing is only for strong interest. Fergburger is a flexible meal and the 26 December catch-up has no fixed time. Roys Peak and the full Tongariro Crossing remain poor effort-return choices for this group. The Catlins, Dunedin and Stewart Island remain comparative because they require extra nights rather than spare hours.</p></div>
       </div>
     </section>
@@ -113,7 +113,7 @@
     function openDayCard(card){
       const day=card.dataset.day;
       document.querySelectorAll('.day[data-day]').forEach(item=>item.setAttribute('aria-current',String(item===card)));
-      const detailUrl='anz-middle-earth-route.html?v=20261214g&day='+encodeURIComponent(day);
+      const detailUrl='anz-middle-earth-route.html?v=20261214h&day='+encodeURIComponent(day);
       if(window.matchMedia('(max-width:720px)').matches){window.location.href=detailUrl;return}
       pendingDay=day;sendDayToMap();
       fullMapLink.href=detailUrl;

@@ -128,11 +128,15 @@
       {id:'lindis',name:'Lindis Pass',date:'31 Dec',group:'south',kind:'nature',coords:[-44.5847,169.6433],major:false,copy:'Signed high-country drive-to viewpoint.'},
       {id:'clay',name:'Clay Cliffs',date:'31 Dec',group:'south',kind:'nature',coords:[-44.5260,169.8870],major:false,copy:'Conditional short walk only if access and rental conditions are suitable.'},
       {id:'twizel',name:'Twizel',date:'31 Dec–1 Jan',group:'south',kind:'nature',coords:[-44.2590,170.0970],major:true,dir:'left',copy:'New Year overnight and affordable base for Aoraki.'},
+      {id:'peters',name:'Tapataia Mahaka / Peter\'s Lookout',search:'Tapataia Mahaka Peters Lookout, New Zealand',date:'1 Jan · 10–15 min',group:'south',kind:'nature',coords:[-44.0887029,170.1357987],major:false,detail:true,copy:'Roadside Aoraki and Lake Pūkaki photograph stop on SH80. Keep it brief so the Hooker Valley margin remains protected.'},
       {id:'mtcook',name:'Aoraki / Mt Cook',date:'1 Jan',group:'south',kind:'nature',coords:[-43.7340,170.0960],major:true,dir:'left',copy:'Hooker Valley Track; Tasman Glacier View is the optional second walk.'},
+      {id:'pukakisouth',name:'Lake Pūkaki southern viewpoint',search:'Lake Pukaki Viewpoint Car Park, New Zealand',date:'1 Jan · 17:25',group:'south',kind:'nature',coords:[-44.18994,170.13990],major:false,detail:true,copy:'Large drive-to southern-shore view back toward Aoraki, with nearby public toilets. Active 20-minute photograph and driver-stretch stop.'},
       {id:'tekapo',name:'Lake Tekapo',date:'1–2 Jan',group:'south',kind:'nature',coords:[-44.0040,170.4780],major:true,dir:'right',copy:'Lakeside overnight after Aoraki; stargazing stays optional.'},
+      {id:'mtjohn',name:'Mount John Observatory summit',search:'Mount John Observatory, Lake Tekapo',date:'2 Jan · optional 09:00',group:'south',kind:'option',coords:[-43.9854143,170.4644419],major:false,detail:true,copy:'Weather-dependent drive-up panorama before Edoras. Published summit-road hours are 09:00–16:00; allow one hour including the short summit stop.'},
       {id:'edoras',name:'Mount Sunday / Edoras',date:'2 Jan',group:'south',kind:'lotr',coords:[-43.5460,170.9060],major:true,dir:'right',copy:'Central LOTR anchor: short summit walk and 360-degree Rangitata valley view.'},
       {id:'chc',name:'Christchurch',date:'2–3 Jan',group:'south',kind:'nature',coords:[-43.5320,172.6360],major:true,dir:'right',copy:'Recovery, laundry and overnight after the hardest road day.'},
       {id:'kaikoura',name:'Kaikōura',date:'3 Jan',group:'south',kind:'nature',coords:[-42.4010,173.6810],major:true,dir:'left',copy:'Proper lunch and a short Point Kean clifftop walk.'},
+      {id:'ohaupoint',name:'Ōhau Point Lookout',search:'Ohau Point Lookout, State Highway 1, Kaikoura',date:'3 Jan · 14:45',group:'south',kind:'nature',coords:[-42.2444390,173.8338214],major:false,detail:true,copy:'Active 20-minute SH1 viewing-platform stop above a major kekeno/New Zealand fur-seal breeding colony. Remain on the public platform and roadside walkway.'},
       {id:'picton',name:'Picton',date:'3–4 Jan',group:'south',kind:'ferry',coords:[-41.2900,174.0060],major:true,dir:'left',copy:'Bluebridge vehicle check-in closes 06:45; sailing departs 07:45.'},
       {id:'wlg',name:'Wellington',date:'4–5 Jan',group:'north',kind:'ferry',coords:[-41.2866,174.7756],major:true,dir:'right',copy:'Bluebridge arrives 11:15. Meet QF193 at 12:40, then present the second driver’s physical licence at Omega.'},
       {id:'weta',name:'Wētā Workshop',date:'5 Jan',group:'north',kind:'lotr',coords:[-41.3175,174.8058],major:false,copy:'Morning tour before Kaitoke/Rivendell and the drive to National Park.'},
@@ -150,7 +154,7 @@
       {id:'dunedin',name:'Dunedin',date:'Far-south option',group:'far-south',kind:'option',coords:[-45.8788,170.5028],major:true,dir:'right',copy:'Worthwhile for Otago Peninsula wildlife, railway-station architecture, Toitū/Otago Museum and heritage. Needs at least one night to justify the detour.'}
     ];
     const byId=Object.fromEntries(stops.map(s=>[s.id,s]));
-    const southDays=[['zqn','arrow','kawarau','deer','zqn'],['zqn','glen','zqn'],['zqn','teanau'],['teanau','milford','teanau'],['teanau','bluffhill','stirling','ehayes','lumsdenbreak','kingston','crownrange','cardrona','wanaka'],['wanaka','lindis','clay','twizel'],['twizel','mtcook','tekapo'],['tekapo','edoras','chc'],['chc','kaikoura','picton']];
+    const southDays=[['zqn','arrow','kawarau','deer','zqn'],['zqn','glen','zqn'],['zqn','teanau'],['teanau','milford','teanau'],['teanau','bluffhill','stirling','ehayes','lumsdenbreak','kingston','crownrange','cardrona','wanaka'],['wanaka','lindis','clay','twizel'],['twizel','peters','mtcook','pukakisouth','tekapo'],['tekapo','mtjohn','edoras','chc'],['chc','kaikoura','ohaupoint','picton']];
     const northDays=[['wlg','weta','kaitoke','tongariro'],['tongariro','taupo'],['taupo','rotorua'],['rotorua','hobbiton','akl']];
     const farSouthDays=[['teanau','inv','bluff'],['bluff','curio','nugget','dunedin'],['dunedin','twizel']];
     const ferry=['picton','wlg'];
@@ -164,9 +168,9 @@
       day5:{number:5,date:'Tuesday 29 December',title:'Milford Road + Milford Sound cruise',ids:['teanau','milford','knobsflat','teanau'],routeIds:southDays[3],mode:'road',focus:'milford'},
       day6:{number:6,date:'Wednesday 30 December',title:'Te Anau → Bluff → Wānaka',ids:['teanau','wintonbreak','bluffhill','stirling','ehayes','lumsdenbreak','kingston','crownrange','cardrona','wanaka','wanakatree','wanakamemorial','glendhu'],routeIds:southDays[4],mode:'road',focus:'bluffhill',labelEveryStop:false},
       day7:{number:7,date:'Thursday 31 December',title:'Wānaka → Lindis Pass → Clay Cliffs → Twizel',ids:['wanaka','mountiron','wanakatree','wanakamemorial','puzzling','lindis','clay','twizel'],routeIds:southDays[5],mode:'road',focus:'lindis',labelEveryStop:false},
-      day8:{number:8,date:'Friday 1 January',title:'Aoraki / Mount Cook → Lake Tekapo',ids:southDays[6],mode:'road',focus:'mtcook'},
-      day9:{number:9,date:'Saturday 2 January',title:'Lake Tekapo → Mount Sunday / Edoras → Christchurch',ids:southDays[7],mode:'road',focus:'edoras'},
-      day10:{number:10,date:'Sunday 3 January',title:'Christchurch → Kaikōura → Picton',ids:southDays[8],mode:'road',focus:'kaikoura'},
+      day8:{number:8,date:'Friday 1 January',title:'Aoraki / Mount Cook → Lake Pūkaki → Lake Tekapo',ids:southDays[6],mode:'road',focus:'mtcook'},
+      day9:{number:9,date:'Saturday 2 January',title:'Mount John → Mount Sunday / Edoras → Christchurch',ids:southDays[7],mode:'road',focus:'mtjohn'},
+      day10:{number:10,date:'Sunday 3 January',title:'Christchurch → Kaikōura → Ōhau Point → Picton',ids:southDays[8],mode:'road',focus:'ohaupoint'},
       day11:{number:11,date:'Monday 4 January',title:'Picton → Wellington vehicle ferry',ids:ferry,mode:'ferry',focus:'picton'},
       day12:{number:12,date:'Tuesday 5 January',title:'Wētā Workshop → Kaitoke / Rivendell → Tongariro',ids:northDays[0],mode:'road',focus:'weta'},
       day13:{number:13,date:'Wednesday 6 January',title:'Tongariro / Mordor → Taupō',ids:northDays[1],mode:'road',focus:'tongariro'},
