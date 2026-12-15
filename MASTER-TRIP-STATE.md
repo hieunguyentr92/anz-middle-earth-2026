@@ -1,0 +1,226 @@
+# ANZ Christmas trip — master state and decision record
+
+**Last reconciled:** 16 December 2026, Australia/Sydney  
+**Travel dates:** 25 December 2026–9 January 2027  
+**Purpose:** This is the authoritative context file for the active New Zealand trip. Read this file before answering, researching, booking, cancelling or changing the itinerary.
+
+## Source-of-truth rules
+
+1. This file controls booking status, traveller constraints and decisions already made.
+2. `itinerary-details.md` controls the detailed daily schedule only where it does not conflict with this file.
+3. The public HTML pages are presentation copies and must be regenerated after itinerary changes.
+4. Live prices and inventory are snapshots, not facts that remain true. Record the date checked.
+5. Never say an option has disappeared without opening the exact dates and occupancy live.
+6. Never reopen a settled choice unless a booking fails, the itinerary changes, or the user explicitly asks to reconsider it.
+7. When a fact has not been verified from a confirmation, label it **needs confirmation** instead of guessing.
+
+## Travellers and non-negotiable constraints
+
+- The active trip starts with two travellers. The wife joins in Wellington on 4 January, making three.
+- The friend **cannot drive**, does not want long walks, and expects a proper seated lunch. Do not silently substitute packed food or snacks for lunch.
+- The primary renter is the only authorised South Island driver. The wife may drive only after Omega Wellington sights her physical licence on 4 January and confirms her as authorised.
+- Use a genuine driving break every 90–120 minutes. Safety, fixed transport and proper meals outrank optional stops.
+- Solo walks must return to the same parked car. The friend needs a safe waiting place, phone, water and preferably toilets/food.
+- The group prefers drive-to scenery, LOTR locations, wildlife, aviation and distinctive local experiences. Long walks are optional splits, not group requirements.
+- One checked bag is attached to the Auckland–Sydney booking; other travellers are cabin-baggage only unless their tickets are changed.
+
+## Confirmed transport anchors
+
+| Date | Item | Confirmed state | Operational rule |
+|---|---|---|---|
+| 25 Dec | QF123 Sydney → Queenstown | **Booked for two, 16:05–21:05** | Incoming Scoot connection is a separate, unprotected ticket. Stay at the airport and protect the transfer. |
+| 26 Dec–9 Jan | Omega hybrid | **Confirmed, Queenstown Airport 08:15 → Auckland Airport 08:15, Gold Cover** | Same car crosses Cook Strait. Photograph condition/fuel. Primary renter alone drives until Wellington licence verification. |
+| 4 Jan | Bluebridge Picton → Wellington | **Confirmed with the vehicle, 07:45–11:15; check-in closes 06:45** | Sleep in Picton on 3 Jan. Prepare a cabin day-bag before vehicle check-in. |
+| 4 Jan | QF193 Sydney → Wellington | **Booked for wife; arrives 12:40; no checked bag** | Meet after immigration, then visit Omega Wellington with her physical licence. |
+| 9 Jan | NZ105 Auckland → Sydney | **Confirmed for all three, 11:15–12:50** | Return car at 08:15 and proceed to international departures. |
+| 9 Jan | Friend's Scoot Sydney → Singapore | **Separate ticket, 20:05** | He must enter Australia and complete Scoot procedures independently; the long buffer is deliberate. |
+
+**Private references:** stored only in `PRIVATE-BOOKING-NOTES.md`; never publish them in the GitHub site.
+
+### Seat context that must not be guessed
+
+- QF123 discussion targeted **25A and 25C** so an occupied middle seat could potentially be swapped; verify the issued e-tickets before treating these as final.
+- Air New Zealand seat discussion involved the row-70 G/J strategy; actual issued seats require an email/manage-booking audit before recording them as confirmed.
+
+## Accommodation ledger
+
+| Night(s) | Base/property | State on 16 Dec | Decision/action |
+|---|---|---|---|
+| 25–27 Dec | Ramada Remarkables Park, Queenstown — Executive King Studio | **Confirmed** | Keep. Late-arrival/lockbox instructions still need written confirmation. |
+| 27–28 Dec | Fiordland-area booking | **Confirmed in the booking flow** | Exact property name, amount and cancellation terms must be reconciled from the confirmation email before publication. |
+| 28–29 Dec | Second Te Anau-area booking | **Confirmed in the booking flow** | Exact property name, amount and cancellation terms must be reconciled from the confirmation email before publication. The failed Arran request is not an active booking. |
+| 29–30 Dec | Tower Lodge Motel, Invercargill | **Confirmed** | Keep; supports the Bluff–Catlins day. |
+| 30–31 Dec | Scenic Hotel Dunedin City | **Confirmed by user on 16 Dec** | Keep. Exact room/rate/cancellation terms still need confirmation-email reconciliation. NZD 35 onsite parking is limited and requires separate confirmation. |
+| 31 Dec–1 Jan | Mt Dobson Motel, Kimbell — Family Studio | **Confirmed; NZD 230 / approx. AUD 190.49; AUD 0 paid at last check** | **Keep. This is the settled choice.** Free cancellation before 23:59 on 28 Dec; normal check-in 15:00–21:00; requested arrival 20:15–20:30. |
+| 1–2 Jan | Christchurch | **Not booked** | Urgent. Needs parking and late/easy check-in after Edoras. |
+| 2–3 Jan | Buller Court on Palmerston, Westport — Basic Studio | **Confirmed** | Advance-payment partner offer, about AUD 119; double and single beds. Planned arrival 19:15–20:00; parking and delay/key-collection procedure requested. |
+| 3–4 Jan | AAA Marlin Motel, Picton | **Confirmed** | Keep. Planned arrival 17:15–18:00; early departure about 06:00 for Bluebridge vehicle check-in. Early key-return procedure and parking requested. |
+| 4–5 Jan | Wellington | **Not booked** | Needs parking and access after ferry, airport meeting and Omega licence verification. |
+| 5–6 Jan | National Park/Whakapapa | **Not booked** | Supports Tongariro landscape day. |
+| 6–7 Jan | Taupō | **Not booked** | Recovery/proper dinner after Tongariro; positions Aratiatia/Huka. |
+| 7–8 Jan | Rotorua | **Not booked** | Supports trial flight, Redwoods and Te Puia. |
+| 8–9 Jan | Auckland Airport | **Not booked** | Essential protection for NZ105; avoid an Auckland-CBD morning transfer. |
+
+### Locked Kimbell decision — do not lose this context
+
+- The comparison was **Kimbell versus Ōmarama/Twizel after the 31 December Aoraki visit**, not which town is closest to Aoraki before visiting it.
+- Live comparison at the time: Kimbell about **AUD 190**, Ōmarama about **NZD 242 / AUD 205**, and Twizel about **AUD 506**.
+- Kimbell requires the longer evening drive after Aoraki but starts 1 January only about **25 minutes from Tekapo**. Ōmarama leaves roughly **75 minutes to Tekapo** and reverses part of the eastward progress.
+- Kimbell protects the 1 January sequence: **Tekapo → optional Mount John → proper lunch → Mount Sunday/Edoras → Christchurch**.
+- The group already stops in Ōmarama for lunch on 31 December, so sleeping there adds little.
+- Ōmarama was **not sold out**. It was rejected because Kimbell was judged the better overall route/value balance.
+- Correct ranking from the live comparison: **1) Twizel easiest but terrible value; 2) Kimbell best balance; 3) Ōmarama acceptable but geographically inferior for the following day.**
+- Therefore: keep Mt Dobson Motel unless the 1 January route changes materially or the booking fails.
+
+## Active route — day-level record
+
+| Day/date | Route and anchors | Status/logic |
+|---|---|---|
+| 1 · Fri 25 Dec | Sydney → Queenstown | Flights and Ramada booked; arrival only. |
+| 2 · Sat 26 Dec | Arrowtown, Wānaka/Cardrona/Crown Range, Kawarau, Deer Park; Skyline optional | Car collection 08:15. Friend may rest at Ramada; Deer Park depends on registration and Omega road permission. |
+| 3 · Sun 27 Dec | Guided Glenorchy + Paradise LOTR → Te Anau | Guided 4WD avoids questionable rental-road access. Skyline remains optional only if timing/energy allow. |
+| 4 · Mon 28 Dec | Milford Road + Milford Sound cruise → Te Anau | Fixed Fiordland anchor; proper early lunch; friend may skip Lake Gunn or the full day if exhausted. |
+| 5 · Tue 29 Dec | Te Anau: Glowworm Caves 14:00, Ata Whenua 17:00 → Invercargill | Timed Te Anau activities, then reposition south. |
+| 6 · Wed 30 Dec | Bluff + Invercargill lunch + Catlins → Dunedin | Slope Point and McLean Falls are first cuts; Curio Bay/Nugget Point are anchors. Named-road permission required. |
+| 7 · Thu 31 Dec | Dunedin → Alexandra break → Lindis Pass → Ōmarama lunch → Aoraki → Kimbell | Long day. Hooker Valley is conditional; Mt Dobson check-in by 21:00 outranks completing the walk. |
+| 8 · Fri 1 Jan | Kimbell → Tekapo → optional Mount John → Geraldine lunch → Edoras → Christchurch | Hakatere Potts Road requires Omega's written approval; Rakaia Gorge is the sealed fallback. |
+| 9 · Sat 2 Jan | Christchurch/Air Force Museum → Arthur's Pass → Greymouth → Punakaiki → Westport | Proper alpine lunch and driver breaks protected. Cape Foulwind optional. |
+| 10 · Sun 3 Jan | Westport → Kaikōura lunch/Point Kean → Ōhau → Picton | Long cross-island positioning day; Picton arrival and dinner outrank extensions. |
+| 11 · Mon 4 Jan | Bluebridge → Wellington Airport → Omega licence verification | Only genuinely tight joining day. Ferry, airport meeting and licence sighting are fixed. |
+| 12 · Tue 5 Jan | Wellington/Wētā → Kaitoke/Rivendell → National Park | Wētā should be the first practical tour; avoid overloading Wellington. |
+| 13 · Wed 6 Jan | Tongariro landscape day → Taupō | Full Crossing only with suitable weather and group consent; use lower-walking volcanic alternatives otherwise. |
+| 14 · Thu 7 Jan | Taupō/Aratiatia/Huka → Rotorua trial flight + Redwoods/Te Puia | Trial flight needs weather/rebooking terms. |
+| 15 · Fri 8 Jan | Hobbiton → Auckland Airport | Morning Hobbiton preferred; sleep at airport. |
+| 16 · Sat 9 Jan | Auckland → Sydney | Return car 08:15; NZ105 11:15; friend's Scoot 20:05. |
+
+## Activity booking state
+
+Do not mark an attraction booked until its confirmation is seen.
+
+| Activity | Intended date | State | Rule |
+|---|---|---|---|
+| Deer Park Heights | 26 Dec | **Not confirmed** | Opens seven days ahead and needs actual vehicle registration/make/model. |
+| Glenorchy/Paradise guided LOTR | 27 Dec | **Not confirmed** | Core booking; guided access is deliberate. |
+| Milford Sound nature cruise | 28 Dec | **Not confirmed** | Core fixed booking. |
+| Te Anau Glowworm Caves | 29 Dec, 14:00 | **Not confirmed** | Timed anchor. |
+| Ata Whenua – Shadowland | 29 Dec, 17:00 | **Not confirmed** | Timed anchor before Invercargill transfer. |
+| Wētā Workshop | 5 Jan | **Not confirmed** | First practical Wellington slot. |
+| Rotorua trial flight | 7 Jan | **Not confirmed** | Require useful weather/rebooking policy. |
+| Te Puia/Te Pō | 7 Jan | **Not confirmed** | Evening option; do not conflict with trial flight. |
+| Hobbiton Movie Set | 8 Jan | **Not confirmed** | Prefer morning tour. |
+
+## Road-permission questions still open
+
+Omega written approval is required before treating these as driveable under the rental agreement:
+
+- Deer Park Heights access road
+- Slope Point Road
+- Rewcastle Road / McLean Falls access
+- Nugget Point Road
+- Hakatere Potts Road to Mount Sunday/Edoras
+
+Gold Cover is not permission to use a prohibited or unapproved road.
+
+## Settled inclusions, exclusions and fallbacks
+
+- **Tasmania:** parked, not deleted, and not part of the active dates.
+- **Far south:** active—Bluff, Stirling Point and the Catlins are included.
+- **West Coast:** active—Arthur's Pass, Greymouth service stop, Punakaiki and Westport are included.
+- **Tekapo:** visit on 1 January, not an overnight.
+- **Stewart Island:** excluded because it needs a separate ferry/island day.
+- **Roy's Peak:** excluded because 5–7 hours conflicts with group walking preferences and route coverage.
+- **Clay Cliffs and Tasman Glacier View:** removed to protect fatigue and the New Year's Eve check-in.
+- **Hooker Valley:** conditional; first/second bridge is the fatigue/weather fallback.
+- **Tongariro Alpine Crossing:** do not prepay until weather and group willingness are credible.
+- **Mount Sunday:** core LOTR objective only with road approval; Rakaia Gorge is the sealed fallback.
+- **Proper lunch:** protected daily. Cut optional viewpoints/walks before cutting lunch.
+
+## Immediate booking queue
+
+1. Christchurch, 1–2 Jan — New Year's Day arrival after Edoras.
+2. Wellington, National Park/Whakapapa, Taupō, Rotorua and Auckland Airport.
+3. Reconcile Scenic Hotel Dunedin City and the two Fiordland/Te Anau confirmation emails so exact room/property names, prices and cancellation terms replace provisional wording.
+4. Lock the core timed attractions after accommodation is secured.
+
+## Picton accommodation decision — checked 16 December 2026
+
+- **Booked:** AAA Marlin Motel, 33 Devon Street, 3–4 January.
+- Booking.com live snapshot: about **AUD 153 including taxes**, flexible cancellation before 29 December, payment due 27 December, free onsite parking, private kitchen and private bathroom. Inventory is limited.
+- Operational fit: normal check-in 14:00–20:00; planned arrival around 17:10–18:00. The room supports a very early departure for Bluebridge's 06:45 vehicle check-in.
+- Official site advertises **5% off direct**, accepts late check-in when arranged, and discloses a **2% credit-card transaction fee**. Compare the final direct cancellation terms before abandoning the known flexible Booking.com rate.
+- Live alternatives were inferior for this itinerary: Picton Gateway about AUD 157 but the cheapest room had no onsite parking; High Street Living about AUD 197 with parking only by request; Ferrylink about AUD 219; Mercure about AUD 240; Beachcomber about AUD 268. Sequoia's cheaper private room is a backpacker property with a lower 7.2 score and is not the preferred pre-ferry recovery stay.
+- Recommended special request: `We expect to arrive between 5:15pm and 6:00pm on 3 January and must leave at approximately 6:00am on 4 January for the Bluebridge vehicle check-in. Please confirm the early check-out/key-return procedure. We will have one rental car and would appreciate an onsite parking space. If possible, please prepare both the large double bed and single bed for the two adults, and allocate a quiet room away from road and parking noise. Thank you.`
+
+## Westport accommodation decision — checked 16 December 2026
+
+- **Booked:** Buller Court on Palmerston, Basic Studio, 2–3 January, approximately **AUD 119**. The room has one double and one single bed, private bathroom and air conditioning. It is an advance-payment Booking.com partner offer with no modifications; cancellation was advertised as free before 1 January.
+- **Best overall:** Buller Court on Palmerston, 235 Palmerston Street. Live flexible Basic Double/Twin was about **AUD 145**; flexible Deluxe Double/Twin about **AUD 149**. Both had private bathroom, onsite parking, free cancellation before 31 December and no prepayment. Check-in was 14:00–21:00. The Deluxe adds a kitchenette and patio for only about AUD 4 and is the preferred room if still available.
+- Buller Court's cheaper Basic Studio partner offer was about **AUD 122**, but required advance payment and did not allow modifications. Do not select it merely to save AUD 23 unless the user deliberately accepts those restrictions.
+- **Best value fallback:** Westport Motels, 32 The Esplanade. Flexible Studio with one double and one single was about **AUD 116**, with private bathroom/kitchenette, onsite parking, free cancellation before 1 January and no prepayment. Check-in ends at 20:00, leaving only about 45 minutes after the planned 19:15 arrival, so written late-arrival contingency is important.
+- Rationale: the long Christchurch–West Coast day, holiday traffic/road delays, friend's fatigue and need for a proper dinner favour Buller Court's 21:00 check-in, stronger comfort/review scores and central restaurant access. The approximately AUD 29 premium over Westport Motels is justified for this night.
+- Other live options checked were weaker for this itinerary: Cosmopolitan Hotel about AUD 101 but only 7.4; Omau Settlers Lodge about AUD 138 with breakfast but roughly 10 km out of town; Palmcourt about AUD 138 with one double; Westport Spa about AUD 139; Loft Apartments about AUD 148.
+- Recommended arrival selection: **19:00–20:00**.
+- Recommended special request: `We expect to arrive between 7:15pm and 8:00pm on 2 January after driving from Christchurch via the West Coast. Please confirm the late-arrival/key-collection procedure in case road conditions delay us beyond 9:00pm. We will have one rental car and would appreciate onsite parking. If possible, please prepare both the double and single beds for the two adults and allocate a quiet ground-floor room away from road and parking noise. Thank you.`
+
+## Dunedin accommodation comparison — checked 16 December 2026
+
+- **Best operational fit, provided parking is confirmed:** **Scenic Hotel Dunedin City**, 123 Princes Street. Agoda's live **Superior Twin QQ** offer was **AUD 143 including taxes**, with two queen beds, free cancellation before **27 December**, payment deferred until **25 December**, and only one room advertised at that price. The hotel has a 24-hour reception, air conditioning, an onsite restaurant/bar and central location. Official parking is limited, must be pre-booked, and costs **NZD 35 per night**.
+- Scenic's official direct booking engine quoted **NZD 204** for the comparable Superior Twin Queen flexible rate. Booking.com quoted about **AUD 148** for a Standard Twin with two double beds on flexible terms, while Agoda offered the larger superior two-queen room for less. Agoda is therefore the best room-only channel in the live comparison.
+- Princes on Dowling serves dinner **18:00–21:00**, Lite Bites **16:30–21:00**, and a 24/7 all-day in-room menu. This is the strongest late-Catlins recovery option because dinner and check-in remain practical if the day runs long.
+- **Best parking-included/quiet fallback:** **March Apartments**, 51 Shetland Street. Agoda's flexible one-bedroom apartment was about **AUD 143**, with one queen and one single bed, kitchenette, free onsite parking and a 9.2 guest score. Free cancellation was shown before **19 December** and payment due **17 December**. Booking.com was about **AUD 173** for the same general room category. Reception/check-in ends at **22:00**, there is no onsite restaurant, and the residential location adds dinner logistics.
+- **Southern Cross becomes a valid value option if the two friends deliberately accept sharing one king bed.** Agoda showed the Standard King at **AUD 114**, pay now, with free cancellation only before **17 December**; the robust pay-at-hotel rate was **AUD 139** with free cancellation before **28 December**. Direct Best Flexible was **NZD 169** for either Standard King or Standard Twin Double, so Agoda remained cheaper. Official parking is **NZD 25**, limited and not automatically guaranteed by the room reservation. Recent reviews also warn that some standard rooms feel dated and may lack effective cooling despite the OTA amenity listing.
+- Other live options were weaker for this itinerary: Beach Lodge about **AUD 147** with two beds and parking but check-in ends at 20:00; Kingsgate about **AUD 172–190** with two queens/breakfast but paid limited parking; Amross about **AUD 178** with one king.
+- **Decision rule:** if separate beds are preferred, book Scenic Hotel Dunedin City's Agoda Superior Twin QQ and pre-confirm its NZD 35 parking. If sharing one king bed is genuinely acceptable, Southern Cross through Agoda is the lower-cost choice; select AUD 114 only if the short 17 December cancellation window is accepted, otherwise pay AUD 139 at the hotel for flexibility through 28 December. March Apartments remains the parking-included fallback.
+- Recommended Scenic special request: `We expect to arrive around 8:00–9:00pm on 30 December after driving through the Catlins. We will have one rental car; please confirm and reserve an onsite parking space at NZD 35. Please keep the two queen beds prepared for two adults and, if possible, allocate a quiet non-smoking room away from lift and road noise. We may dine at Princes on Dowling if we arrive before 9:00pm.`
+
+## Christchurch accommodation comparison — checked 16 December 2026
+
+- **Best operational fit:** **Pavilions Hotel**, 42 Papanui Road, for 1–2 January. It combines free onsite parking, 24-hour reception/check-in, an onsite restaurant and bar, and a 24-hour room-service/snack fallback. This protects the late arrival after Mount Sunday/Edoras on New Year's Day better than the cheaper motels with limited reception hours.
+- **Best flexible channel:** Booking.com showed an **Executive Spa Studio at about AUD 142 including taxes**, with free cancellation before **30 December** and payment scheduled for **28 December**. The room is about 26 m² and may contain one queen or one queen plus one single; bedding should be requested but is not guaranteed.
+- **Cheapest live channel:** logged-in Agoda VIP Diamond showed the same **Executive Spa Studio at AUD 126 including taxes**, pay now. Although advertised as free cancellation, the detailed policy only allowed free cancellation before **17 December**; after that, a 61% charge applies within 15 days and 100% within two days. Agoda's flexible/pay-later Executive Spa Studio was **AUD 169**, with free cancellation before check-in day and payment on 30 December. Therefore, Agoda AUD 126 is only sensible if the stay is effectively locked; Booking.com AUD 142 is the better risk-adjusted rate.
+- Hotel-direct quoted **NZD 187** for the Executive Spa Studio and did not beat the OTA offers. Official terms disclose a **1.5% credit-card surcharge**.
+- Official operating details: Jimmys Restaurant dinner **18:00–21:30 daily**, bar **11:00–23:00**, reception/check-in 24 hours, and free onsite parking. Planned arrival around 18:35–19:30 fits dinner without rushing; 24-hour room service is the road-delay fallback.
+- **Route-position fallback:** Golden Star Motel, Riccarton, about **AUD 157**, with kitchenette, free onsite parking, free cancellation and pay at property. It is slightly better positioned for the Air Force Museum/Arthur's Pass departure but check-in ends around 21:00–21:30 and there is no onsite dinner, so it is operationally weaker.
+- **Rejected despite price/location:** 2 on Whiteleigh was about **AUD 147** with free private parking and a strong 9.0 score, but published check-in is only **14:00–18:00** and arrival time must be advised in advance. That is too brittle after Edoras. Gothic Heights at about AUD 140 also lacks Pavilions' arrival and dinner protection.
+- Decision: select **Pavilions via Booking.com** if flexibility matters; select **Agoda AUD 126 pay-now** only if willing to treat the booking as non-flexible after 17 December. Pavilions adds roughly 10–15 minutes to the following morning compared with a Riccarton motel, but the 24-hour arrival and New Year's Day dinner protection justify it.
+- Recommended special request: `We expect to arrive around 6:30–7:30pm on 1 January after driving from Mount Sunday/Edoras. We will have one rental car and would appreciate onsite parking. Please prepare the queen and single beds for two adults if that bedding is available, and allocate a quiet non-smoking room away from road, bar, pool and parking noise. Please confirm New Year's Day dinner service and the late-arrival procedure if road conditions delay us. Thank you.`
+
+## Known prior assistant errors — explicitly corrected
+
+- Ahuriri Motels in Ōmarama did **not** disappear. Saying it had disappeared was wrong.
+- Saying Ōmarama was the better overnight because it is closer to Aoraki ignored that Aoraki is visited **before** the overnight and that the route continues east the next morning.
+- The correct settled recommendation is **Kimbell/Mt Dobson Motel** for this itinerary.
+- Do not reconstruct the old hotel table from memory. The original table is preserved in the chat history, while current availability must always be checked live.
+
+## Files and publication
+
+- `MASTER-TRIP-STATE.md` — authoritative decisions, bookings and open work.
+- `itinerary-details.md` — detailed daily schedule.
+- `index.html`, `details.html`, `anz-middle-earth-route.html` — public presentation; must contain no private confirmation numbers or PINs.
+- `PRIVATE-BOOKING-NOTES.md` — private references only; excluded from publication.
+- `parked-tasmania-plan/` — preserved alternative.
+
+## Change-log protocol
+
+For every material change, add a dated note containing:
+
+- what changed;
+- why it changed;
+- source used (confirmation email, live booking page, operator policy or user decision);
+- financial/cancellation effect;
+- which itinerary days are affected.
+
+### 16 December 2026
+
+- Established this master file after context loss caused contradictory advice.
+- Re-locked Kimbell/Mt Dobson as the correct 31 Dec overnight.
+- Recorded Mt Dobson's live price, unpaid state, cancellation deadline and check-in limit.
+- Identified stale Twizel wording and incomplete hotel status in the detailed itinerary for correction.
+- Rechecked Picton live and retained AAA Marlin Motel as the recommended flexible pre-ferry stay; recorded its current price, conditions, alternatives and special request.
+- User confirmed AAA Marlin Motel was booked for 3–4 January; updated the ledger and booking queue.
+- Rechecked Westport for 2–3 January. Buller Court flexible Deluxe Double/Twin at about AUD 149 is the preferred robust choice; Westport Motels flexible Studio at about AUD 116 is the budget fallback.
+- User confirmed Buller Court on Palmerston Basic Studio was booked for 2–3 January at about AUD 119. Recorded the restrictive partner-offer conditions and removed Westport from the immediate booking queue.
+- Rechecked Dunedin across logged-in Agoda, logged-in Booking.com and the hotel-direct engine. Agoda's AUD 143 Scenic Hotel Dunedin City Superior Twin QQ is the preferred late-arrival/dinner option if NZD 35 onsite parking is confirmed; Agoda's AUD 143 March Apartments is the parking-included fallback. No booking has yet been made.
+- Rechecked Southern Cross direct versus Agoda after the user confirmed a shared king could be acceptable. Direct Best Flexible was NZD 169; Agoda was AUD 114 pay-now/free-cancel only before 17 Dec or AUD 139 pay-at-hotel/free-cancel before 28 Dec. Agoda wins on price, but parking must still be separately confirmed.
+- User reported Scenic Hotel Dunedin City booked for 30–31 December. Recorded the booking as confirmed by the user; exact confirmation terms and the limited NZD 35 parking reservation still require reconciliation.
+- Rechecked Christchurch across logged-in Agoda, logged-in Booking.com and the hotel-direct engine. Pavilions is the best operational fit. Agoda's AUD 126 pay-now rate saves about AUD 16 but loses meaningful flexibility after 17 December; Booking.com's AUD 142 rate protects cancellation through 30 December. No Christchurch room has been booked yet.

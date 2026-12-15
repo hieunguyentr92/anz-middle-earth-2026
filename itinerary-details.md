@@ -23,7 +23,7 @@
 
 ### Book immediately
 
-1. **Accommodation:** Queenstown is booked. Continue with Te Anau, Invercargill, Dunedin, Twizel, Christchurch, Westport, Picton, Wellington, National Park/Whakapapa, Taupō, Rotorua and Auckland Airport. Lake Tekapo is now a visit rather than an overnight.
+1. **Accommodation:** Queenstown, the two Fiordland/Te Anau nights, Invercargill, Dunedin, Kimbell, Westport and Picton are booked. Reconcile the exact room/rate terms of Dunedin and the two Fiordland confirmations, then book Christchurch, Wellington, National Park/Whakapapa, Taupō, Rotorua and Auckland Airport. Lake Tekapo remains a visit rather than an overnight. `MASTER-TRIP-STATE.md` is authoritative for booking status.
 2. **Peak attractions:** Glenorchy/Paradise LOTR tour, Milford cruise, Te Anau Glowworm Caves, Ata Whenua, Wētā Workshop, Rotorua trial flight, Te Puia evening experience and Hobbiton. Deer Park is handled separately because its booking window and rental-vehicle registration rule prevent normal advance booking.
 
 ### Transport already settled
@@ -52,7 +52,7 @@
 
 - **Mount Sunday road permission:** the final roughly 25 km to Edoras is the unsealed Hakatere Potts Road. Omega's public material does not clearly grant general gravel-road permission, so obtain written approval for this named road. If Omega declines or conditions are poor, use the sealed Rakaia Gorge fallback; Gold Cover is not a substitute for permission.
 - **Other named-road permission:** put `Deer Park Heights access road`, `Slope Point Road`, `Rewcastle Road / McLean Falls access` and `Nugget Point Road` in the same written Omega request. Attraction operators allowing 2WD/rental cars does not itself guarantee Omega cover. If Omega does not approve a road, keep the closest sealed-road viewpoint and do not improvise.
-- **Holiday meals:** pre-book Twizel dinner on 31 December, verify a Geraldine lunch venue for 1 January, reserve Westport dinner for 2 January and reserve Kaikōura Sunday lunch for 3 January.
+- **Holiday meals:** confirm a proper late dinner arrangement near Mt Dobson/Kimbell on 31 December, verify a Geraldine lunch venue for 1 January, reserve Westport dinner for 2 January and reserve Kaikōura Sunday lunch for 3 January.
 - **Consecutive long days:** 30 December–3 January is intentionally ambitious. The plan now contains explicit cuts, but the driver must use them instead of chasing the timetable while tired.
 
 ## Operating rules
@@ -71,9 +71,9 @@ The friend does not drive. Any solo extension must begin and end at the same pla
 - **Free hotel-rest fallback:** never pay in advance for early check-in. If the route naturally passes the booked property, call that morning and ask whether the cleaned room is already available. If it is, drop the friend with his key, water and phone; after sleeping he can use nearby food or a short walk until pickup. If the room is not ready, use the named café/visitor-centre fallback rather than pressuring housekeeping.
 - **Queenstown — strongest hotel split:** the **Executive King Studio at Ramada Remarkables Park, 24 Hawthorne Drive, is confirmed for 25–27 December**. On 26 December the friend may remain there while the primary driver collects the car, or be dropped back after Kawarau while the primary driver completes Deer Park alone. Remarkables Park provides cafés, shops and easy low-effort surroundings after he wakes.
 - **Te Anau — second-night rest option:** on 28 December the room remains available all day, so the friend may skip Milford and rest independently. The preferred plan is still to share Milford and let him skip only Lake Gunn; a central/lakefront property gives him food and a flat walk if he stays behind.
-- **Twizel — opportunistic early-room split:** the route passes the accommodation at about 13:30 on 31 December. Request, but do not purchase, early access. If the room is ready, leave the friend there while the primary driver continues to Aoraki; if not, use The Hermitage/Mount Cook Village as the sheltered reunion point.
+- **Aoraki/Kimbell — no early-room split:** the booked Mt Dobson room is east of Aoraki and is reached only after the visit. If the friend skips the walk, use The Hermitage/Mount Cook Village as the sheltered reunion point; he cannot be dropped at the motel first without breaking the route logic.
 - **Arrowtown — good split:** the friend stays around Buckingham Street/cafés; the primary driver takes an Arrow River out-and-back and returns to town.
-- **Aoraki — workable but conditional long split:** leave the friend at Mount Cook Village/The Hermitage, then the primary driver drives to White Horse Hill for Hooker Valley and returns. Confirm 31 December holiday opening hours and agree a firm reunion time. This follows the long Dunedin drive, so turn at the first or second bridge if the driver is late, tired or the weather is poor; the car must still return to Twizel for the pre-booked New Year's Eve dinner.
+- **Aoraki — workable but conditional long split:** leave the friend at Mount Cook Village/The Hermitage, then the primary driver drives to White Horse Hill for Hooker Valley and returns. Confirm 31 December holiday opening hours and agree a firm reunion time. This follows the long Dunedin drive, so turn at the first or second bridge if the driver is late, tired or the weather is poor; the car must still reach Mt Dobson Motel by its 21:00 check-in limit.
 - **Kaikōura — good split:** the friend stays in Kaikōura town; the primary driver drives to Point Kean for an out-and-back, then returns to collect him.
 - **Whakapapa — good split:** the friend waits around the village/lodge area while the primary driver does the Taranaki Falls loop. By this point the joining driver can share later driving only if Omega has completed her licence check.
 - **Redwoods — good split:** use the visitor-centre area as the reunion point; the friend takes the short loop while the primary driver uses a longer trail.
@@ -222,16 +222,16 @@ Because the car is already in Invercargill, this is now a genuine far-south tour
 
 **Driving:** approximately 400–430 km / around 6 h 15–7 h at the wheel.
 
-**Overnight:** Dunedin.
+**Overnight:** **Scenic Hotel Dunedin City — booked.** Onsite parking costs NZD 35, is limited and remains subject to written confirmation.
 
 **Preserved:** Bluff, Burt Munro, proper lunch, Slope Point, Curio Bay, one major waterfall and Nugget Point.
 
 **Cut order:** Slope Point → McLean Falls. Curio Bay and Nugget Point are the Catlins anchors.
 **Tomorrow consequence:** Clay Cliffs is no longer part of the active 31 December plan; use that time as fatigue and New Year's Eve arrival protection.
 
-## Day 7 — Thursday 31 December: Dunedin → Lindis Pass → Aoraki → Twizel
+## Day 7 — Thursday 31 December: Dunedin → Lindis Pass → Aoraki → Kimbell
 
-Moving Crown Range, Cardrona and Wānaka to 26 December makes Aoraki possible today without sacrificing the west coast. This is still a demanding day after the Catlins, so the full Hooker Valley Track is conditional rather than a promise. The protected outcome is safe arrival, Omarama lunch, at least a short Aoraki walk and the New Year's Eve dinner in Twizel.
+Moving Crown Range, Cardrona and Wānaka to 26 December makes Aoraki possible today without sacrificing the west coast. This is still a demanding day after the Catlins, so the full Hooker Valley Track is conditional rather than a promise. The protected outcome is safe arrival, Ōmarama lunch, at least a short Aoraki walk and arrival at the booked Mt Dobson Motel in Kimbell before its 21:00 check-in limit.
 
 | Time | Plan |
 |---|---|
@@ -241,27 +241,27 @@ Moving Crown Range, Cardrona and Wānaka to 26 December makes Aoraki possible to
 | 09:05–10:45 | **Alexandra → Cromwell → [`Lindis Pass Viewpoint`](https://www.google.com/maps/search/?api=1&query=Lindis+Pass+Viewpoint%2C+New+Zealand).** |
 | 10:45–11:05 | Lindis Pass panorama and driver stretch. |
 | 11:05–11:50 | **Lindis Pass → [`Omarama, New Zealand`](https://www.google.com/maps/search/?api=1&query=Omarama%2C+New+Zealand).** |
-| **11:50–12:50** | **Proper seated lunch in Omarama.** Reconfirm 31 December hours and reserve if the restaurant accepts bookings. |
-| 12:50–13:30 | **Omarama → Twizel.** Call that morning and ask whether the room is already cleaned. If free early access is offered, check the tired friend in and continue to Aoraki alone; otherwise leave bags only if allowed and use The Hermitage fallback below. Do not pay for or depend on early access. |
+| **11:50–12:50** | **Proper seated lunch in Ōmarama.** Reconfirm 31 December hours and reserve if the restaurant accepts bookings. This is the planned Ōmarama stop; Ōmarama is not the overnight. |
+| 12:50–13:30 | **Ōmarama → Twizel service stop.** Top up fuel/water if needed, but do not detour for accommodation; the confirmed room is in Kimbell after Aoraki. |
 | 13:30–14:35 | **Twizel → Mount Cook Village → [`White Horse Hill Campground`](https://www.google.com/maps/search/?api=1&query=White+Horse+Hill+Campground%2C+New+Zealand),** including a 10-minute stop at [`Tapataia Mahaka / Peter's Lookout`](https://www.google.com/maps/search/?api=1&query=Tapataia+Mahaka+Peters+Lookout). If splitting, drop the friend at The Hermitage first, then continue the last few minutes to the trailhead. |
 | **14:40–17:55 · conditional** | **Hooker Valley Track:** up to 10 km return / about 3 h–3 h 15. The friend may wait at The Hermitage/Mount Cook Village while Howard drives to White Horse Hill, but agree a firm reunion time. Turn at the first or second bridge if late, tired, hot, windy or wet. Tasman Glacier View is removed from this itinerary. |
-| 18:00–19:10 | **Aoraki → Twizel.** No discretionary stop. |
-| **19:45 onward** | Pre-booked proper New Year's Eve dinner near the accommodation. If the trail ran late, go directly to dinner and complete check-in afterward only if the hotel has confirmed late reception. Twizel is inside the Aoraki Mackenzie International Dark Sky Reserve, so optional stargazing can happen locally after dinner without another drive. |
+| 18:00–20:15 | **Aoraki → [`Mt Dobson Motel, Kimbell`](https://www.google.com/maps/search/?api=1&query=Mt+Dobson+Motel%2C+Kimbell%2C+New+Zealand).** No discretionary stop. The requested arrival is 20:15–20:30 and normal check-in ends at 21:00. Shorten Hooker Valley before risking this deadline. |
+| **20:15 onward** | Check in, then use the confirmed New Year's Eve dinner arrangement. Silverstream Hotel next door is the intended first option only after its holiday kitchen closing time is confirmed; arrange a proper fallback meal rather than assuming late service. Optional stargazing can happen locally only if everyone still has energy. |
 
 **Driving:** roughly 500 km / about 7 h 15–7 h 45 at the wheel.
-**Overnight:** Twizel.  
-**Weather/fatigue fallback:** Peter's Lookout, Mount Cook Village and the first Hooker bridge; return to Twizel early.
+**Overnight:** **Mt Dobson Motel, Kimbell — confirmed Family Studio, NZD 230.**
+**Weather/fatigue fallback:** Peter's Lookout, Mount Cook Village and the first Hooker bridge; leave Aoraki early enough to protect the 21:00 Kimbell check-in.
 **Hard rule:** dinner time and alert driving outrank completing Hooker Valley.
 
-## Day 8 — Friday 1 January: Twizel → Tekapo + Mount John → Edoras → Christchurch
+## Day 8 — Friday 1 January: Kimbell → Tekapo + Mount John → Edoras → Christchurch
 
-Tekapo remains in the trip but no longer consumes an expensive overnight. Starting in Twizel allows the 09:00 Mount John gate, a proper Geraldine lunch, Edoras and a Christchurch night before the west-coast crossing.
+Tekapo remains in the trip but no longer consumes an expensive overnight. Kimbell was deliberately chosen over Ōmarama because it starts this day about 25 minutes from Tekapo and protects the 09:00 Mount John gate, proper Geraldine lunch, Edoras and Christchurch arrival.
 
 | Time | Plan |
 |---|---|
 | 07:30–08:00 | Breakfast, check-out and load the car. |
-| 08:00–08:40 | **Twizel → [`Church of the Good Shepherd`](https://www.google.com/maps/search/?api=1&query=Church+of+the+Good+Shepherd%2C+Lake+Tekapo).** |
-| 08:40–09:00 | Church/lakefront photograph, then drive to the Mount John summit-road gate. |
+| 08:00–08:30 | **Kimbell → [`Church of the Good Shepherd`](https://www.google.com/maps/search/?api=1&query=Church+of+the+Good+Shepherd%2C+Lake+Tekapo).** |
+| 08:30–09:00 | Church/lakefront photograph, then drive to the Mount John summit-road gate. |
 | **09:00–10:00 · weather-dependent** | **Drive to [`Mount John Observatory summit`](https://www.google.com/maps/search/?api=1&query=Mount+John+Observatory%2C+Lake+Tekapo).** The private road is published as 09:00–16:00 and costs about NZ$14 per vehicle at the gate. Allow roughly 15 minutes each way plus 25–30 minutes at the summit; the research telescopes are not a daytime tour. If the road is shut by weather, leave Tekapo at 09:00 and gain an hour of buffer instead. |
 | 10:00–11:25 | **Mount John/Tekapo → [`Verde Cafe, 45c Talbot Street, Geraldine`](https://www.google.com/maps/search/?api=1&query=Verde+Cafe%2C+45c+Talbot+Street%2C+Geraldine).** If Mount John was skipped, arrive earlier and keep the saved time as buffer. |
 | **11:25–12:20** | **Proper seated lunch in Geraldine.** Reconfirm New Year's Day hours; use another open Geraldine café rather than replacing lunch with food in the car. |
@@ -442,11 +442,11 @@ This uses the authorised second driver after Omega has sighted her licence. Howa
 | Nights | Base | Booking logic |
 |---|---|---|
 | 25–26 Dec | **Ramada Remarkables Park, Queenstown — BOOKED** | Executive King Studio for two, 25–27 Dec; total **NZ$879.76**, Booking.com auto-charge pending. Free cancellation through 23 Dec 23:59 NZDT; NZ$439.88 from 24 Dec. NZ$300 refundable card deposit. Late-arrival instructions still require direct written confirmation. |
-| 27–28 Dec | Te Anau, 2 nights | Positions Milford normally, then retains Glowworms/Ata Whenua before moving south. |
-| 29 Dec | Invercargill, 1 night | The crucial repositioning night that turns 30 December into a genuine Bluff–Catlins day. |
-| 30 Dec | Dunedin, 1 night | Recovery-only overnight after the Catlins; no city sightseeing is promised. |
-| 31 Dec | Twizel, 1 night | Easier New Year's Eve parking/food; Aoraki is visited that afternoon and optional stargazing remains local. |
-| 1 Jan | Christchurch, 1 night | End point after Tekapo, Mount John and Edoras; live search found Pavilions available at about NZ$172 for two, including taxes before any member discount changes. |
+| 27–28 Dec | Fiordland/Te Anau split stay — **BOOKED; exact confirmation names pending reconciliation** | Positions Milford, then retains Glowworms/Ata Whenua before moving south. The failed Arran request is not active. |
+| 29 Dec | **Tower Lodge Motel, Invercargill — BOOKED** | The crucial repositioning night that turns 30 December into a genuine Bluff–Catlins day. |
+| 30 Dec | Scenic Hotel Dunedin City, 1 night — **BOOKED** | Recovery-only overnight after the Catlins; no city sightseeing is promised. Confirm the limited NZD 35 onsite parking separately. |
+| 31 Dec | **Mt Dobson Motel, Kimbell — BOOKED** | Family Studio, NZD 230; free cancellation before 23:59 on 28 Dec; check-in ends 21:00. Kimbell is the settled route/value choice over Ōmarama. |
+| 1 Jan | Christchurch, 1 night | **Not booked.** Pavilions is the best operational fit: free parking, 24-hour reception, dinner to 21:30 and 24-hour food fallback. Live 16 Dec comparison: Agoda AUD 126 pay-now but cancellation becomes costly after 17 Dec; Booking.com AUD 142 with free cancellation before 30 Dec and payment on 28 Dec. Golden Star Riccarton is the westbound-route fallback at about AUD 157. |
 | 2 Jan | Westport, 1 night | Enables Arthur's Pass, Greymouth and Punakaiki. Live search found several private-room/motel options around NZ$135–167; choose parking, late check-in and refundable terms over a tiny headline saving. |
 | 3 Jan | Picton, 1 night | Essential for the 06:45 vehicle check-in closure; choose easy terminal access and parking. |
 | 4 Jan | Wellington, 1 night | Vehicle ferry arrives 11:15; meet QF193, visit Omega Wellington, then keep the afternoon light. Parking is required. |
@@ -455,12 +455,12 @@ This uses the authorised second driver after Omega has sighted her licence. Howa
 | 7 Jan | Rotorua, 1 night | Trial flight and Redwoods. |
 | 8 Jan | Auckland Airport, 1 night | Protects NZ105; avoid CBD traffic. |
 
-Choose refundable rates with free parking where a car is held. For Queenstown, Christchurch, Westport and Wellington, compare the total including parking rather than the headline room price. The 1 January Pavilions and 2 January Westport prices above were live snapshots on 14 December, not held inventory.
+Choose refundable rates with free parking where a car is held. For Queenstown, Christchurch, Westport and Wellington, compare the total including parking rather than the headline room price. Christchurch prices above were checked live on 16 December and are not held inventory.
 
 ## Fuel plan
 
 - Collect the Omega hybrid with the fuel policy photographed and retain the original condition photos for the entire one-way rental.
-- Refill in **Queenstown/Frankton before the 27 December Te Anau repositioning**, **Te Anau before Milford**, **Invercargill before the Bluff–Catlins day**, **Dunedin before the 31 December Central Otago/Aoraki run**, **Twizel before Tekapo/Edoras**, **Christchurch before Arthur's Pass**, **Greymouth as a top-up/service stop**, **Westport before the Kaikōura crossing**, **Picton if required before the ferry**, **Wellington/Lower Hutt before Tongariro**, and **Rotorua or South Auckland before return**.
+- Refill in **Queenstown/Frankton before the 27 December Te Anau repositioning**, **Te Anau before Milford**, **Invercargill before the Bluff–Catlins day**, **Dunedin before the 31 December Central Otago/Aoraki run**, **Twizel before continuing to Aoraki/Kimbell if needed**, **Christchurch before Arthur's Pass**, **Greymouth as a top-up/service stop**, **Westport before the Kaikōura crossing**, **Picton if required before the ferry**, **Wellington/Lower Hutt before Tongariro**, and **Rotorua or South Auckland before return**.
 - Do not plan to arrive Milford, Mount Sunday, Arthur's Pass/SH73, SH7 or Tongariro on a near-empty tank.
 - A hybrid reduces cost but does not remove the need to refuel; remote-road station hours can be limited over holidays.
 
@@ -507,7 +507,10 @@ Choose refundable rates with free parking where a car is held. For Queenstown, C
 - [x] Bluebridge vehicle ferry confirmed, 4 Jan 07:45–11:15; check-in closes 06:45.
 - [x] Second driver named and licence copy supplied; physical licence must be sighted at Omega Wellington before she drives.
 - [x] Queenstown accommodation: Ramada Remarkables Park, Executive King Studio, 25–27 Dec, NZ$879.76.
-- [ ] Remaining accommodation, beginning with Te Anau; also lock Christchurch for 1 Jan, Westport for 2 Jan and Picton for 3 Jan before the remaining flexible bases.
+- [x] Fiordland/Te Anau split accommodation confirmed in the booking flow; reconcile exact property names, prices and cancellation terms from email.
+- [x] Invercargill accommodation: Tower Lodge Motel, 29–30 Dec.
+- [x] New Year's Eve accommodation: Mt Dobson Motel, Kimbell, Family Studio, 31 Dec–1 Jan, NZD 230.
+- [ ] Remaining South Island accommodation: Christchurch 1 Jan only. Westport and Picton are booked; Picton protects the 06:45 ferry check-in.
 - [ ] Obtain Ramada's actual late-arrival/lockbox instructions; the automated 22:00–23:00 request response was not a guarantee.
 - [ ] Milford cruise.
 - [ ] Te Anau Glowworm Caves, 29 Dec 14:00.
@@ -584,4 +587,4 @@ Copy these exact names into Google Maps in sequence:
 
 ---
 
-**Version:** 14 December 2026 — active Bluff–Catlins–Dunedin reroute with protected seated lunches, exact drive-to destinations and confirmed transport anchors. Holiday schedules, road conditions and tour availability still require live confirmation before payment.
+**Version:** 16 December 2026 — active Bluff–Catlins–Dunedin route with booked South Island accommodation except Christchurch, protected seated lunches, exact drive-to destinations and confirmed transport anchors. Holiday schedules, road conditions and tour availability still require live confirmation before payment.
