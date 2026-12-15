@@ -92,7 +92,8 @@
   <script>
     const stops=[
       {id:'syd',name:'Sydney Airport',date:'25 Dec + 9 Jan',group:'all',kind:'flight',coords:[-33.9399,151.1753],major:true,copy:'QF123 departs for Queenstown; QF193 brings the joining traveller to Wellington; NZ105 returns everyone to Sydney.'},
-      {id:'zqn',name:'Queenstown',date:'25–28 Dec',group:'south',kind:'flight',coords:[-45.0312,168.6626],major:true,dir:'left',copy:'Arrival base for Arrowtown, Deer Park Heights and the guided Glenorchy/Paradise LOTR day. Shotover Jet is the low-walking optional substitution; Fergburger and the 26 Dec catch-up are flexible.'},
+      {id:'zqn',name:'Queenstown Airport',date:'25 Dec arrival · 26 Dec car',group:'south',kind:'flight',coords:[-45.0312,168.6626],major:true,dir:'left',copy:'QF123 arrives 21:05. Complete border formalities, transfer to the booked Ramada, then return for the confirmed Omega pickup at 08:15 on 26 December.'},
+      {id:'ramada',name:'Ramada Remarkables Park · BOOKED',search:'Ramada Hotel & Suites by Wyndham Remarkables Park, 24 Hawthorne Drive, Queenstown',date:'25–27 Dec · Executive King Studio',group:'south',kind:'nature',coords:[-45.026353,168.742086],major:true,dir:'right',copy:'Confirmed two-night base for NZ$879.76. Free cancellation through 23 December 23:59 NZDT. Obtain direct late-arrival/lockbox instructions because the automated 22:00–23:00 request response did not guarantee access.'},
       {id:'arrow',name:'Arrowtown',date:'26 Dec · 09:00',group:'south',kind:'lotr',coords:[-44.9384,168.8326],major:false,dir:'right',copy:'Chinese Settlement and a short Arrow River stop before Crown Range.'},
       {id:'kawarau',name:'Kawarau Bungy Centre',date:'26 Dec',group:'south',kind:'lotr',coords:[-45.0090,168.8990],major:false,dir:'right',copy:'Exact drive-to destination on SH6: free parking, historic suspension bridge, gorge and bungy-platform viewpoint.'},
       {id:'deer',name:'Deer Park Heights',date:'26 Dec · booking dependent',group:'south',kind:'lotr',coords:[-45.0370,168.6970],major:true,dir:'left',copy:'Self-drive film locations, animals and elevated views. Booking opens seven days ahead and requires the rental car registration, make and model; Omega road permission is also required.'},
@@ -174,14 +175,14 @@
       {id:'nuggetdunedin',name:'Catlins → Dunedin',date:'30 Dec · active',group:'far-south',kind:'option',coords:[-45.8788,170.5028],major:true,dir:'right',copy:'The full Catlins coastal route is active on 30 December. Stewart Island is the remaining comparison branch.'}
     ];
     const byId=Object.fromEntries(stops.map(s=>[s.id,s]));
-    const southDays=[['zqn','arrow','crownrange','cardrona','wanaka','wanakatree','wanakamemorial','cromwell','kawarau','deer','zqn'],['zqn','glen','zqn','teanau'],['teanau','milford','teanau'],['teanau','invercargill'],['invercargill','bluffhill','stirling','ehayes','slope','curio','mclean','nugget','dunedin'],['dunedin','alexandra','cromwell','lindis','omarama','twizel','peters','mtcook','twizel'],['twizel','tekapo','mtjohn','geraldine','edoras','chc'],['chc','airforce','arthurpass','greymouth','punakaiki','capefoulwind','westport'],['westport','kaikoura','ohaupoint','picton']];
+    const southDays=[['ramada','zqn','ramada','arrow','crownrange','cardrona','wanaka','wanakatree','wanakamemorial','cromwell','kawarau','deer','ramada'],['ramada','glen','ramada','teanau'],['teanau','milford','teanau'],['teanau','invercargill'],['invercargill','bluffhill','stirling','ehayes','slope','curio','mclean','nugget','dunedin'],['dunedin','alexandra','cromwell','lindis','omarama','twizel','peters','mtcook','twizel'],['twizel','tekapo','mtjohn','geraldine','edoras','chc'],['chc','airforce','arthurpass','greymouth','punakaiki','capefoulwind','westport'],['westport','kaikoura','ohaupoint','picton']];
     const northDays=[['wlg','weta','kaitoke','tongariro'],['tongariro','skywaka','tawhai','aratiatia','huka','taupo'],['taupo','redwoods','rotorua','tepuia'],['rotorua','hobbiton','hamilton','akl']];
     const farSouthDays=[['teanau','inv','bluff'],['bluff','curio','nugget','dunedin'],['dunedin','twizel']];
     const ferry=['picton','wlg'];
     const stewartFerry=['bluff','stewart'];
     const flights=[['syd','zqn'],['syd','wlg'],['akl','syd']];
     const dayPlans={
-      day1:{number:1,date:'Friday 25 December',title:'Sydney transit → Queenstown',ids:['syd','zqn'],mode:'flight',focus:'zqn'},
+      day1:{number:1,date:'Friday 25 December',title:'Sydney transit → Queenstown → booked Ramada',ids:['syd','zqn','ramada'],routeIds:['syd','zqn'],mode:'flight',focus:'ramada'},
       day2:{number:2,date:'Saturday 26 December',title:'Arrowtown → Crown Range → Wānaka → Deer Park',ids:southDays[0],mode:'road',focus:'wanaka',labelEveryStop:false},
       day3:{number:3,date:'Sunday 27 December',title:'Skyline option + Glenorchy / Paradise → Te Anau',ids:southDays[1],mode:'road',focus:'glen'},
       day4:{number:4,date:'Monday 28 December',title:'Milford Road + Milford Sound cruise',ids:['teanau','milford','lakegunn','knobsflat','teanau'],routeIds:southDays[2],mode:'road',focus:'milford'},

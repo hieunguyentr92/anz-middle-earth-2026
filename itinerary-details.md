@@ -23,7 +23,7 @@
 
 ### Book immediately
 
-1. **Accommodation:** Queenstown first, then Te Anau, Invercargill, Dunedin, Twizel, Christchurch, Westport, Picton, Wellington, National Park/Whakapapa, Taupō, Rotorua and Auckland Airport. Lake Tekapo is now a visit rather than an overnight.
+1. **Accommodation:** Queenstown is booked. Continue with Te Anau, Invercargill, Dunedin, Twizel, Christchurch, Westport, Picton, Wellington, National Park/Whakapapa, Taupō, Rotorua and Auckland Airport. Lake Tekapo is now a visit rather than an overnight.
 2. **Peak attractions:** Glenorchy/Paradise LOTR tour, Milford cruise, Te Anau Glowworm Caves, Ata Whenua, Wētā Workshop, Rotorua trial flight, Te Puia evening experience and Hobbiton. Deer Park is handled separately because its booking window and rental-vehicle registration rule prevent normal advance booking.
 
 ### Transport already settled
@@ -69,7 +69,7 @@
 The friend does not drive. Any solo extension must begin and end at the same place, while the friend waits somewhere with shelter, toilets and food; he cannot move the vehicle or collect the walker.
 
 - **Free hotel-rest fallback:** never pay in advance for early check-in. If the route naturally passes the booked property, call that morning and ask whether the cleaned room is already available. If it is, drop the friend with his key, water and phone; after sleeping he can use nearby food or a short walk until pickup. If the room is not ready, use the named café/visitor-centre fallback rather than pressuring housekeeping.
-- **Queenstown — strongest hotel split:** the room is already held for the second night. On 26 December the friend may remain there from breakfast, or be dropped at the Remarkables Park hotel after Kawarau at about 14:30–15:00 while the primary driver completes Deer Park alone. Remarkables Park provides cafés, shops and easy low-effort surroundings after he wakes.
+- **Queenstown — strongest hotel split:** the **Executive King Studio at Ramada Remarkables Park, 24 Hawthorne Drive, is confirmed for 25–27 December**. On 26 December the friend may remain there while the primary driver collects the car, or be dropped back after Kawarau while the primary driver completes Deer Park alone. Remarkables Park provides cafés, shops and easy low-effort surroundings after he wakes.
 - **Te Anau — second-night rest option:** on 28 December the room remains available all day, so the friend may skip Milford and rest independently. The preferred plan is still to share Milford and let him skip only Lake Gunn; a central/lakefront property gives him food and a flat walk if he stays behind.
 - **Twizel — opportunistic early-room split:** the route passes the accommodation at about 13:30 on 31 December. Request, but do not purchase, early access. If the room is ready, leave the friend there while the primary driver continues to Aoraki; if not, use The Hermitage/Mount Cook Village as the sheltered reunion point.
 - **Arrowtown — good split:** the friend stays around Buckingham Street/cafés; the primary driver takes an Arrow River out-and-back and returns to town.
@@ -89,9 +89,9 @@ Christmas Day is an airport-transfer day, not a sightseeing day. The Scoot arriv
 | 12:10 | Friend's scheduled Scoot arrival at Sydney T1. Follow the transfer instructions applicable to the separately booked Qantas sector and be prepared for Australian border formalities if airside transfer is not accepted. |
 | By 13:05 | Both passengers should be at the correct Qantas international check-in area with boarding passes and travel documents. Do not leave the airport. |
 | 16:05–21:05 | **QF123 Sydney → Queenstown.** |
-| After Queenstown arrival | Complete New Zealand entry formalities, take the airport bus/taxi to the Queenstown accommodation and eat close to the hotel. Do not collect the rental unless the booking specifically begins tonight. |
+| After Queenstown arrival | Complete New Zealand entry formalities and take a taxi/rideshare to **Ramada Remarkables Park, 24 Hawthorne Drive**. The Executive King Studio is confirmed. The Booking.com 22:00–23:00 request was not guaranteed, so obtain the hotel's written late-arrival/lockbox procedure before travel. Do not collect the rental; it begins tomorrow. |
 
-**Overnight:** Queenstown.  
+**Overnight:** **Ramada Hotel & Suites by Wyndham, Remarkables Park Queenstown — booked, Executive King Studio, 25–27 December.**
 **Fixed anchor:** QF123.  
 **Cut rule:** everything except the flight and hotel transfer.
 
@@ -101,24 +101,26 @@ This deliberately absorbs Crown Range, Cardrona and Wānaka early in the trip, f
 
 | Time | Plan |
 |---|---|
-| 07:15–08:00 | Breakfast after the international travel day. The other passenger can remain at the Queenstown accommodation if only the primary driver goes to collect the car. |
-| 08:15–09:00 | Collect the confirmed Omega hybrid; photograph every panel, wheel, glass surface and the fuel gauge. Confirm Gold Cover and the authorised drivers printed on the agreement, then collect the other passenger from the accommodation. |
-| 09:00–09:35 | **Queenstown → [`Arrowtown Chinese Settlement`](https://www.google.com/maps/search/?api=1&query=Arrowtown+Chinese+Settlement).** Use Buckingham Street and the settlement; keep the Arrow River extension to 20–30 minutes because this is no longer the walking day. |
-| 09:35–10:05 | **Arrowtown → [`Crown Range Summit`](https://www.google.com/maps/search/?api=1&query=Crown+Range+Summit%2C+New+Zealand).** |
-| 10:05–10:25 | Crown Range drive-to panorama, weather and parking permitting. If the pass is unsafe or closed, use Arrow Junction → Cromwell → Luggate and skip Cardrona. |
-| 10:25–10:50 | **Crown Range → [`Cardrona Hotel`](https://www.google.com/maps/search/?api=1&query=Cardrona+Hotel%2C+New+Zealand).** Short exterior/photo stop only. |
-| 10:50–11:20 | **Cardrona → Wānaka.** Park centrally for lunch. |
-| **11:20–12:20** | **Proper seated lunch in Wānaka.** This is protected even if the summit stop ran late. |
-| 12:20–13:00 | Low-walking Wānaka pair: [`#ThatWānakaTree`](https://www.google.com/maps/search/?api=1&query=That+Wanaka+Tree) and the drive-to [`Wānaka War Memorial and Lookout`](https://www.google.com/maps/search/?api=1&query=Wanaka+War+Memorial+and+Lookout). Skip the tree first if parking is awkward. |
-| 13:00–14:10 | **Wānaka → Cromwell → [`Kawarau Bungy Centre`](https://www.google.com/maps/search/?api=1&query=Kawarau+Bungy+Centre).** Use this as the return route rather than backtracking over Crown Range. |
-| 14:10–14:35 | Historic bridge and gorge viewpoint. Watching is free; do not add a jump unless it was chosen in advance. |
-| 14:35–15:00 | **Kawarau → [`Deer Park Heights Queenstown`](https://www.google.com/maps/search/?api=1&query=Deer+Park+Heights+Queenstown).** If the friend is tired, use the already-held Queenstown room: drop him at the Remarkables Park hotel on the way, then continue to Deer Park alone. This is a small route adjustment, not a paid early check-in. |
-| 15:00–17:30 | **Target Deer Park self-drive circuit, only if booking and Omega permission are secured:** film locations, Remarkables and Lake Wakatipu viewpoints, animal stops and short lookout walks. The attraction accepts 2WD/rental vehicles and entry is valid during its published 07:00–21:00 summer window, but its official booking process requires the actual car registration, make and model. |
-| 17:30–18:00 | Return to Queenstown and reset. |
-| 18:30 onward | Tentative catch-up with Charles if schedules align; otherwise Fergburger or another proper dinner. |
+| 07:30–08:05 | Use the declared packaged chestnuts/biscuits as a small bridge breakfast. The friend may keep sleeping at Ramada while the primary driver goes to collect the car. |
+| 08:15–09:00 | Collect the confirmed Omega hybrid; photograph every panel, wheel, glass surface and the fuel gauge. Confirm Gold Cover and the authorised drivers printed on the agreement, then return to Ramada. |
+| 09:00–09:40 | **Proper breakfast at Eatery by Frank's beneath Ramada, subject to confirmed Boxing Day hours.** If closed, use the first open Frankton/Arrowtown café after collecting the car; do not let this become a long search. |
+| 09:40–10:15 | **Ramada → [`Arrowtown Chinese Settlement`](https://www.google.com/maps/search/?api=1&query=Arrowtown+Chinese+Settlement).** Use Buckingham Street and the settlement; keep the Arrow River extension to 20–30 minutes because this is no longer the walking day. |
+| 10:15–10:45 | Arrowtown Chinese Settlement and short river option. |
+| 10:45–11:15 | **Arrowtown → [`Crown Range Summit`](https://www.google.com/maps/search/?api=1&query=Crown+Range+Summit%2C+New+Zealand).** |
+| 11:15–11:35 | Crown Range drive-to panorama, weather and parking permitting. If the pass is unsafe or closed, use Arrow Junction → Cromwell → Luggate and skip Cardrona. |
+| 11:35–12:00 | **Crown Range → [`Cardrona Hotel`](https://www.google.com/maps/search/?api=1&query=Cardrona+Hotel%2C+New+Zealand).** Short exterior/photo stop only. |
+| 12:00–12:30 | **Cardrona → Wānaka.** Park centrally for lunch. |
+| **12:30–13:30** | **Proper seated lunch in Wānaka.** This is protected even if the summit stop ran late. |
+| 13:30–14:10 | Low-walking Wānaka pair: [`#ThatWānakaTree`](https://www.google.com/maps/search/?api=1&query=That+Wanaka+Tree) and the drive-to [`Wānaka War Memorial and Lookout`](https://www.google.com/maps/search/?api=1&query=Wanaka+War+Memorial+and+Lookout). Skip the tree first if parking is awkward. |
+| 14:10–15:20 | **Wānaka → Cromwell → [`Kawarau Bungy Centre`](https://www.google.com/maps/search/?api=1&query=Kawarau+Bungy+Centre).** Use this as the return route rather than backtracking over Crown Range. |
+| 15:20–15:45 | Historic bridge and gorge viewpoint. Watching is free; do not add a jump unless it was chosen in advance. |
+| 15:45–16:20 | **Kawarau → [`Deer Park Heights Queenstown`](https://www.google.com/maps/search/?api=1&query=Deer+Park+Heights+Queenstown).** If the friend is tired, detour via the booked Ramada room and let him rest while the primary driver continues alone. |
+| 16:20–18:40 | **Target Deer Park self-drive circuit, only if booking and Omega permission are secured:** film locations, Remarkables and Lake Wakatipu viewpoints, animal stops and short lookout walks. The attraction accepts 2WD/rental vehicles and entry is valid during its published 07:00–21:00 summer window, but its official booking process requires the actual car registration, make and model. |
+| 18:40–19:10 | Return to Ramada/Queenstown and reset. |
+| 19:30 onward | Tentative catch-up with Charles if schedules align; otherwise Fergburger or another proper dinner. |
 
 **Driving:** roughly 200–230 km / about 4 h.
-**Overnight:** Queenstown.  
+**Overnight:** **Ramada Remarkables Park — booked second night.**
 **Priority target:** Deer Park Heights, with a booking/registration dependency rather than a guaranteed slot.
 **Cut order:** Wānaka Tree → Kawarau → Cardrona exterior. Never cut lunch, safe driving or Deer Park.
 
@@ -439,7 +441,7 @@ This uses the authorised second driver after Omega has sighted her licence. Howa
 
 | Nights | Base | Booking logic |
 |---|---|---|
-| 25–26 Dec | Queenstown, 2 nights | Parking from 26 Dec and easy tour pickup; move to Te Anau after the 27 December tour/dinner. |
+| 25–26 Dec | **Ramada Remarkables Park, Queenstown — BOOKED** | Executive King Studio for two, 25–27 Dec; total **NZ$879.76**, Booking.com auto-charge pending. Free cancellation through 23 Dec 23:59 NZDT; NZ$439.88 from 24 Dec. NZ$300 refundable card deposit. Late-arrival instructions still require direct written confirmation. |
 | 27–28 Dec | Te Anau, 2 nights | Positions Milford normally, then retains Glowworms/Ata Whenua before moving south. |
 | 29 Dec | Invercargill, 1 night | The crucial repositioning night that turns 30 December into a genuine Bluff–Catlins day. |
 | 30 Dec | Dunedin, 1 night | Recovery-only overnight after the Catlins; no city sightseeing is promised. |
@@ -504,7 +506,9 @@ Choose refundable rates with free parking where a car is held. For Queenstown, C
 - [x] Omega hybrid confirmed, Queenstown Airport 26 Dec 08:15 → Auckland Airport 9 Jan 08:15, Gold Cover.
 - [x] Bluebridge vehicle ferry confirmed, 4 Jan 07:45–11:15; check-in closes 06:45.
 - [x] Second driver named and licence copy supplied; physical licence must be sighted at Omega Wellington before she drives.
-- [ ] All accommodation, beginning with Queenstown; also lock Christchurch for 1 Jan, Westport for 2 Jan and Picton for 3 Jan before the remaining flexible bases.
+- [x] Queenstown accommodation: Ramada Remarkables Park, Executive King Studio, 25–27 Dec, NZ$879.76.
+- [ ] Remaining accommodation, beginning with Te Anau; also lock Christchurch for 1 Jan, Westport for 2 Jan and Picton for 3 Jan before the remaining flexible bases.
+- [ ] Obtain Ramada's actual late-arrival/lockbox instructions; the automated 22:00–23:00 request response was not a guarantee.
 - [ ] Milford cruise.
 - [ ] Te Anau Glowworm Caves, 29 Dec 14:00.
 - [ ] Ata Whenua – Shadowland, 29 Dec 17:00.

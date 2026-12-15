@@ -8,7 +8,7 @@
   <script>
     if(window.self!==window.top){
       const embeddedDay=new URLSearchParams(window.location.search).get('day');
-      window.location.replace('anz-middle-earth-route.html?v=20261215a'+(embeddedDay?'&day='+encodeURIComponent(embeddedDay):''));
+      window.location.replace('anz-middle-earth-route.html?v=20261215b'+(embeddedDay?'&day='+encodeURIComponent(embeddedDay):''));
     }
   </script>
   <style>
@@ -56,14 +56,14 @@
     </div>
     <div class="map-shell wrap">
       <div class="map-top"><h2>Route map + Stewart Island comparison</h2><p>Use the active-trip views or the far-south control to compare the only major southern omission: Stewart Island. Switch between street and satellite imagery; driving lines follow roads when the live router is available.</p></div>
-      <iframe class="route-frame" id="route-map" src="anz-middle-earth-route.html?v=20261215a" title="Interactive Queenstown to Auckland route map" loading="eager"></iframe>
-      <div class="map-bottom"><span>The audited route now includes Bluff, the Catlins, Aoraki, Edoras, Arthur's Pass, Greymouth, Punakaiki, Westport, Kaikōura and protected lunch/driver-rest decisions.</span><a id="full-map-link" href="anz-middle-earth-route.html?v=20261215a">Open map full-screen</a></div>
+      <iframe class="route-frame" id="route-map" src="anz-middle-earth-route.html?v=20261215b" title="Interactive Queenstown to Auckland route map" loading="eager"></iframe>
+      <div class="map-bottom"><span>The audited route now includes the booked Ramada base, Bluff, the Catlins, Aoraki, Edoras, Arthur's Pass, Greymouth, Punakaiki, Westport, Kaikōura and protected lunch/driver-rest decisions.</span><a id="full-map-link" href="anz-middle-earth-route.html?v=20261215b">Open map full-screen</a></div>
     </div>
     <section class="wrap" id="day-by-day">
       <div class="section-head"><h2>Day by day</h2><p>The active plan begins in Queenstown, takes the same confirmed Omega hybrid across Cook Strait, and finishes at an Auckland Airport hotel before NZ105.</p></div>
       <p class="phase">Queenstown and Fiordland</p>
       <div class="days">
-        <article class="day" role="button" tabindex="0" data-day="day1"><div class="day-top"><span class="day-no">Day 1</span><span class="date">Fri 25 Dec</span></div><h3>Sydney → Queenstown</h3><p>Separate-ticket Scoot connection to confirmed QF123; stay at the airport, then hotel transfer and dinner only.</p><span class="tag">Flight anchor</span></article>
+        <article class="day" role="button" tabindex="0" data-day="day1"><div class="day-top"><span class="day-no">Day 1</span><span class="date">Fri 25 Dec</span></div><h3>Sydney → Queenstown</h3><p>Separate-ticket Scoot connection to confirmed QF123, then transfer to the booked Ramada Remarkables Park. Late-arrival instructions still need direct confirmation.</p><span class="tag">Flight + booked hotel</span></article>
         <article class="day anchor" role="button" tabindex="0" data-day="day2"><div class="day-top"><span class="day-no">Day 2</span><span class="date">Sat 26 Dec</span></div><h3>Arrowtown → Wānaka → Deer Park</h3><p>Collect at 08:15, then Crown Range, Cardrona, proper Wānaka lunch, Kawarau and the Deer Park circuit.</p><span class="tag">Alpine loop + LOTR</span></article>
         <article class="day anchor" role="button" tabindex="0" data-day="day3"><div class="day-top"><span class="day-no">Day 3</span><span class="date">Sun 27 Dec</span></div><h3>Glenorchy → Te Anau</h3><p>Optional Skyline morning, seated lunch and the 13:30 guided LOTR tour; eat early, then reposition to Te Anau by about 21:15.</p><span class="tag">LOTR + repositioning</span></article>
         <article class="day anchor" role="button" tabindex="0" data-day="day4"><div class="day-top"><span class="day-no">Day 4</span><span class="date">Mon 28 Dec</span></div><h3>Milford Sound</h3><p>Milford Road viewpoints, proper early lunch, nature cruise and optional Lake Gunn on the return to Te Anau.</p><span class="tag">Fiordland anchor</span></article>
@@ -89,7 +89,7 @@
     </section>
     <section class="wrap">
       <div class="checks">
-        <div><h2>Book next</h2><ul><li>All accommodation bases, especially Christchurch on 1 Jan, Westport on 2 Jan and Picton on 3 Jan.</li><li>Glenorchy/Paradise LOTR tour, Milford cruise, 14:00 Glowworms and 17:00 Ata Whenua. Deer Park opens seven days ahead and needs the rental-car registration.</li><li>Wētā Workshop, Rotorua trial flight, Te Puia evening and Hobbiton.</li><li>Get written Omega approval for every named unsealed/private access road; Gold Cover alone is not permission.</li></ul></div>
+        <div><h2>Book next</h2><ul><li>Queenstown is booked. Continue with Te Anau, then Christchurch on 1 Jan, Westport on 2 Jan and Picton on 3 Jan before the remaining bases.</li><li>Obtain Ramada's actual late-arrival/lockbox instructions; the automated 22:00–23:00 request was not a guarantee.</li><li>Glenorchy/Paradise LOTR tour, Milford cruise, 14:00 Glowworms and 17:00 Ata Whenua. Deer Park opens seven days ahead and needs the rental-car registration.</li><li>Wētā Workshop, Rotorua trial flight, Te Puia evening and Hobbiton.</li><li>Get written Omega approval for every named unsealed/private access road; Gold Cover alone is not permission.</li></ul></div>
         <div class="warning"><h2>Driver rule</h2><p>The primary renter is the only driver through the South Island. Stop every 90–120 minutes and protect post-hike rests. The joining driver may share only after Omega Wellington sights her physical licence on 4 Jan. Return the car at 08:15 on 9 Jan.</p></div>
       </div>
     </section>
@@ -113,7 +113,7 @@
     function openDayCard(card){
       const day=card.dataset.day;
       document.querySelectorAll('.day[data-day]').forEach(item=>item.setAttribute('aria-current',String(item===card)));
-      const detailUrl='anz-middle-earth-route.html?v=20261215a&day='+encodeURIComponent(day);
+      const detailUrl='anz-middle-earth-route.html?v=20261215b&day='+encodeURIComponent(day);
       if(window.matchMedia('(max-width:720px)').matches){window.location.href=detailUrl;return}
       pendingDay=day;sendDayToMap();
       fullMapLink.href=detailUrl;
