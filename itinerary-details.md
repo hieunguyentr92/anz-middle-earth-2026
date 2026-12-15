@@ -179,7 +179,7 @@ This converts the former positioning day into a low-driving experience day and m
 |---|---|
 | 08:00–09:00 | Relaxed breakfast, check-out and load the car. Ask the accommodation to hold the car/luggage until departure if required. |
 | 09:15–10:00 | **[`Punanga Manu o Te Anau / Te Anau Bird Sanctuary`](https://www.google.com/maps/search/?api=1&query=Punanga+Manu+o+Te+Anau).** Use the entrance car park and only the aviary/takahē loop. |
-| 10:15–11:15 | Flexible Te Anau lakefront, supplies and driver rest. Do not add Manapōuri—the repositioning drive matters more. |
+| 10:05–11:15 | **Optional Manapōuri excursion:** drive about 20 minutes each way to [`Pearl Harbour, View Street, Manapōuri`](https://www.google.com/maps/search/?api=1&query=Pearl+Harbour+View+Street+Manapouri+New+Zealand), allow about 25–30 minutes at the wharf and lakefront, then return to Te Anau. This is a very low-walking scenic stop; skip it for weather, fatigue or delay and use the time for supplies and driver rest instead. Do not move Manapōuri to after Ata Whenua—the Invercargill repositioning takes priority then. |
 | **11:30–12:30** | **Proper seated lunch in Te Anau.** |
 | 13:00–13:30 | Check in at [`RealNZ Visitor Centre, 85 Lakefront Drive`](https://www.google.com/maps/search/?api=1&query=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau). |
 | **14:00–16:30** | **Te Anau Glowworm Caves — book in advance.** Return lake cruise plus guided cave and glowworm grotto. |
@@ -188,7 +188,7 @@ This converts the former positioning day into a low-driving experience day and m
 | **17:50–19:55** | **Te Anau → Invercargill, about 160 km / allow 2 h 05.** Use the direct SH94/SH6 route. Summer light remains, but stop if tired. |
 | 20:00 onward | Check in and have a proper dinner in Invercargill. Confirm tomorrow's Catlins weather and carry food/water only as support—not as a replacement for lunch. |
 
-**Driving:** about 160 km / roughly 2 h 05.
+**Driving:** about 160 km / roughly 2 h 05 without Manapōuri; about 202 km / roughly 2 h 45 with the optional morning return excursion.
 
 **Overnight:** Invercargill.
 
