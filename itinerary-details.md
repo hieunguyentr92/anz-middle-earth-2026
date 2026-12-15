@@ -464,6 +464,27 @@ Choose refundable rates with free parking where a car is held. For Queenstown, C
 - Do not plan to arrive Milford, Mount Sunday, Arthur's Pass/SH73, SH7 or Tongariro on a near-empty tank.
 - A hybrid reduces cost but does not remove the need to refuel; remote-road station hours can be limited over holidays.
 
+## Mobile coverage and offline navigation
+
+Do not interpret New Zealand's high population-coverage figures as continuous road coverage. Towns and cities on this itinerary should normally have usable 4G and often 5G, while several scenic legs cross genuine blackouts.
+
+| Route section | Practical expectation |
+|---|---|
+| Queenstown, Frankton, Arrowtown and Wānaka | Good 4G/5G in the populated areas. Crown Range/Cardrona can be intermittent. |
+| Queenstown → Glenorchy → Paradise | Queenstown is strong; coverage becomes intermittent along the lake. DOC guidance limits reliable coverage to Glenorchy township, so treat Paradise as offline. |
+| Te Anau → Milford Sound | Te Anau is connected. Treat the road beyond Te Anau Downs, the Homer Tunnel area and Milford as a long blackout; emergency/card phones exist at limited fixed points but are not navigation coverage. |
+| Invercargill/Bluff → Catlins → Dunedin | Main towns are connected. Expect patchy or absent service on the remote Catlins coast and side roads around Slope Point, Curio Bay, McLean Falls and Nugget Point. |
+| Dunedin → Lindis → Aoraki → Kimbell | Towns have service; Lindis Pass and SH80 can be intermittent. Aoraki/Mount Cook Village advertises variable 4G, but do not depend on it for the approach or walks. |
+| Kimbell → Tekapo → Geraldine → Mount Sunday → Christchurch | Tekapo, Geraldine and Christchurch are connected. Hakatere Potts Road and Mount Sunday/Edoras should be treated as offline. |
+| Christchurch → Arthur's Pass → West Coast → Westport | Christchurch, Greymouth, Punakaiki and Westport have service. Expect repeated gaps through SH73/Arthur's Pass and remote West Coast/Buller sections. |
+| Westport → Kaikōura → Picton | Towns are connected; expect intermittent gaps through inland valleys and Marlborough hills. |
+| Picton ferry → Wellington | Strong at both terminals; mid-strait service can vary and ferry Wi-Fi should not be operationally necessary. |
+| Wellington → Tongariro → Taupō → Rotorua → Hobbiton → Auckland | Generally strong along settlements and main routes. Whakapapa/Tongariro roads and trails remain the important exception. |
+
+**Navigation rule:** use Waze for live traffic and hazard information only while connected. It has no true downloadable offline-map mode. Before travel, download Google Maps or Apple Maps for four blocks: Queenstown–Fiordland–Catlins–Dunedin; Dunedin–Aoraki–Tekapo–Mount Sunday–Christchurch; Christchurch–Arthur's Pass–West Coast–Kaikōura–Picton; and Wellington–Tongariro–Taupō–Rotorua–Hobbiton–Auckland. Save each remote destination pin and screenshot the final junctions.
+
+**Network choice:** Spark has the slight terrestrial-rural advantage. One NZ becomes the more resilient single-SIM choice if the phone and plan qualify for One NZ Satellite Data, because selected apps include Google Maps and WhatsApp outside tower coverage; Waze is not listed. Satellite service needs a compatible phone, eligible plan/add-on and clear view of the sky, and is a backup rather than broadband.
+
 ## What the active plan deliberately does not force
 
 - Roys Peak, because it consumes 5–7 hours and clashes with the group's mixed walking appetite.

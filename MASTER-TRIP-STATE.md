@@ -93,6 +93,17 @@
 | 15 · Fri 8 Jan | Hobbiton → Auckland Airport | Morning Hobbiton preferred; sleep at airport. |
 | 16 · Sat 9 Jan | Auckland → Sydney | Return car 08:15; NZ105 11:15; friend's Scoot 20:05. |
 
+## Mobile coverage and navigation — checked 16 December 2026
+
+- Normal 4G/5G should be expected in the main bases: Queenstown/Frankton, Arrowtown, Wānaka, Te Anau, Invercargill, Dunedin, Tekapo, Christchurch, Greymouth, Westport, Kaikōura, Picton, Wellington, Taupō, Rotorua and Auckland. Coverage between towns is not continuous.
+- Treat these as **planned mobile blackouts**: Glenorchy beyond the township toward Paradise; Te Anau Downs/Milford Road through Fiordland and Milford Sound; remote Catlins side roads around Slope Point, Curio Bay, McLean Falls and Nugget Point; and Hakatere Potts Road/Mount Sunday–Edoras.
+- Treat these as **intermittent/patchy corridors**: Crown Range/Cardrona, Lindis Pass and SH80 to Aoraki, SH73 through Arthur's Pass, Buller/West Coast highway sections, and Tongariro/Whakapapa away from the villages. Aoraki/Mount Cook Village advertises variable 4G, but the approach road and walks must not depend on it.
+- North Island urban and intercity coverage is materially easier: Wellington–Taupō–Rotorua–Hobbiton–Auckland is generally connected, with Tongariro National Park the important exception.
+- Waze has no true downloadable offline map. It may continue a route loaded while online, but live traffic, hazards and rerouting stop when data disappears. Use Waze only as the live layer.
+- Download Google Maps or Apple Maps offline for four blocks before departure: (1) Queenstown–Fiordland–Catlins–Dunedin, (2) Dunedin–Aoraki–Tekapo–Mount Sunday–Christchurch, (3) Christchurch–Arthur's Pass–West Coast–Kaikōura–Picton, and (4) Wellington–Tongariro–Taupō–Rotorua–Hobbiton–Auckland. Save exact pins and screenshots of remote junctions.
+- If choosing one ordinary terrestrial network, Spark is the slight rural-coverage preference. If the phone and plan are eligible, **One NZ is the more resilient trip choice** because its satellite service supports selected apps including Google Maps and WhatsApp outside tower coverage. Waze is not listed as satellite-supported. One NZ Satellite Data is included on selected plans or available as a NZD 20/month add-on for current Travel/Prepay plans; it needs clear sky and a compatible phone.
+- Do not treat any consumer phone as an emergency beacon. Tell someone the remote-day route, keep the vehicle on the planned road, carry water and retain the operator/rental emergency numbers offline.
+
 ## Activity booking state
 
 Do not mark an attraction booked until its confirmation is seen.
@@ -224,3 +235,4 @@ For every material change, add a dated note containing:
 - Rechecked Southern Cross direct versus Agoda after the user confirmed a shared king could be acceptable. Direct Best Flexible was NZD 169; Agoda was AUD 114 pay-now/free-cancel only before 17 Dec or AUD 139 pay-at-hotel/free-cancel before 28 Dec. Agoda wins on price, but parking must still be separately confirmed.
 - User reported Scenic Hotel Dunedin City booked for 30–31 December. Recorded the booking as confirmed by the user; exact confirmation terms and the limited NZD 35 parking reservation still require reconciliation.
 - Rechecked Christchurch across logged-in Agoda, logged-in Booking.com and the hotel-direct engine. Pavilions is the best operational fit. Agoda's AUD 126 pay-now rate saves about AUD 16 but loses meaningful flexibility after 17 December; Booking.com's AUD 142 rate protects cancellation through 30 December. No Christchurch room has been booked yet.
+- Audited mobile coverage across the active route. Recorded the four planned blackout clusters, patchy alpine corridors, offline-map download blocks and the Spark-versus-One-NZ-satellite decision rule.
