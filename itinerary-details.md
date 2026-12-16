@@ -24,7 +24,7 @@
 ### Book immediately
 
 1. **Accommodation:** Queenstown, the two Fiordland/Te Anau nights, Invercargill, Dunedin, Kimbell, Westport and Picton are booked. Reconcile the exact room/rate terms of Dunedin and the two Fiordland confirmations, then book Christchurch, Wellington, National Park/Whakapapa, Taupō, Rotorua and Auckland Airport. Lake Tekapo remains a visit rather than an overnight. `MASTER-TRIP-STATE.md` is authoritative for booking status.
-2. **Peak attractions:** Glenorchy/Paradise LOTR tour, Milford cruise, Te Anau Glowworm Caves, Ata Whenua, Wētā Workshop, Rotorua trial flight, Te Puia evening experience and Hobbiton. Deer Park is handled separately because its booking window and rental-vehicle registration rule prevent normal advance booking.
+2. **Peak attractions:** Glenorchy/Paradise LOTR tour, Milford cruise, Te Anau Glowworm Caves, Ata Whenua, Wētā Workshop, Wai-O-Tapu, Rotorua trial flight, Te Puia evening experience, Hobbiton and the 45-minute Waitomo Glowworm Cave tour. Deer Park is handled separately because its booking window and rental-vehicle registration rule prevent normal advance booking.
 
 ### Transport already settled
 
@@ -40,7 +40,9 @@
 - Deer Park Heights on 26 Dec: bookings open only seven days ahead, and the official instructions say rental-car users need the actual registration, make and model. Ask Omega whether it can provide the assigned car details before collection; otherwise attempt the booking immediately after the 08:15 pickup and use the documented fallback if sold out.
 - Wētā Workshop on the first practical 5 Jan tour. The 4 Jan ferry/airport/licence-verification sequence makes a same-day tour unrealistic.
 - Rotorua trial flight on 7 Jan, with a weather/rebooking policy.
-- Hobbiton Movie Set tour on 8 Jan, preferably a morning departure.
+- Wai-O-Tapu for an 08:30 entry on 7 Jan. Use the colourful main thermal area and skip the separate 10:15 Lady Knox presentation; the trial-flight reporting time and proper lunch outrank completing every loop.
+- Hobbiton Movie Set tour on 8 Jan, targeting the earliest practical Shire's Rest departure so Waitomo remains comfortable.
+- Waitomo Glowworm Cave on 8 Jan, targeting about 14:30 after Hobbiton and a proper lunch. The tour is 45 minutes and advance booking is strongly recommended in the December–March peak. Hamilton Gardens is a stretch stop only if the final day is at least 30 minutes ahead and Friday traffic remains reasonable.
 
 ### Do not prepay yet
 
@@ -336,39 +338,42 @@ This is the only day with a genuinely tight joining sequence. The confirmed Omeg
 | 13:40–14:30 | Visit the Omega Wellington depot with her physical licence. She must not drive until Omega has sighted it and confirmed her as authorised. |
 | 14:30–15:25 | Proper late seated lunch. |
 | **15:40–17:40** | **[`Museum of New Zealand Te Papa Tongarewa, 55 Cable Street`](https://www.google.com/maps/search/?api=1&query=Museum+of+New+Zealand+Te+Papa+Tongarewa%2C+55+Cable+Street%2C+Wellington).** Use a focused two-hour visit; normal hours are 10:00–18:00 and onsite parking is available. International admission is paid. If the ferry/airport/licence sequence is more than 30 minutes late, shorten or delete this rather than rushing. |
-| 17:40–18:20 · optional | [`Mount Victoria Lookout`](https://www.google.com/maps/search/?api=1&query=Mount+Victoria+Lookout%2C+Wellington) only if everyone still has energy; otherwise check in and rest. |
+| 17:40–18:30 · optional | Drive to [`Mount Victoria Lookout`](https://www.google.com/maps/search/?api=1&query=Mount+Victoria+Lookout%2C+Wellington) for the panorama. If the day is still comfortably on time, Howard may add a very short out-and-back at [`Hobbit's Hideaway / Mount Victoria LOTR filming location`](https://www.google.com/maps/search/?api=1&query=Hobbits+Hideaway%2C+Mount+Victoria%2C+Wellington) while the others use the lookout or remain with the car. Do not convert this into a long forest search. |
 | Evening | Check in, proper dinner and an early night before Wētā and the long northbound drive. |
 
 **Driving:** same Omega hybrid throughout; about 25–45 km around Wellington after the ferry.  
 **Overnight:** Wellington.  
 **Hard anchors:** 06:45 ferry check-in closure, 07:45 departure, 11:15 arrival and QF193 at 12:40.
 
-## Day 12 — Tuesday 5 January: Wētā → Kaitoke/Rivendell → Tongariro
+## Day 12 — Tuesday 5 January: Wētā → Isengard → two Anduin locations → Rivendell → Tongariro
 
 | Time | Plan |
 |---|---|
 | 08:00–08:30 | Breakfast, check out and load the already-held Omega car. |
 | 08:45–10:15 | **Wētā Workshop tour**, `1 Weka Street, Miramar`. Choose the earliest practical slot so the northbound drive remains comfortable. |
-| 10:45–11:40 | **Miramar → Kaitoke Regional Park, about 55–65 km / 50–60 min.** Search: `Kaitoke Regional Park Rivendell car park`. |
-| 11:40–12:40 | Signed Rivendell film-location route and short forest loop, about 1–2 km total. |
-| 12:40–13:20 | Proper lunch before the long drive. |
-| 13:20–17:35 | **Kaitoke → Whakapapa/National Park, about 305 km / allow 4 h 15 with a driver change.** |
-| 17:35–18:15 | Check in and rest. |
-| 18:15–19:00 | Optional drive-up volcanic views on Bruce Road only if everyone still has energy and weather is clear. |
-| Evening | Dinner close to the accommodation. |
+| 10:15–11:00 | **Wētā → [`Harcourt Park, Akatarawa Road, Upper Hutt`](https://www.google.com/maps/search/?api=1&query=Harcourt+Park%2C+Akatarawa+Road%2C+Upper+Hutt), allow about 45 min.** This lies on the Upper Hutt line rather than creating a separate regional detour. |
+| **11:00–11:25** | **Gardens of Isengard:** short, flat look around the public Harcourt Park lawn and mature trees used for Gandalf and Saruman's walk. The set and gravel road are gone; this is a recognisable landscape stop, not a surviving set. |
+| **11:35–11:55** | **Second film stop: [`Poet's Park, Upper Hutt`](https://www.google.com/maps/search/?api=1&query=Poets+Park%2C+Upper+Hutt).** Use the nearby Hutt River bank for the Fellowship's Lothlórien-departure/Anduin landscape. This is only a brief river look; do not turn it into the long Hutt River Trail. |
+| **12:00–13:00** | **Proper seated lunch in Upper Hutt.** This is more reliable than expecting a full meal inside Kaitoke Regional Park. |
+| 13:00–13:25 | Upper Hutt → `Kaitoke Regional Park Rivendell car park`, allow about 25 min. |
+| **13:25–14:10** | Signed **450 m / 15-minute Rivendell route**, with only the short adjoining forest section if the group wants it. The former set is gone but the official markers explain the scenes. |
+| 14:10–17:40 | **Kaitoke → [`Rangitīkei River Gorge Anduin viewpoint`](https://www.google.com/maps/search/?api=1&query=-39.7047%2C175.97).** Share the driving after Omega's licence check and include one genuine service/toilet break. The final side road is sealed then narrow; drive conservatively and turn back if current access or road conditions are poor. |
+| **17:40–18:00 · recommended extension** | Walk onto the public one-lane bridge for the 80-metre Rangitīkei Gorge view used for Anduin aerials. This is the first cut if Wētā, lunch, traffic or the accommodation's check-in limit is running late. |
+| 18:00–19:30 | Continue to National Park/Whakapapa, check in and have a pre-arranged proper dinner. Confirm the lodging's latest check-in and restaurant closing time before locking this extension. |
 
-**Driving:** about 350 km / 5 h.  
+**Driving:** about 400–430 km / roughly 6 h 30–7 h. The longer day is deliberate because two authorised drivers are available; the added stops remain short and low-walking.
 **Overnight:** National Park Village or Whakapapa.  
 **Joining status:** the third traveller has already joined on 4 Jan and may drive only after Omega has sighted her physical licence.
 
 ## Day 13 — Wednesday 6 January: Tongariro landscapes → Taupō
 
-This uses the authorised second driver after Omega has sighted her licence. Howard gets the longer volcanic walk; the friend keeps a low-walking morning, and everyone rejoins for the scenic chairlift and a proper lunch.
+This uses the authorised second driver after Omega has sighted her licence. Howard gets the longer volcanic walk; the wife and friend can use the same car for an easy drive-to LOTR waterfall, then everyone rejoins before Sky Waka and a proper lunch.
 
 | Time | Plan |
 |---|---|
-| 07:00–07:25 | Howard eats an early breakfast and checks mountain weather. The others may sleep longer. |
-| **07:30–09:45 · solo option** | **Taranaki Falls loop: about 6 km / 2–2.25 h** from [`Whakapapa Village Visitor Centre`](https://www.google.com/maps/search/?api=1&query=Whakapapa+Village+Visitor+Centre). Volcanic terrain, falls and Ruapehu views provide the stronger walk without imposing it on the group. |
+| 07:00–07:20 | Howard eats an early breakfast and checks mountain weather. If the wife and friend want Mangawhero Falls, they also leave promptly; otherwise they may sleep longer and skip that optional loop. |
+| **07:30–09:45 · Howard solo** | **Taranaki Falls loop: about 6 km / 2–2.25 h** from [`Whakapapa Village Visitor Centre`](https://www.google.com/maps/search/?api=1&query=Whakapapa+Village+Visitor+Centre). Volcanic terrain, falls and Ruapehu views provide the stronger walk without imposing it on the group. |
+| **07:30–09:45 · wife + friend option** | After dropping Howard at Whakapapa, the authorised second driver takes the friend via Ohakune to [`Mangawhero Falls`](https://www.google.com/maps/search/?api=1&query=Mangawhero+Falls%2C+Ohakune+Mountain+Road). Whakapapa–Ohakune is officially about 40 minutes and the falls are another 16 km up the mountain road, so use the entire two-hour window. The walk itself is an easy **5–10 minute return**. Return directly to Whakapapa; skip this split if Omega has not completed the licence check, visibility is poor or either traveller prefers a sleep-in. |
 | 09:45–10:15 | Regroup and drive up Bruce Road to [`Sky Waka Gondola, Whakapapa`](https://www.google.com/maps/search/?api=1&query=Sky+Waka+Gondola%2C+Whakapapa). The wife may drive only after Omega's Wellington licence check is complete. |
 | **10:15–11:45 · weather-dependent** | **Sky Waka:** low-walking alpine views from the gondola. Confirm summer operating status and weather on the morning; high wind can close it. |
 | **11:45–12:35** | **Proper seated lunch at the summit café if operating.** If Sky Waka is closed, eat a proper lunch in National Park/Whakapapa instead. |
@@ -384,41 +389,65 @@ This uses the authorised second driver after Omega has sighted her licence. Howa
 **Weather fallback:** if Sky Waka is closed, preserve lunch, Tawhai Falls and the 16:00 Aratiatia release; arrive Taupō earlier.
 **Optional major substitution:** the full 19.4 km Alpine Crossing deletes this entire plan and requires a shuttle, suitable weather and willing participants; it is not the default.
 
-## Day 14 — Thursday 7 January: Rotorua forest + trial flight + Te Puia
+## Day 14 — Thursday 7 January: Wai-O-Tapu + Rotorua forest + trial flight + Te Puia
 
 | Time | Plan |
 |---|---|
-| 08:00–08:40 | Breakfast and check-out. |
-| 08:40–09:40 | **Taupō → [`Redwoods – Whakarewarewa Forest, Long Mile Road`](https://www.google.com/maps/search/?api=1&query=Redwoods+Whakarewarewa+Forest%2C+Long+Mile+Road%2C+Rotorua), about 80 km / allow 1 h.** |
-| 09:40–11:00 | Redwoods split: friend uses a short, easy forest loop while Howard takes a longer out-and-back from the same visitor-centre reunion point. The paid Treewalk is optional. |
+| 07:15–07:40 | Breakfast, check-out and load the car. |
+| 07:40–08:25 | **Taupō → [`Wai-O-Tapu Thermal Wonderland`](https://www.google.com/maps/search/?api=1&query=Wai-O-Tapu+Thermal+Wonderland), about 52 km / officially about 37 minutes; allow summer margin.** |
+| **08:30–09:40** | **Wai-O-Tapu:** prioritise the Champagne Pool, Artist's Palette and Devil's Bath area on well-defined paths. The friend can use the shorter circuit while Howard extends only if both return to the visitor-centre meeting point by 09:40. Skip the separate 10:15 Lady Knox presentation; Te Puia supplies the geyser/cultural anchor later. |
+| 09:40–10:15 | Wai-O-Tapu → [`Redwoods – Whakarewarewa Forest, Long Mile Road`](https://www.google.com/maps/search/?api=1&query=Redwoods+Whakarewarewa+Forest%2C+Long+Mile+Road%2C+Rotorua), allow about 35 min. |
+| 10:15–11:00 | **Focused Redwoods stop:** friend uses a short, easy forest loop while Howard takes a slightly longer out-and-back from the same visitor-centre reunion point. The paid Treewalk is optional only if its timing still protects lunch. |
 | **11:15–12:15** | **Proper seated lunch in Rotorua.** |
 | 12:15–13:00 | Drive to the confirmed trial-flight operator and complete paperwork/briefing buffer. |
 | **13:15–14:45** | **Trial flight window.** Allow for briefing and weather delay around the actual flight; confirm the participant handles the controls and what the quoted price includes. |
 | 15:00–15:45 | Check in and reset. |
 | **About 16:00–20:00** | **Book a Te Puia evening/Te Pō combination:** geothermal valley, cultural performance and proper hāngī-buffet dinner in one anchored experience. Use the exact booked check-in time; current products and holiday schedules can change. Search: [`Te Puia, Hemo Road, Rotorua`](https://www.google.com/maps/search/?api=1&query=Te+Puia%2C+Hemo+Road%2C+Rotorua). |
 
-**Driving:** about 100–120 km / 1 h 45–2 h.
+**Driving:** about 115–135 km / roughly 2 h 15–2 h 30.
 **Overnight:** Rotorua.  
 **Weather fallback:** ask the flying school to move the flight to early 8 January; Hobbiton timing then becomes the constraint. Te Puia remains the evening anchor.
 
-## Day 15 — Friday 8 January: Hobbiton → Auckland Airport
+## Day 15 — Friday 8 January: Hobbiton → Waitomo Glowworm Cave → Auckland Airport
 
 | Time | Plan |
 |---|---|
-| 08:00–08:45 | Breakfast and check-out. |
-| 08:45–09:50 | **Rotorua → The Shire's Rest, about 75 km / allow 1 h 05.** Search: `Hobbiton Movie Set Tours, 501 Buckland Road, Hinuera`. |
-| About 10:20–12:50 | **Hobbiton Movie Set tour**, including the guided set route and Green Dragon stop. Arrive at least 20 minutes before the booked departure. |
-| 12:50–13:45 | Proper lunch at The Shire's Rest or Matamata. |
-| 13:45–14:30 | **Hobbiton → Hamilton.** Reassess energy and Auckland traffic before adding anything. |
-| **14:30–15:45 · optional** | [`Hamilton Gardens`](https://www.google.com/maps/search/?api=1&query=Hamilton+Gardens%2C+New+Zealand): choose only two or three themed enclosed gardens rather than attempting the whole collection. Non-Hamilton visitors pay admission; normal enclosed-garden hours run to early evening. Skip if the day is late. |
-| 15:45–18:00 | **Hamilton → Auckland Airport area, allow up to 2 h 15 with Friday traffic margin.** If Hamilton Gardens was skipped, expect a much earlier arrival. |
-| 18:00 onward | Check in at an airport-area hotel; confirm tomorrow's fuel/return route. |
+| 06:45–07:20 | Breakfast, check-out and load the car. An early start is the price of adding Waitomo without weakening the airport night. |
+| 07:20–08:30 | **Rotorua → The Shire's Rest, about 75 km / allow 1 h 10.** Search: `Hobbiton Movie Set Tours, 501 Buckland Road, Hinuera`. |
+| **Target about 09:00–11:30** | **Hobbiton Movie Set Signature Tour**, including Bagshot Row interior and the Green Dragon stop. Secure the earliest practical departure around 08:30–09:00 and arrive at least 20 minutes early. If only a substantially later tour is available, reassess Waitomo rather than compressing the drive. |
+| **11:30–12:30** | **Proper seated lunch** at The Shire's Rest or in Matamata. Do not substitute snacks merely to chase the cave time. |
+| 12:30–14:00 | **Hobbiton → [`Waitomo Glowworm Caves, 39 Waitomo Village Road`](https://www.google.com/maps/search/?api=1&query=Waitomo+Glowworm+Caves%2C+39+Waitomo+Village+Road), about 1 h 30.** |
+| **Target 14:30–15:15** | **Pre-booked Waitomo Glowworm Cave tour:** about 45 minutes through the cave and a silent glowworm-grotto boat ride. It includes stairs and no photography is permitted. Check in at the visitor centre as instructed by the confirmation. |
+| 15:15–18:30 | **Default: Waitomo → Auckland Airport area, roughly 200 km / allow about 3 h 15 including a proper driver break and Friday-traffic margin.** |
+| **Stretch only: about 16:20–17:05** | If the cave ends on time, everyone still has energy and live Friday traffic remains reasonable, stop at [`Hamilton Gardens`](https://www.google.com/maps/search/?api=1&query=Hamilton+Gardens%2C+New+Zealand) for one focused enclosed-garden cluster. This should move airport-hotel arrival to roughly 19:15–19:45. Skip it automatically if the day is not at least 30 minutes ahead or anyone wants rest. |
+| 18:30 onward | Check in at an airport-area hotel; refuel if required, confirm tomorrow's return route and repack. |
 | Evening | Early dinner, repack and complete online check-in when available. Do not drive into Auckland CBD simply to claim another stop. |
 
-**Driving:** about 230–250 km / 3 h 35.  
-**Overnight:** Auckland Airport area.  
-**Must-do:** Hobbiton.  
-**First cut:** any Auckland sightseeing.
+**Driving:** about 350–370 km / roughly 5 h 45–6 h 15. This is a full but coherent final touring day, followed by a protected airport night rather than a same-day flight.
+
+**Overnight:** Auckland Airport area.
+
+**Must-do:** Hobbiton and the airport hotel.
+**Recommended expansion:** Waitomo because it is distinctive, low-to-moderate walking and pairs naturally with Hobbiton.
+**Stretch stop:** Hamilton Gardens may now be added after Waitomo only under the strict on-time rule above; it is never allowed to weaken the airport hotel or the 8 January dinner/repacking window.
+**Fallback:** if Hobbiton timing makes Waitomo unsafe, use Hamilton Gardens instead. Auckland-CBD sightseeing remains excluded.
+
+## North Island expansion audit
+
+| Candidate | Decision | Reason |
+|---|---|---|
+| Mount Victoria lookout + Hobbit's Hideaway | **Keep optional on 4 Jan** | Drive-up panorama and a short LOTR forest look; delete immediately if the ferry/airport/licence sequence slips. |
+| Harcourt Park / Isengard | **Add on 5 Jan** | Almost directly on the Wētā–Kaitoke line, flat and short, with strong LOTR relevance. |
+| Hutt River / Anduin at Poet's Park | **Add on 5 Jan** | Five kilometres from Harcourt, public river access and a brief low-walking second LOTR scene before lunch. |
+| Rangitīkei Gorge / Anduin bridge | **Recommended extension on 5 Jan** | Two drivers make the long northbound day workable; the bridge delivers a distinctive 80-metre gorge for about 45–60 minutes of side-road/viewing time. It is the first timing cut. |
+| Mangawhero Falls | **Add as a split option on 6 Jan** | Five-to-ten-minute return from the car; gives the low-walking pair a worthwhile volcanic/LOTR stop while Howard walks Taranaki Falls. |
+| Wai-O-Tapu | **Add on 7 Jan** | Directly on the Taupō–Rotorua road and visually different from Te Puia; use the short early circuit rather than the separate Lady Knox presentation. |
+| Waitomo Glowworm Cave | **Add on 8 Jan** | Forty-five-minute guided cave and boat experience; high distinctiveness for about 2½ hours of added driving/visit time versus going directly north. Advance booking is essential in peak summer. |
+| Hamilton Gardens | **Stretch after Waitomo or fallback** | The two-driver plan can support a focused 45-minute visit, but only when the cave ends on time and Friday traffic leaves the airport hotel protected. |
+| Putangirua Pinnacles / Paths of the Dead | **Exclude** | Requires a major Wairarapa coast detour plus a substantial walk; conflicts with the joining day and the friend's walking preference. |
+| New Plymouth / Mount Taranaki | **Exclude** | Two drivers can cover the road, but a worthwhile visit still needs a genuine extra day west and would delete Taupō/central-plateau attractions. |
+| Napier / Hawke's Bay | **Exclude** | The extra driving is manageable with two drivers; the problem is the half-day needed for Art Deco/coast/winery value, which would displace Rotorua or reduce Napier to box-ticking. |
+| Coromandel and Bay of Islands | **Exclude** | Both sit beyond the final airport line and need separate days; neither is compatible with the 9 Jan 08:15 car return. |
 
 ## Day 16 — Saturday 9 January: Auckland → Sydney → Singapore connection
 
@@ -481,7 +510,7 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 | Picton ferry → Wellington | Strong at both terminals; mid-strait service can vary and ferry Wi-Fi should not be operationally necessary. |
 | Wellington → Tongariro → Taupō → Rotorua → Hobbiton → Auckland | Generally strong along settlements and main routes. Whakapapa/Tongariro roads and trails remain the important exception. |
 
-**Navigation rule:** use Waze for live traffic and hazard information only while connected. It has no true downloadable offline-map mode. Before travel, download Google Maps or Apple Maps for four blocks: Queenstown–Fiordland–Catlins–Dunedin; Dunedin–Aoraki–Tekapo–Mount Sunday–Christchurch; Christchurch–Arthur's Pass–West Coast–Kaikōura–Picton; and Wellington–Tongariro–Taupō–Rotorua–Hobbiton–Auckland. Save each remote destination pin and screenshot the final junctions.
+**Navigation rule:** use Waze for live traffic and hazard information only while connected. It has no true downloadable offline-map mode. Before travel, download Google Maps or Apple Maps for four blocks: Queenstown–Fiordland–Catlins–Dunedin; Dunedin–Aoraki–Tekapo–Mount Sunday–Christchurch; Christchurch–Arthur's Pass–West Coast–Kaikōura–Picton; and Wellington–Tongariro–Taupō–Rotorua–Hobbiton–Waitomo–Auckland. Save each remote destination pin and screenshot the final junctions.
 
 **Network choice:** Spark has the slight terrestrial-rural advantage. One NZ becomes the more resilient single-SIM choice if the phone and plan qualify for One NZ Satellite Data, because selected apps include Google Maps and WhatsApp outside tower coverage; Waze is not listed. Satellite service needs a compatible phone, eligible plan/add-on and clear view of the sky, and is a backup rather than broadband.
 
@@ -503,11 +532,13 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 - Te Anau Glowworm Caves at 14:00 and Ata Whenua at 17:00 — 29 Dec.
 - Wētā Workshop — morning of 5 Jan.
 - Rotorua trial flight — 7 Jan, with a useful weather/rebooking policy.
-- Hobbiton Movie Set — morning of 8 Jan.
+- Wai-O-Tapu — target 08:30 entry on 7 Jan; choose terms that remain workable beside the weather-dependent trial flight.
+- Hobbiton Movie Set — earliest practical morning departure on 8 Jan.
+- Waitomo Glowworm Cave — target about 14:30 on 8 Jan after Hobbiton and lunch; book only after the Hobbiton time is secured.
 
 ### Included without advance booking
 
-- Arrowtown Chinese Settlement; Crown Range; Cardrona; Wānaka lakefront; Kawarau gorge; Te Anau Bird Sanctuary; optional Lake Gunn; Bluff Hill; Stirling Point; E Hayes/Burt Munro collection; Slope Point; Curio Bay; McLean Falls; Nugget Point; Lindis Pass; conditional Hooker Valley; Tekapo; Mount John; Mount Sunday/Edoras; Air Force Museum; Arthur's Pass; Greymouth; Punakaiki; optional Cape Foulwind; Kaikōura Point Kean; Ōhau Point; Te Papa; Kaitoke/Rivendell; Taranaki Falls; Tawhai Falls/Gollum's Pool; Huka Falls; Aratiatia release; Redwoods and optional Hamilton Gardens.
+- Arrowtown Chinese Settlement; Crown Range; Cardrona; Wānaka lakefront; Kawarau gorge; Te Anau Bird Sanctuary; optional Lake Gunn; Bluff Hill; Stirling Point; E Hayes/Burt Munro collection; Slope Point; Curio Bay; McLean Falls; Nugget Point; Lindis Pass; conditional Hooker Valley; Tekapo; Mount John; Mount Sunday/Edoras; Air Force Museum; Arthur's Pass; Greymouth; Punakaiki; optional Cape Foulwind; Kaikōura Point Kean; Ōhau Point; Te Papa; optional Mount Victoria/Hobbit's Hideaway; Harcourt Park/Isengard; Hutt River/Anduin; Kaitoke/Rivendell; timing-dependent Rangitīkei Gorge/Anduin; Taranaki Falls; split-option Mangawhero Falls; Tawhai Falls/Gollum's Pool; Huka Falls; Aratiatia release; Redwoods; and Hamilton Gardens as a strict on-time stretch/fallback.
 - Clay Cliffs is deliberately removed from the active plan to pay back fatigue from the Catlins and protect the New Year's Eve arrival.
 - Tasman Glacier View is deliberately removed because the 31 December Aoraki window can safely support Hooker Valley or a shortened version, not two separate walks.
 
@@ -542,7 +573,9 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 - [ ] Wētā Workshop.
 - [ ] Rotorua trial flight.
 - [ ] Te Puia evening/Te Pō experience.
+- [ ] Wai-O-Tapu, target 08:30 on 7 Jan.
 - [ ] Hobbiton.
+- [ ] Waitomo Glowworm Cave, target about 14:30 on 8 Jan after an early Hobbiton booking.
 
 ## Route search list
 
@@ -592,20 +625,28 @@ Copy these exact names into Google Maps in sequence:
 42. Bluebridge Cook Strait Ferry Picton vehicle check-in — follow the private confirmation for the exact entrance
 43. Bluebridge Wellington vehicle terminal
 44. Museum of New Zealand Te Papa Tongarewa, 55 Cable Street, Wellington
-45. Wētā Workshop, 1 Weka Street
-46. Kaitoke Regional Park Rivendell car park
-47. Whakapapa Village Visitor Centre
-48. Sky Waka Gondola, Whakapapa
-49. Tawhai Falls
-50. Aratiatia Rapids
-51. Huka Falls
-52. Redwoods – Whakarewarewa Forest, Long Mile Road
-53. Rotorua Airport
-54. Te Puia, Hemo Road, Rotorua
-55. Hobbiton Movie Set Tours, 501 Buckland Road
-50. Hamilton Gardens
-51. Auckland International Airport
+45. Mount Victoria Lookout, Wellington
+46. Hobbit's Hideaway, Mount Victoria, Wellington
+47. Wētā Workshop, 1 Weka Street
+48. Harcourt Park, Akatarawa Road, Upper Hutt
+49. Poet's Park, Upper Hutt — Hutt River / Anduin
+50. Kaitoke Regional Park Rivendell car park
+51. Rangitīkei River Gorge viewpoint — GPS -39.7047, 175.97
+52. Whakapapa Village Visitor Centre
+53. Mangawhero Falls, Ohakune Mountain Road
+54. Sky Waka Gondola, Whakapapa
+55. Tawhai Falls
+56. Aratiatia Rapids
+57. Huka Falls
+58. Wai-O-Tapu Thermal Wonderland
+59. Redwoods – Whakarewarewa Forest, Long Mile Road
+60. Rotorua Airport
+61. Te Puia, Hemo Road, Rotorua
+62. Hobbiton Movie Set Tours, 501 Buckland Road
+63. Waitomo Glowworm Caves, 39 Waitomo Village Road
+64. Hamilton Gardens — strict on-time stretch or Waitomo fallback
+65. Auckland International Airport
 
 ---
 
-**Version:** 16 December 2026 — active Bluff–Catlins–Dunedin route with booked South Island accommodation except Christchurch, protected seated lunches, exact drive-to destinations and confirmed transport anchors. Holiday schedules, road conditions and tour availability still require live confirmation before payment.
+**Version:** 16 December 2026 — active Bluff–Catlins–Dunedin route plus a two-driver North Island expansion through Isengard, Hutt and Rangitīkei Anduin locations, split-option Mangawhero Falls, Wai-O-Tapu and Waitomo; protected seated lunches, exact drive-to destinations and confirmed transport anchors. Holiday schedules, road conditions and tour availability still require live confirmation before payment.
