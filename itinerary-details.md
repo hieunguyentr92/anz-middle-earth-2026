@@ -23,7 +23,7 @@
 
 ### Book immediately
 
-1. **Accommodation:** Queenstown, Fiordland Hotel (27–28 Dec), Te Anau Lakefront Backpackers (28–29 Dec), Invercargill, Dunedin, Kimbell, Westport and Picton are booked. Reconcile Dunedin's exact room/rate terms, then book Christchurch, Wellington, National Park/Whakapapa, Taupō, Rotorua and Auckland Airport using the live 25 December shortlist below. Lake Tekapo remains a visit rather than an overnight. `MASTER-TRIP-STATE.md` is authoritative for booking status.
+1. **Accommodation:** all 15 nights from 25 December through 9 January are confirmed across 14 properties. Do not book another hotel unless deliberately replacing an existing reservation. The remaining operational checks are the Park Hotel's three-adult occupancy, Ramada's arrival-evening lockbox PIN/instructions and Scenic Dunedin's limited NZD 35 parking. Lake Tekapo remains a visit rather than an overnight. `MASTER-TRIP-STATE.md` is authoritative for booking status.
 2. **Peak attractions:** replace the declined/cancelled Glenorchy/Paradise LOTR request first, then book Milford cruise, Te Anau Glowworm Caves, Ata Whenua, Wētā Workshop, Rotorua trial flight, Te Puia evening experience and the 45-minute Waitomo Glowworm Cave tour. Register the official Hobbiton live-availability alert immediately: the official 18 Dec check for three people showed all 8 Jan Signature, Lunch Combo and Second Breakfast inventory fully booked. Wai-O-Tapu accepts walk-ins and is lower booking risk. Deer Park is now inside its seven-day window but still requires the assigned rental plate/make/model.
 
 ### Transport already settled
@@ -50,7 +50,7 @@ Live-policy notes checked 18 Dec: Southern Discoveries displayed 28 Dec Nature C
 
 - Tongariro Alpine Crossing shuttle: only book when the group wants the full 19.4 km hike and the weather window is credible.
 - Generic city attractions and optional short walks.
-- Optional Queenstown activities: Shotover Jet, Nevis Swing and Skyline. Do not let these displace the six core bookings.
+- Skyline Gondola + three Luge rides is now planned for 27 Dec morning. Shotover Jet remains a complete 26 Dec alternative that replaces Wānaka/Cardrona/Crown Range; Nevis Swing remains optional. Do not stack these onto already full days.
 
 ### Resolve before treating the route as locked
 
@@ -93,7 +93,7 @@ Christmas Day is an airport-transfer day, not a sightseeing day. The Scoot arriv
 | 12:10 | Friend's scheduled Scoot arrival at Sydney T1. Follow the transfer instructions applicable to the separately booked Qantas sector and be prepared for Australian border formalities if airside transfer is not accepted. |
 | By 13:05 | Both passengers should be at the correct Qantas international check-in area with boarding passes and travel documents. Do not leave the airport. |
 | 16:05–21:05 | **QF123 Sydney → Queenstown.** |
-| After Queenstown arrival | Complete New Zealand entry formalities and take a taxi/rideshare to **Ramada Remarkables Park, 24 Hawthorne Drive**. The Executive King Studio is confirmed. The Booking.com 22:00–23:00 request was not guaranteed, so obtain the hotel's written late-arrival/lockbox procedure before travel. Do not collect the rental; it begins tomorrow. |
+| After Queenstown arrival | Complete New Zealand entry formalities and take a taxi/rideshare to **Ramada Remarkables Park, 24 Hawthorne Drive**. The Executive King Studio is confirmed and paid. The hotel confirmed an external after-hours lockbox and will send its PIN/instructions to the registered email on the evening of arrival; check the email before leaving Queenstown Airport. Do not collect the rental; it begins tomorrow. |
 
 **Overnight:** **Ramada Hotel & Suites by Wyndham, Remarkables Park Queenstown — booked, Executive King Studio, 25–27 December.**
 **Fixed anchor:** QF123.  
@@ -128,7 +128,9 @@ This deliberately absorbs Crown Range, Cardrona and Wānaka early in the trip, f
 **Priority target:** Deer Park Heights, with a booking/registration dependency rather than a guaranteed slot.
 **Cut order:** Wānaka Tree → Kawarau → Cardrona exterior. Never cut lunch, safe driving or Deer Park.
 
-**Deer Park fallback:** if same-day booking fails or Omega does not approve the access road, keep the Wānaka loop, take a longer Kawarau/Arrowtown stop and use Skyline after returning to Queenstown. Shotover Jet fits only by dropping Wānaka; Nevis Swing remains too remote.
+**Deer Park fallback:** if same-day booking fails or Omega does not approve the access road, keep the Wānaka loop and take a longer Kawarau/Arrowtown stop. Skyline is already planned for tomorrow morning; do not duplicate it tonight. Nevis Swing remains too remote.
+
+**Shotover Jet alternative — choose instead of the Wānaka loop, not in addition:** after breakfast, use Arrowtown until about 10:35, drive to the Shotover Jet River Base at 3 Arthurs Point Road for an approximately 11:30 departure and check in 30 minutes beforehand. Allow about one hour total when self-driving, then take a proper 12:30–13:30 lunch before Kawarau and Deer Park. This low-walking thrill branch costs NZD 199 per adult and deletes Crown Range Summit, Cardrona Hotel, Wānaka lunch and both Wānaka viewpoints. Use it only if both travellers actively prefer high-speed canyon riding to the scenic road loop.
 
 ## Day 3 — Sunday 27 December: Glenorchy and Paradise LOTR day
 
@@ -136,9 +138,10 @@ Use a guided tour. Pure Glenorchy happens to transport guests in comfortable 4WD
 
 | Time | Plan |
 |---|---|
-| 08:00–08:45 | Breakfast and an unhurried start after the busy first sightseeing day. |
-| **09:00–10:45 · optional** | **Skyline Gondola morning slot.** Use a gondola-only visit for the drive-to-style elevated view, or add only a small number of luge rides. Morning is better than stacking Skyline after the LOTR tour. Confirm the exact 27 December holiday hours and ticket session before payment. |
-| 11:00–12:15 | **Proper seated lunch in Queenstown.** Preserve this even if Skyline runs late. |
+| 07:45–08:25 | Breakfast, check out and load the car. Keep the start efficient: the first practical Luge window and a proper lunch both need protection. |
+| 08:25–08:45 | **Ramada → [`Skyline Queenstown Base Terminal`](https://www.google.com/maps/search/?api=1&query=Skyline+Queenstown+Base+Terminal%2C+Brecon+Street%2C+Queenstown).** Use the multi-storey car park behind the Gondola base. |
+| **08:45–10:40** | **Planned Skyline Gondola + 3 Luge Rides.** Gondola opens 09:00 and Luge 09:30 on 27 Dec. Use the first practical booked ride window; allow for holiday queues and leave the top by 10:40 even if one ride remains. The checked adult package is NZD 99 each and official online changes/cancellations require at least 48 hours. |
+| 11:00–12:15 | **Proper seated lunch in Queenstown.** This is protected; Skyline does not run into lunch. |
 | 12:15–13:00 | Return to the hotel or operator area, use toilets and reset before the tour. |
 | 13:15 | Reach the operator's Queenstown meeting point. |
 | **Target 13:30–18:00** | **Replacement Glenorchy/Paradise guided LOTR tour — urgently rebook.** The Experience Oz request for All About Paradise was declined as unavailable, then cancelled with a refund submitted. Do not treat the old session as held. Seek a guided scenic/film-location tour with short walking and Paradise/Arcadia-style access; tell the operator about the group's preference for minimal walking. |
@@ -150,7 +153,7 @@ Use a guided tour. Pure Glenorchy happens to transport guests in comfortable 4WD
 
 **Overnight:** Te Anau.
 
-**Must-do:** guided LOTR landscapes.  
+**Must-do:** Skyline Gondola + three Luge rides in the morning, then guided LOTR landscapes.
 **Weather fallback:** Queenstown indoor/rest afternoon; ask the operator about moving the tour.
 
 ## Day 4 — Monday 28 December: Milford Road + Milford Sound cruise
@@ -519,22 +522,22 @@ This keeps the same Rotorua → Waitomo → Auckland route while giving Howard a
 
 | Nights | Base | Booking logic |
 |---|---|---|
-| 25–26 Dec | **Ramada Remarkables Park, Queenstown — BOOKED** | Executive King Studio for two, 25–27 Dec; total **NZ$879.76**, Booking.com auto-charge pending. Free cancellation through 23 Dec 23:59 NZDT; NZ$439.88 from 24 Dec. NZ$300 refundable card deposit. Late-arrival instructions still require direct written confirmation. |
+| 25–26 Dec | **Ramada Remarkables Park, Queenstown — BOOKED/PAID** | Executive King Studio for two, 25–27 Dec; total **NZD 879.76 paid**. Check-in 14:00–22:00 and checkout by 10:00. The hotel confirmed after-hours lockbox access and will email the PIN/instructions on the arrival evening. Parking is limited and subject to availability. |
 | 27–28 Dec | **Fiordland Hotel, Te Anau — BOOKED** | Standard Room for two; paid **AUD 337.91**; check-in after 15:00 and checkout before 10:00. The booking is non-refundable and non-amendable. Free Wi-Fi and parking are included. Positions Milford. |
 | 28–29 Dec | **Te Anau Lakefront Backpackers — BOOKED** | Double Room with Private Bathroom for two; **NZD 166**; check-in 14:00–20:00 and checkout by 10:00. No meal plan. Cancellation now costs the full NZD 166. Retains Glowworms/Ata Whenua before moving south. |
-| 29 Dec | **Tower Lodge Motel, Invercargill — BOOKED** | The crucial repositioning night that turns 30 December into a genuine Bluff–Catlins day. |
-| 30 Dec | Scenic Hotel Dunedin City, 1 night — **BOOKED** | Recovery-only overnight after the Catlins; no city sightseeing is promised. Confirm the limited NZD 35 onsite parking separately. |
+| 29 Dec | **Tower Lodge Motel, Invercargill — BOOKED** | Deluxe One-Bedroom Apartment for two; NZD 182 payable at the property; check-in 14:00–21:00 and checkout 07:30–10:00. Free cancellation through 27 Dec 23:59; full charge from 28 Dec. |
+| 30 Dec | **Scenic Hotel Dunedin City — BOOKED/PAID** | Two Double Beds for two; **AUD 127.63 paid through Agoda**; check-in after 14:00 and checkout before 10:00. Now non-refundable. Recovery-only overnight after the Catlins; no city sightseeing is promised. Parking was requested but remains unconfirmed; limited onsite parking is NZD 35. |
 | 31 Dec | **Mt Dobson Motel, Kimbell — BOOKED** | Family Studio, NZD 230; free cancellation before 23:59 on 28 Dec; check-in ends 21:00. Kimbell is the settled route/value choice over Ōmarama. |
-| 1 Jan | Christchurch, 1 night | **Not booked.** Pavilions remains the best operational fit. Live 25 Dec logged-in Agoda check: Executive Spa Studio AUD 177–178 for two, one room at that price, free cancellation through 28 Dec 23:59 local, pay nothing until 27 Dec, free parking and 24-hour reception. Booking.com was AUD 192 for the same room/date. Recheck the final checkout total because inventory is not held. |
-| 2 Jan | Westport, 1 night | Enables Arthur's Pass, Greymouth and Punakaiki. Live search found several private-room/motel options around NZ$135–167; choose parking, late check-in and refundable terms over a tiny headline saving. |
-| 3 Jan | Picton, 1 night | Essential for the 06:45 vehicle check-in closure; choose easy terminal access and parking. |
+| 1 Jan | **Pavilions Hotel Christchurch — BOOKED/PAID** | Executive Spa Studio for two; **AUD 177.96 paid through Agoda**; check-in after 14:00 and checkout before 10:00. Parking and 24-hour reception are included benefits. Free cancellation applies before 27 Dec; 79% refund from 27 Dec and no refund from 28 Dec. Bedding/quiet-room requests remain subject to availability. |
+| 2 Jan | **Buller Court on Palmerston, Westport — BOOKED/PAID** | Basic Studio for two; **AUD 119.47 paid** through a restrictive Booking.com Partner Offer; check-in 14:00–21:00 and checkout by 10:00. Double and single beds. Free cancellation through 31 Dec 23:59; full charge from 1 Jan. |
+| 3 Jan | **AAA Marlin Motel, Picton — BOOKED** | Queen Studio for two; NZD 185, Booking.com charge pending; check-in 14:00–20:00 and checkout by 10:00. Arrival 17:15–18:00 is approved. Early key return and parking were requested for the 06:45 ferry check-in. |
 | 4 Jan | **Apollo Lodge, Wellington — BOOKED** | Booking.com Twin Studio for three adults, **AUD 150.33 / NZD 181.80**; no payment recorded at the 25 Dec check. Arrival 19:00–20:00 is approved. Queen and single beds, a quiet room and parking were requested. Free cancellation through 1 Jan 23:59; full charge from 2 Jan. Budget for the disclosed 2% card fee and NZD 500 refundable damage deposit. The direct Edwardian Twin is a different upstairs room and is not booked. |
-| 5 Jan | National Park/Whakapapa, 1 night | **Not booked.** The Park Hotel Ruapehu remains preferred. The official engine showed a Family or Quad Mezzanine for three at **NZD 200**, free cancellation before 3 Jan and book-now/pay-later terms. That effectively ties Booking.com's AUD 165 flexible Quad, so book direct for easier amendments. The restrictive AUD 155 Booking.com partner offer remains a false economy. Free parking and the onsite restaurant/bar protect the planned late proper dinner. |
-| 6 Jan | Taupō, 1 night | **Not booked.** Finlay Jack's private-bath Triple remains the value choice, but book through **Booking.com at AUD 155**, not direct: the official engine showed the same three-single ensuite room at NZD 199 (about AUD 165). Booking.com showed free cancellation before 4 Jan and payment 2 Jan. Hostel/noise and late-arrival caveats remain. ASURE Ascot's AUD 260 one-bedroom apartment remains the genuine comfort upgrade. |
-| 7 Jan | Rotorua, 1 night | **Not booked.** Agoda's PURE Motel Family Suite Multi-space remains the live winner at **AUD 168** for three, one queen plus one single, free cancellation through 31 Dec 23:59 local, pay nothing until 30 Dec and free parking. The official Rotorua booking page showed no suitable three-adult direct inventory for 7–8 Jan. Booking.com's three-bed Family Suite was AUD 216. |
-| 8 Jan | Auckland Airport, 1 night | **Not booked.** Book Airport Goldstar's official-site **Flexible Deluxe Suite direct at NZD 154** for three. It is about AUD 128 before or AUD 131 after the disclosed 3% credit-card surcharge and retains free cancellation at least two days before check-in. This narrowly improves Booking.com's AUD 135/cancel before 6 Jan and materially improves Agoda's cancellation deadline despite its AUD 132 price. The official NZD 100 deposit policy applies. The shuttle is irrelevant because the Omega car is returned at 08:15 on 9 Jan. |
+| 5 Jan | **The Park Hotel Ruapehu, National Park — BOOKED/PAID** | Family Mezzanine; **AUD 151.37 paid** through a restrictive Booking.com Partner Offer; check-in 14:00–20:30 and checkout by 10:00. Free cancellation through 3 Jan 23:59; full charge from 4 Jan. **The confirmation and manage page omit occupancy, so confirm explicitly that all three adults are accepted.** |
+| 6 Jan | **Finlay Jack's Backpackers, Taupō — BOOKED** | Triple Room with Bathroom for three; NZD 188, Booking.com charge pending; check-in 14:00–19:00 and checkout 08:00–10:00. Arrival request approved. Free cancellation through 3 Jan 23:59; full charge from 4 Jan. Contact the property if timing may exceed 19:00. |
+| 7 Jan | **PURE Motel, Rotorua — BOOKED/PAID** | Family Suite Multi-space for three; queen plus single; **AUD 168.82 paid through Agoda**; check-in after 14:00 and checkout before 10:00. Parking is included. Free cancellation applies before 1 Jan; 79% refund from 1 Jan and no refund from 2 Jan. |
+| 8 Jan | **Airport Gold Star Motel, Auckland — BOOKED** | Deluxe Suite for three; NZD 150 payable at the property; check-in from 14:00 and checkout by 10:00. The arrival request was approved. Non-refundable and dates cannot be changed; 3% credit/overseas-card surcharge and NZD 100 refundable damage deposit apply. The shuttle is irrelevant because the Omega car is returned at 08:15. |
 
-Choose refundable rates with free parking where a car is held. For Queenstown, Christchurch, Westport and Wellington, compare the total including parking rather than the headline room price. Open hotel prices above were checked live on 25 December and are not held inventory. Using the direct/OTA mix above, the five North Island nights total about **AUD 763 before Goldstar's card surcharge or about AUD 767 after it**, subject to NZD/AUD conversion and the final payment-screen totals.
+All accommodation is now confirmed. Do not create duplicate reservations from the superseded pre-booking comparisons. The open accommodation checks are Park Hotel occupancy for three adults, Ramada's arrival-evening lockbox message, Scenic Dunedin parking and the scheduled/pending OTA charges noted above.
 
 ## Fuel plan
 
@@ -594,14 +597,14 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 
 ### Optional decisions, not missing work
 
-- **Shotover Jet:** best low-walking substitution in Queenstown if the group wants a thrill; shorten Arrowtown rather than stacking it on top of everything.
+- **Shotover Jet:** genuine low-walking thrill branch for 26 Dec at NZD 199 per adult, roughly 25 minutes on the water and about one hour total when self-driving. It replaces Wānaka, Cardrona and Crown Range; never stack it onto the default loop. Skyline already supplies a cheaper group thrill the following morning, so Shotover is worthwhile only for strong specific interest in the narrow-canyon jet experience.
 - **Kaituna River rafting:** 7 January 08:30 option from Ōkere Falls. It replaces Wai-O-Tapu and Redwoods, costs about NZD 135/adult at the checked official rate and requires fitness plus confidence in deep water despite accepting first-timers. Keep the default scenery branch if the whole group does not actively want Grade 5 rafting.
 - **Tongariro River Grade 3 rafting:** 6 January 09:00 whole-group alternative from 133 Atirau Road, Tūrangi. The official advertised price is NZD 209/adult and the experience occupies four hours. It replaces Taranaki Falls, Mangawhero Falls, Sky Waka and Tawhai Falls while preserving proper lunch, Aratiatia and Huka. Choose it over Kaituna only if everybody wants rafting but rejects Grade 5 intensity; exact-date inventory is unchecked.
 - **Waitomo Black Labyrinth:** 8 January solo split for Howard at the official advertised NZD 199/three-hour format. The wife and friend take an overlapping conventional 45-minute cave tour, then all three regroup for a late proper lunch. It requires cold-water, darkness, ladder and uneven-ground tolerance; Hamilton Gardens is shortened or cut first. Exact sessions are unchecked.
 - **Nevis Swing:** expensive and remote; only add it for strong specific interest.
 - **Fergburger:** flexible meal rather than a timed attraction.
 - **Charles catch-up:** tentative evening of 26 Dec; no venue or time is fixed.
-- **Skyline Gondola and stargazing:** useful only if energy, weather and group interest align.
+- **Skyline Gondola + three Luge rides:** planned for 27 Dec 08:45–10:40; book the NZD 99 adult package and protect the 10:40 hard stop. Stargazing remains optional only if energy, weather and sleep permit.
 
 ## Final booking checklist
 
@@ -616,12 +619,16 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 - [x] Te Anau Lakefront Backpackers confirmed for 28–29 Dec: Double Room with Private Bathroom, NZD 166, check-in 14:00–20:00; full cancellation charge now applies.
 - [x] Invercargill accommodation: Tower Lodge Motel, 29–30 Dec.
 - [x] New Year's Eve accommodation: Mt Dobson Motel, Kimbell, Family Studio, 31 Dec–1 Jan, NZD 230.
-- [ ] Remaining South Island accommodation: Christchurch 1 Jan only. Westport and Picton are booked; Picton protects the 06:45 ferry check-in.
-- [ ] Obtain Ramada's actual late-arrival/lockbox instructions; the automated 22:00–23:00 request response was not a guarantee.
+- [x] Remaining South Island accommodation: Scenic Dunedin, Mt Dobson Kimbell, Pavilions Christchurch, Buller Court Westport and AAA Marlin Picton are confirmed.
+- [x] North Island accommodation: Apollo Lodge Wellington, The Park Hotel National Park, Finlay Jack's Taupō, PURE Motel Rotorua and Airport Gold Star Auckland are confirmed.
+- [ ] Confirm that The Park Hotel's Family Mezzanine reservation accepts all three adults; occupancy is absent from both confirmation and manage-booking views.
+- [ ] Check the registered email on 25 Dec for Ramada's actual lockbox PIN/instructions; the hotel has confirmed the after-hours procedure.
+- [ ] Confirm Scenic Dunedin's limited NZD 35 onsite parking; the request is not a reserved bay.
 - [ ] Milford cruise.
 - [ ] Te Anau Glowworm Caves, 29 Dec 14:00.
 - [ ] Ata Whenua – Shadowland, 29 Dec 17:00; the live 25 Dec cinema timetable confirms this session.
 - [ ] Replacement Glenorchy/Paradise LOTR tour; the prior Experience Oz request was declined/cancelled and is not an active booking.
+- [ ] Skyline Queenstown, 27 Dec morning: Gondola + three Luge rides for two adults; target the first practical 09:30 Luge window and leave by 10:40.
 - [ ] Deer Park Heights: request the Omega registration early; the window is open and booking must otherwise be attempted immediately after pickup.
 - [ ] Written Omega approval for Deer Park Heights access, Slope Point Road, Rewcastle Road/McLean Falls, Nugget Point Road and Hakatere Potts Road.
 - [ ] Wētā Workshop.
