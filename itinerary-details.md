@@ -23,7 +23,7 @@
 
 ### Book immediately
 
-1. **Accommodation:** all 15 nights from 25 December through 9 January are confirmed across 14 properties. Do not book another hotel unless deliberately replacing an existing reservation. The remaining operational checks are the Park Hotel's three-adult occupancy, Ramada's arrival-evening lockbox PIN/instructions and Scenic Dunedin's limited NZD 35 parking. Lake Tekapo remains a visit rather than an overnight. `MASTER-TRIP-STATE.md` is authoritative for booking status.
+1. **Accommodation:** all 15 nights from 25 December through 9 January are confirmed across 14 properties. Do not book another hotel unless deliberately replacing an existing reservation. The remaining operational checks are the Park Hotel's three-adult occupancy, Ramada's reply plus arrival-evening lockbox PIN/instructions, and Scenic Dunedin's limited NZD 35 parking. Lake Tekapo remains a visit rather than an overnight. `MASTER-TRIP-STATE.md` is authoritative for booking status.
 2. **Peak attractions:** replace the declined/cancelled Glenorchy/Paradise LOTR request first, then book Milford cruise, Te Anau Glowworm Caves, Ata Whenua, Wētā Workshop, Rotorua trial flight, Te Puia evening experience and the 45-minute Waitomo Glowworm Cave tour. Register the official Hobbiton live-availability alert immediately: the official 18 Dec check for three people showed all 8 Jan Signature, Lunch Combo and Second Breakfast inventory fully booked. Wai-O-Tapu accepts walk-ins and is lower booking risk. Deer Park is now inside its seven-day window but still requires the assigned rental plate/make/model.
 
 ### Transport already settled
@@ -93,7 +93,7 @@ Christmas Day is an airport-transfer day, not a sightseeing day. The Scoot arriv
 | 12:10 | Friend's scheduled Scoot arrival at Sydney T1. Follow the transfer instructions applicable to the separately booked Qantas sector and be prepared for Australian border formalities if airside transfer is not accepted. |
 | By 13:05 | Both passengers should be at the correct Qantas international check-in area with boarding passes and travel documents. Do not leave the airport. |
 | 16:05–21:05 | **QF123 Sydney → Queenstown.** |
-| After Queenstown arrival | Complete New Zealand entry formalities and take a taxi/rideshare to **Ramada Remarkables Park, 24 Hawthorne Drive**. The Executive King Studio is confirmed and paid. The hotel confirmed an external after-hours lockbox and will send its PIN/instructions to the registered email on the evening of arrival; check the email before leaving Queenstown Airport. Do not collect the rental; it begins tomorrow. |
+| After Queenstown arrival | Complete New Zealand entry formalities and take a taxi/rideshare to **Ramada Remarkables Park, 24 Hawthorne Drive**. The Executive King Studio is confirmed and paid. A 25 Dec follow-up advised Ramada of the expected 22:15–22:45 arrival and asked how to add the car details after tomorrow's collection; its reply is pending. The hotel previously confirmed an external after-hours lockbox and will send its PIN/instructions to the registered email on the evening of arrival, so check the email before leaving Queenstown Airport. Do not collect the rental; it begins tomorrow. |
 
 **Overnight:** **Ramada Hotel & Suites by Wyndham, Remarkables Park Queenstown — booked, Executive King Studio, 25–27 December.**
 **Fixed anchor:** QF123.  
@@ -522,7 +522,7 @@ This keeps the same Rotorua → Waitomo → Auckland route while giving Howard a
 
 | Nights | Base | Booking logic |
 |---|---|---|
-| 25–26 Dec | **Ramada Remarkables Park, Queenstown — BOOKED/PAID** | Executive King Studio for two, 25–27 Dec; total **NZD 879.76 paid**. Check-in 14:00–22:00 and checkout by 10:00. The hotel confirmed after-hours lockbox access and will email the PIN/instructions on the arrival evening. Parking is limited and subject to availability. |
+| 25–26 Dec | **Ramada Remarkables Park, Queenstown — BOOKED/PAID** | Executive King Studio for two, 25–27 Dec; total **NZD 879.76 paid**. Check-in 14:00–22:00 and checkout by 10:00. The hotel confirmed after-hours lockbox access and will email the PIN/instructions on the arrival evening. A follow-up with the 22:15–22:45 arrival estimate and the post-collection car-detail question was sent on 25 Dec; reply pending. Parking is limited and subject to availability. |
 | 27–28 Dec | **Fiordland Hotel, Te Anau — BOOKED** | Standard Room for two; paid **AUD 337.91**; check-in after 15:00 and checkout before 10:00. The booking is non-refundable and non-amendable. Free Wi-Fi and parking are included. Positions Milford. |
 | 28–29 Dec | **Te Anau Lakefront Backpackers — BOOKED** | Double Room with Private Bathroom for two; **NZD 166**; check-in 14:00–20:00 and checkout by 10:00. No meal plan. Cancellation now costs the full NZD 166. Retains Glowworms/Ata Whenua before moving south. |
 | 29 Dec | **Tower Lodge Motel, Invercargill — BOOKED** | Deluxe One-Bedroom Apartment for two; NZD 182 payable at the property; check-in 14:00–21:00 and checkout 07:30–10:00. Free cancellation through 27 Dec 23:59; full charge from 28 Dec. |
@@ -537,7 +537,7 @@ This keeps the same Rotorua → Waitomo → Auckland route while giving Howard a
 | 7 Jan | **PURE Motel, Rotorua — BOOKED/PAID** | Family Suite Multi-space for three; queen plus single; **AUD 168.82 paid through Agoda**; check-in after 14:00 and checkout before 10:00. Parking is included. Free cancellation applies before 1 Jan; 79% refund from 1 Jan and no refund from 2 Jan. |
 | 8 Jan | **Airport Gold Star Motel, Auckland — BOOKED** | Deluxe Suite for three; NZD 150 payable at the property; check-in from 14:00 and checkout by 10:00. The arrival request was approved. Non-refundable and dates cannot be changed; 3% credit/overseas-card surcharge and NZD 100 refundable damage deposit apply. The shuttle is irrelevant because the Omega car is returned at 08:15. |
 
-All accommodation is now confirmed. Do not create duplicate reservations from the superseded pre-booking comparisons. The open accommodation checks are Park Hotel occupancy for three adults, Ramada's arrival-evening lockbox message, Scenic Dunedin parking and the scheduled/pending OTA charges noted above.
+All accommodation is now confirmed. Do not create duplicate reservations from the superseded pre-booking comparisons. The open accommodation checks are Park Hotel occupancy for three adults, Ramada's reply and arrival-evening lockbox message, Scenic Dunedin parking and the scheduled/pending OTA charges noted above.
 
 ## Fuel plan
 
@@ -622,7 +622,7 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 - [x] Remaining South Island accommodation: Scenic Dunedin, Mt Dobson Kimbell, Pavilions Christchurch, Buller Court Westport and AAA Marlin Picton are confirmed.
 - [x] North Island accommodation: Apollo Lodge Wellington, The Park Hotel National Park, Finlay Jack's Taupō, PURE Motel Rotorua and Airport Gold Star Auckland are confirmed.
 - [ ] Confirm that The Park Hotel's Family Mezzanine reservation accepts all three adults; occupancy is absent from both confirmation and manage-booking views.
-- [ ] Check the registered email on 25 Dec for Ramada's actual lockbox PIN/instructions; the hotel has confirmed the after-hours procedure.
+- [ ] Monitor Ramada's reply to the sent late-arrival/car-detail message, then check the registered email before leaving Queenstown Airport for the actual lockbox PIN/instructions.
 - [ ] Confirm Scenic Dunedin's limited NZD 35 onsite parking; the request is not a reserved bay.
 - [ ] Milford cruise.
 - [ ] Te Anau Glowworm Caves, 29 Dec 14:00.
