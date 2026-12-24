@@ -391,7 +391,24 @@ This uses the authorised second driver after Omega has sighted her licence. Howa
 **Weather fallback:** if Sky Waka is closed, preserve lunch, Tawhai Falls and the 16:00 Aratiatia release; arrive Taupō earlier.
 **Optional major substitution:** the full 19.4 km Alpine Crossing deletes this entire plan and requires a shuttle, suitable weather and willing participants; it is not the default.
 
-## Day 14 — Thursday 7 January: Wai-O-Tapu + Rotorua forest + trial flight + Te Puia
+## Day 14 — Thursday 7 January: Wai-O-Tapu + Redwoods **or** Kaituna rafting → trial flight + Te Puia
+
+The morning now has two mutually exclusive branches. **Do not stack them.** The default branch preserves colourful geothermal scenery and an easy forest stop; the rafting branch is the higher-adrenaline, lower-walking alternative and still protects lunch, the trial flight and Te Puia.
+
+### Optional Kaituna rafting branch — not booked
+
+| Time | Plan |
+|---|---|
+| 06:15–06:35 | Quick breakfast, check-out and load the car. |
+| **06:35–08:10** | **Taupō → [`Kaituna Cascades, 18 Okere Falls Road`](https://www.google.com/maps/search/?api=1&query=Kaituna+Cascades%2C+18+Okere+Falls+Road%2C+New+Zealand).** Allow about 1 h 35 and arrive 15 minutes before the advertised summer departure. |
+| **08:30–10:30** | **Optional Kaituna River Grade 5 rafting:** advertised NZD 135/adult and roughly two hours total, including 50–60 minutes on the river, 14 rapids and the 7 m Tutea Falls. Exact 7 January inventory is not held. First-timers may join, but this remains a genuine Grade 5 activity: participants must be fit, comfortable floating in deep water, within the 120 kg limit and willing to paddle/follow commands. |
+| 10:30–11:05 | Change, reset and drive toward Rotorua. |
+| **11:15–12:15** | **Proper seated lunch in Rotorua.** |
+| 12:15 onward | Rejoin the common trial-flight, hotel and Te Puia schedule below. |
+
+**Branch rule:** choosing rafting deletes Wai-O-Tapu and the Redwoods for this trip. If the friend dislikes water, active paddling or capsize/fall-out risk—not merely walking—keep the default branch.
+
+### Default scenery branch
 
 | Time | Plan |
 |---|---|
@@ -549,6 +566,7 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 ### Optional decisions, not missing work
 
 - **Shotover Jet:** best low-walking substitution in Queenstown if the group wants a thrill; shorten Arrowtown rather than stacking it on top of everything.
+- **Kaituna River rafting:** 7 January 08:30 option from Ōkere Falls. It replaces Wai-O-Tapu and Redwoods, costs about NZD 135/adult at the checked official rate and requires fitness plus confidence in deep water despite accepting first-timers. Keep the default scenery branch if the whole group does not actively want Grade 5 rafting.
 - **Nevis Swing:** expensive and remote; only add it for strong specific interest.
 - **Fergburger:** flexible meal rather than a timed attraction.
 - **Charles catch-up:** tentative evening of 26 Dec; no venue or time is fixed.
@@ -645,13 +663,14 @@ Copy these exact names into Google Maps in sequence:
 57. Huka Falls
 58. Wai-O-Tapu Thermal Wonderland
 59. Redwoods – Whakarewarewa Forest, Long Mile Road
-60. Rotorua Airport
-61. Te Puia, Hemo Road, Rotorua
-62. Hobbiton Movie Set Tours, 501 Buckland Road
-63. Waitomo Glowworm Caves, 39 Waitomo Village Road
-64. Hamilton Gardens — strict on-time stretch or Waitomo fallback
-65. Auckland International Airport
+60. Kaituna Cascades, 18 Okere Falls Road, Okere Falls — optional rafting branch
+61. Rotorua Airport
+62. Te Puia, Hemo Road, Rotorua
+63. Hobbiton Movie Set Tours, 501 Buckland Road
+64. Waitomo Glowworm Caves, 39 Waitomo Village Road
+65. Hamilton Gardens — strict on-time stretch or Waitomo fallback
+66. Auckland International Airport
 
 ---
 
-**Version:** 16 December 2026 — active Bluff–Catlins–Dunedin route plus a two-driver North Island expansion through Isengard, Hutt and Rangitīkei Anduin locations, split-option Mangawhero Falls, Wai-O-Tapu and Waitomo; protected seated lunches, exact drive-to destinations and confirmed transport anchors. Holiday schedules, road conditions and tour availability still require live confirmation before payment.
+**Version:** 25 December 2026 — active Bluff–Catlins–Dunedin route plus a two-driver North Island expansion through Isengard, Hutt and Rangitīkei Anduin locations, split-option Mangawhero Falls, Waitomo, and a mutually exclusive 7 January choice between Wai-O-Tapu/Redwoods and Kaituna rafting; protected seated lunches, exact drive-to destinations and confirmed transport anchors. Holiday schedules, road conditions and tour availability still require live confirmation before payment.
