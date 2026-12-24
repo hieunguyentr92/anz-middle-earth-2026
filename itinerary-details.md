@@ -24,7 +24,7 @@
 ### Book immediately
 
 1. **Accommodation:** Queenstown, Fiordland Hotel (27–28 Dec), Te Anau Lakefront Backpackers (28–29 Dec), Invercargill, Dunedin, Kimbell, Westport and Picton are booked. Reconcile Dunedin's exact room/rate terms, then book Christchurch, Wellington, National Park/Whakapapa, Taupō, Rotorua and Auckland Airport using the live 25 December shortlist below. Lake Tekapo remains a visit rather than an overnight. `MASTER-TRIP-STATE.md` is authoritative for booking status.
-2. **Peak attractions:** replace the declined/cancelled Glenorchy/Paradise LOTR request first, then book Milford cruise, Te Anau Glowworm Caves, Ata Whenua, Wētā Workshop, Rotorua trial flight, Te Puia evening experience and the 45-minute Waitomo Glowworm Cave tour. Register the official Hobbiton live-availability alert immediately: the official 18 Dec check for three people showed all 8 Jan Signature, Lunch Combo and Second Breakfast inventory fully booked. Wai-O-Tapu accepts walk-ins and is lower booking risk. Deer Park is handled separately because its booking window and rental-vehicle registration rule prevent normal advance booking.
+2. **Peak attractions:** replace the declined/cancelled Glenorchy/Paradise LOTR request first, then book Milford cruise, Te Anau Glowworm Caves, Ata Whenua, Wētā Workshop, Rotorua trial flight, Te Puia evening experience and the 45-minute Waitomo Glowworm Cave tour. Register the official Hobbiton live-availability alert immediately: the official 18 Dec check for three people showed all 8 Jan Signature, Lunch Combo and Second Breakfast inventory fully booked. Wai-O-Tapu accepts walk-ins and is lower booking risk. Deer Park is now inside its seven-day window but still requires the assigned rental plate/make/model.
 
 ### Transport already settled
 
@@ -37,7 +37,7 @@
 - Milford Sound cruise on 28 Dec.
 - Te Anau Glowworm Caves at 14:00 and Ata Whenua at 17:00 on 29 Dec; book both because the Invercargill drive depends on those sessions finishing on time.
 - Guided Glenorchy/Paradise LOTR tour on 27 Dec. The operator carries you in a comfortable 4WD van; you are not booking a self-drive or technical off-road experience. The tour also avoids taking the rental onto questionable unsealed/private approaches.
-- Deer Park Heights on 26 Dec: bookings open only seven days ahead, and the official instructions say rental-car users need the actual registration, make and model. Ask Omega whether it can provide the assigned car details before collection; otherwise attempt the booking immediately after the 08:15 pickup and use the documented fallback if sold out.
+- Deer Park Heights on 26 Dec: the booking window is open, but the official instructions require the actual registration, make and model. Ask Omega whether it can provide the assigned car details before collection; otherwise book immediately after the 08:15 pickup and use the documented fallback if sold out.
 - Wētā Workshop on the first practical 5 Jan tour. The 4 Jan ferry/airport/licence-verification sequence makes a same-day tour unrealistic.
 - Rotorua trial flight on 7 Jan, with a weather/rebooking policy.
 - Wai-O-Tapu for an 08:30 entry on 7 Jan. Use the colourful main thermal area and skip the separate 10:15 Lady Knox presentation; the trial-flight reporting time and proper lunch outrank completing every loop.
@@ -530,7 +530,7 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 
 ### Core activities to book
 
-- Deer Park Heights self-drive film locations and animal stops — target 26 Dec, but booking opens only seven days ahead and needs the rental-car registration/make/model.
+- Deer Park Heights self-drive film locations and animal stops — target 26 Dec; the booking window is open but the rental-car registration/make/model are mandatory.
 - Replacement guided Glenorchy/Paradise LOTR day — 27 Dec. The original Experience Oz request was declined, cancelled and sent for refund; no active tour is currently held.
 - Milford Sound nature cruise — 28 Dec.
 - Te Anau Glowworm Caves at 14:00 and Ata Whenua at 17:00 — 29 Dec.
@@ -571,9 +571,9 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 - [ ] Obtain Ramada's actual late-arrival/lockbox instructions; the automated 22:00–23:00 request response was not a guarantee.
 - [ ] Milford cruise.
 - [ ] Te Anau Glowworm Caves, 29 Dec 14:00.
-- [ ] Ata Whenua – Shadowland, 29 Dec 17:00.
+- [ ] Ata Whenua – Shadowland, 29 Dec 17:00; the live 25 Dec cinema timetable confirms this session.
 - [ ] Replacement Glenorchy/Paradise LOTR tour; the prior Experience Oz request was declined/cancelled and is not an active booking.
-- [ ] Deer Park Heights: request the Omega registration early; booking opens seven days ahead and otherwise must be attempted after pickup.
+- [ ] Deer Park Heights: request the Omega registration early; the window is open and booking must otherwise be attempted immediately after pickup.
 - [ ] Written Omega approval for Deer Park Heights access, Slope Point Road, Rewcastle Road/McLean Falls, Nugget Point Road and Hakatere Potts Road.
 - [ ] Wētā Workshop.
 - [ ] Rotorua trial flight.
