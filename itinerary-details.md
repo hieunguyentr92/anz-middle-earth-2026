@@ -391,6 +391,22 @@ This uses the authorised second driver after Omega has sighted her licence. Howa
 **Weather fallback:** if Sky Waka is closed, preserve lunch, Tawhai Falls and the 16:00 Aratiatia release; arrive Taupō earlier.
 **Optional major substitution:** the full 19.4 km Alpine Crossing deletes this entire plan and requires a shuttle, suitable weather and willing participants; it is not the default.
 
+### Alternative: Tongariro River Grade 3 rafting — not booked
+
+This is a **complete group alternative**, not an extra stop. Use it only if all three want rafting but consider the Grade 5 Kaituna branch too extreme. Choosing it deletes Taranaki Falls, Mangawhero Falls, Sky Waka and Tawhai Falls/Gollum's Pool.
+
+| Time | Plan |
+|---|---|
+| **07:45–08:30** | National Park → [`Tongariro River Rafting, 133 Atirau Road, Tūrangi`](https://www.google.com/maps/search/?api=1&query=Tongariro+River+Rafting%2C+133+Atirau+Road%2C+Turangi). Eat breakfast and check out before departure. |
+| **08:45** | Check in at the rafting base. The operator asks guests to arrive 15 minutes before the advertised summer departure. Exact 6 January inventory is not held. |
+| **09:00–13:00** | **Tongariro River Grade 3 rafting:** official advertised price NZD 209/adult, or NZD 627 for three; about four hours base-to-base, around two hours on the water and 60 Grade 3 rapids. Beginners are accepted, but active paddling, safety-command compliance and moderate fitness are still required. |
+| **13:15–14:15** | **Proper seated lunch in Tūrangi.** Change, warm up and eat before the northbound drive. |
+| 14:15–15:35 | Tūrangi → [`Aratiatia Rapids`](https://www.google.com/maps/search/?api=1&query=Aratiatia+Rapids%2C+Taupo), allowing summer margin. |
+| **16:00–16:25** | Preserve the scheduled **Aratiatia dam release**, subject to the official operating notice. Never enter the riverbed. |
+| 16:25–17:15 | Preserve [`Huka Falls`](https://www.google.com/maps/search/?api=1&query=Huka+Falls%2C+Taupo), then check in and have a proper Taupō dinner. |
+
+**Branch verdict:** credible whole-group weather/preference alternative. It is gentler than Kaituna, but costs more, occupies the entire morning and sacrifices the strongest Tongariro/LOTR landscape content. Do not book it merely as a rain fallback: ordinary rain does not necessarily cancel rafting, and exact-date availability and terms still require a live check.
+
 ## Day 14 — Thursday 7 January: Wai-O-Tapu + Redwoods **or** Kaituna rafting → trial flight + Te Puia
 
 The morning now has two mutually exclusive branches. **Do not stack them.** The default branch preserves colourful geothermal scenery and an easy forest stop; the rafting branch is the higher-adrenaline, lower-walking alternative and still protects lunch, the trial flight and Te Puia.
@@ -433,13 +449,26 @@ The morning now has two mutually exclusive branches. **Do not stack them.** The 
 |---|---|
 | 07:00–07:40 | Breakfast, check-out and load the car. |
 | 07:40–09:45 | **Current-inventory default: Rotorua → [`Waitomo Glowworm Caves, 39 Waitomo Village Road`](https://www.google.com/maps/search/?api=1&query=Waitomo+Glowworm+Caves%2C+39+Waitomo+Village+Road), about 150 km / allow just over 2 h.** |
-| **Target 10:15–11:00** | **Pre-booked Waitomo Glowworm Cave tour:** about 45 minutes through the cave and a silent glowworm-grotto boat ride. It includes stairs and no photography is permitted. Arrive according to the confirmation's check-in instruction. |
+| **Target 10:15–11:00** | **Planned Waitomo Glowworm Cave tour — not yet confirmed:** about 45 minutes through the cave and a silent glowworm-grotto boat ride. It includes stairs and no photography is permitted. Use the exact check-in instruction after a session is booked. |
 | 11:00–12:15 | Proper seated early lunch at Waitomo or Te Kūiti. Do not turn the fallback into another snack-only day. |
 | 12:15–13:45 | Waitomo → [`Hamilton Gardens`](https://www.google.com/maps/search/?api=1&query=Hamilton+Gardens%2C+New+Zealand), allow about 1 h 30. |
 | 13:45–15:15 | Explore one focused enclosed-garden cluster. Keep the visit adjustable for the friend's walking tolerance. |
 | 15:15–17:45 | Hamilton Gardens → Auckland Airport area with a driver reset and Friday-traffic margin. |
 | 18:30 onward | Check in at an airport-area hotel; refuel if required, confirm tomorrow's return route and repack. |
 | Evening | Early dinner, repack and complete online check-in when available. Do not drive into Auckland CBD simply to claim another stop. |
+
+### Solo split alternative: Black Labyrinth — not booked
+
+This keeps the same Rotorua → Waitomo → Auckland route while giving Howard a distinctive personal adventure without forcing the friend to participate.
+
+| Time | Plan |
+|---|---|
+| 07:00–09:45 | Keep the same breakfast, check-out and Rotorua → Waitomo drive. Continue to [`The Legendary Black Water Rafting Co., 585 Waitomo Caves Road`](https://www.google.com/maps/search/?api=1&query=The+Legendary+Black+Water+Rafting+Co%2C+585+Waitomo+Caves+Road%2C+Waitomo). |
+| **Target morning overlap** | **Howard:** check in 30 minutes early, then allow three hours for the NZD 199 Black Labyrinth. It combines glowworms, cave tubing, cold water and small waterfall jumps; moderate fitness and comfort with uneven ground, ladders and darkness are required. **Wife + friend:** take an overlapping conventional 45-minute Glowworm Cave tour and wait at the visitor facilities. Exact 8 January sessions must be checked together before either product is paid. |
+| **After both tours, about 13:15–14:15** | Regroup for a **late proper seated lunch** at Waitomo or Te Kūiti. Do not make the wife and friend wait through lunch. |
+| Afternoon | Continue toward Auckland. Hamilton Gardens becomes a short bonus only if both tours end on time and Friday traffic remains favourable; otherwise delete it immediately and protect the airport hotel. |
+
+**Split verdict:** stronger personal-adventure fit than asking the friend to raft. It is also more logistically demanding than the conventional group cave, so the two official session times must overlap cleanly. Hamilton Gardens is the first cut, not the airport-night buffer.
 
 **Hobbiton alert branch:** the official 18 Dec check found every 8 Jan Signature departure fully booked for three, and the Lunch Combo and Second Breakfast were also full. Register official live-availability alerts. If an alert produces an operator-confirmed morning session, restore the original Hobbiton → proper lunch → Waitomo sequence and drop Hamilton Gardens first. Do not buy an unconfirmed reseller request.
 
@@ -567,6 +596,8 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 
 - **Shotover Jet:** best low-walking substitution in Queenstown if the group wants a thrill; shorten Arrowtown rather than stacking it on top of everything.
 - **Kaituna River rafting:** 7 January 08:30 option from Ōkere Falls. It replaces Wai-O-Tapu and Redwoods, costs about NZD 135/adult at the checked official rate and requires fitness plus confidence in deep water despite accepting first-timers. Keep the default scenery branch if the whole group does not actively want Grade 5 rafting.
+- **Tongariro River Grade 3 rafting:** 6 January 09:00 whole-group alternative from 133 Atirau Road, Tūrangi. The official advertised price is NZD 209/adult and the experience occupies four hours. It replaces Taranaki Falls, Mangawhero Falls, Sky Waka and Tawhai Falls while preserving proper lunch, Aratiatia and Huka. Choose it over Kaituna only if everybody wants rafting but rejects Grade 5 intensity; exact-date inventory is unchecked.
+- **Waitomo Black Labyrinth:** 8 January solo split for Howard at the official advertised NZD 199/three-hour format. The wife and friend take an overlapping conventional 45-minute cave tour, then all three regroup for a late proper lunch. It requires cold-water, darkness, ladder and uneven-ground tolerance; Hamilton Gardens is shortened or cut first. Exact sessions are unchecked.
 - **Nevis Swing:** expensive and remote; only add it for strong specific interest.
 - **Fergburger:** flexible meal rather than a timed attraction.
 - **Charles catch-up:** tentative evening of 26 Dec; no venue or time is fixed.
@@ -599,6 +630,8 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 - [ ] Wai-O-Tapu, target 08:30 on 7 Jan.
 - [ ] Register official Hobbiton live-availability alerts for 8 Jan; current official Signature, Lunch Combo and Second Breakfast inventory is fully booked for three.
 - [ ] Waitomo Glowworm Cave, target a morning or late-morning 8 Jan session unless an official Hobbiton alert succeeds.
+- [ ] Decide whether 6 Jan stays with the Tongariro landscape default or uses the optional whole-group Grade 3 rafting branch; do not book both.
+- [ ] Decide whether 8 Jan remains the conventional group cave or uses the optional Black Labyrinth solo split; confirm overlapping official sessions before payment.
 
 ## Route search list
 
@@ -663,14 +696,16 @@ Copy these exact names into Google Maps in sequence:
 57. Huka Falls
 58. Wai-O-Tapu Thermal Wonderland
 59. Redwoods – Whakarewarewa Forest, Long Mile Road
-60. Kaituna Cascades, 18 Okere Falls Road, Okere Falls — optional rafting branch
-61. Rotorua Airport
-62. Te Puia, Hemo Road, Rotorua
-63. Hobbiton Movie Set Tours, 501 Buckland Road
-64. Waitomo Glowworm Caves, 39 Waitomo Village Road
-65. Hamilton Gardens — strict on-time stretch or Waitomo fallback
-66. Auckland International Airport
+60. Tongariro River Rafting, 133 Atirau Road, Tūrangi — optional 6 January Grade 3 branch
+61. Kaituna Cascades, 18 Okere Falls Road, Okere Falls — optional 7 January Grade 5 branch
+62. Rotorua Airport
+63. Te Puia, Hemo Road, Rotorua
+64. Hobbiton Movie Set Tours, 501 Buckland Road
+65. Waitomo Glowworm Caves, 39 Waitomo Village Road
+66. The Legendary Black Water Rafting Co., 585 Waitomo Caves Road — optional solo split
+67. Hamilton Gardens — strict on-time stretch or Waitomo fallback
+68. Auckland International Airport
 
 ---
 
-**Version:** 25 December 2026 — active Bluff–Catlins–Dunedin route plus a two-driver North Island expansion through Isengard, Hutt and Rangitīkei Anduin locations, split-option Mangawhero Falls, Waitomo, and a mutually exclusive 7 January choice between Wai-O-Tapu/Redwoods and Kaituna rafting; protected seated lunches, exact drive-to destinations and confirmed transport anchors. Holiday schedules, road conditions and tour availability still require live confirmation before payment.
+**Version:** 25 December 2026 — active Bluff–Catlins–Dunedin route plus a two-driver North Island expansion through Isengard, Hutt and Rangitīkei Anduin locations, split-option Mangawhero Falls, a complete 6 January Tongariro Grade 3 rafting alternative, a mutually exclusive 7 January choice between Wai-O-Tapu/Redwoods and Kaituna rafting, and an 8 January Waitomo Black Labyrinth solo split; protected seated lunches, exact drive-to destinations and confirmed transport anchors. Holiday schedules, road conditions and tour availability still require live confirmation before payment.
