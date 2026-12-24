@@ -19,6 +19,7 @@
 - The active trip starts with two travellers. The wife joins in Wellington on 4 January, making three.
 - The friend **cannot drive**, does not want long walks, and expects a proper seated lunch. Do not silently substitute packed food or snacks for lunch.
 - The primary renter is the only authorised South Island driver. The wife may drive only after Omega Wellington sights her physical licence on 4 January and confirms her as authorised.
+- Once Omega completes that Wellington licence check, North Island driving load is not a planning constraint: Howard and his wife intend to share the driving. Continue to use genuine breaks, but do not reject a worthwhile North Island stop merely because it lengthens a driving day.
 - Use a genuine driving break every 90–120 minutes. Safety, fixed transport and proper meals outrank optional stops.
 - Solo walks must return to the same parked car. The friend needs a safe waiting place, phone, water and preferably toilets/food.
 - The group prefers drive-to scenery, LOTR locations, wildlife, aviation and distinctive local experiences. Long walks are optional splits, not group requirements.
@@ -47,19 +48,19 @@
 | Night(s) | Base/property | State on 16 Dec | Decision/action |
 |---|---|---|---|
 | 25–27 Dec | Ramada Remarkables Park, Queenstown — Executive King Studio | **Confirmed** | Keep. Late-arrival/lockbox instructions still need written confirmation. |
-| 27–28 Dec | Fiordland-area booking | **Confirmed in the booking flow** | Exact property name, amount and cancellation terms must be reconciled from the confirmation email before publication. |
-| 28–29 Dec | Second Te Anau-area booking | **Confirmed in the booking flow** | Exact property name, amount and cancellation terms must be reconciled from the confirmation email before publication. The failed Arran request is not an active booking. |
+| 27–28 Dec | Fiordland Hotel, Te Anau — Standard Room | **Confirmed and paid; AUD 337.91** | Check-in after 15:00; checkout before 10:00. Non-refundable and non-amendable from 16 Dec; no-show charge is 100%. Free Wi-Fi and parking are included. |
+| 28–29 Dec | Te Anau Lakefront Backpackers — Double Room with Private Bathroom | **Confirmed; NZD 166** | Check-in 14:00–20:00; checkout by 10:00. Cancellation became NZD 166 from 23 Dec 00:00 local time. No meal plan. The failed Arran request is not active. |
 | 29–30 Dec | Tower Lodge Motel, Invercargill | **Confirmed** | Keep; supports the Bluff–Catlins day. |
 | 30–31 Dec | Scenic Hotel Dunedin City | **Confirmed by user on 16 Dec** | Keep. Exact room/rate/cancellation terms still need confirmation-email reconciliation. NZD 35 onsite parking is limited and requires separate confirmation. |
 | 31 Dec–1 Jan | Mt Dobson Motel, Kimbell — Family Studio | **Confirmed; NZD 230 / approx. AUD 190.49; AUD 0 paid at last check** | **Keep. This is the settled choice.** Free cancellation before 23:59 on 28 Dec; normal check-in 15:00–21:00; requested arrival 20:15–20:30. |
-| 1–2 Jan | Christchurch | **Not booked** | Urgent. Needs parking and late/easy check-in after Edoras. |
+| 1–2 Jan | Christchurch | **Not booked** | **Pavilions Executive Spa Studio is the current preferred live option:** AUD 192 flexible for two, free cancellation before 30 Dec, payment 28 Dec, free parking and 24-hour reception. Two rooms remained at the 18 Dec check. |
 | 2–3 Jan | Buller Court on Palmerston, Westport — Basic Studio | **Confirmed** | Advance-payment partner offer, about AUD 119; double and single beds. Planned arrival 19:15–20:00; parking and delay/key-collection procedure requested. |
 | 3–4 Jan | AAA Marlin Motel, Picton | **Confirmed** | Keep. Planned arrival 17:15–18:00; early departure about 06:00 for Bluebridge vehicle check-in. Early key-return procedure and parking requested. |
-| 4–5 Jan | Wellington | **Not booked** | Needs parking and access after ferry, airport meeting and Omega licence verification. |
-| 5–6 Jan | National Park/Whakapapa | **Not booked** | Supports Tongariro landscape day. |
-| 6–7 Jan | Taupō | **Not booked** | Recovery/proper dinner after Tongariro; positions Aratiatia/Huka. |
-| 7–8 Jan | Rotorua | **Not booked** | Supports trial flight, Redwoods and Te Puia. |
-| 8–9 Jan | Auckland Airport | **Not booked** | Essential protection for NZ105; avoid an Auckland-CBD morning transfer. |
+| 4–5 Jan | Wellington | **Not booked** | **Apollo Lodge Twin Studio is the current preferred live option:** AUD 150 for three, free cancellation before 2 Jan, payment 31 Dec, kitchenette and one free first-come parking bay. One room remained at the 18 Dec check. |
+| 5–6 Jan | National Park/Whakapapa | **Not booked** | **Adventure Lodge Double/Twin with private bathroom is the current preferred live option:** AUD 236 for three, free cancellation before 31 Dec and payment 29 Dec. The AUD 164 budget room has a shared bathroom. |
+| 6–7 Jan | Taupō | **Not booked** | **Lake Breeze ground-floor apartment is the current workable live option:** AUD 282 for three, free cancellation, one room remaining and free parking. Reception normally closes 19:00, so late arrival must be arranged. This is the weakest-value hotel night and deserves one more comparison before payment. |
+| 7–8 Jan | Rotorua | **Not booked** | **PURE Motel Deluxe Suite is the current preferred live option:** AUD 208 flexible for three, free cancellation before 4 Jan, prepayment before arrival and free parking. One flexible suite remained at the 18 Dec check. |
+| 8–9 Jan | Auckland Airport | **Not booked** | **Airport Gateway Triple Room is the current value option:** AUD 127 flexible for three, free cancellation before 6 Jan, no prepayment, three separate beds, free parking and complimentary airport shuttle. Six rooms remained at the 18 Dec check. Quality is basic; the hotel is chosen for logistics/value, not as a destination stay. |
 
 ### Locked Kimbell decision — do not lose this context
 
@@ -87,10 +88,10 @@
 | 9 · Sat 2 Jan | Christchurch/Air Force Museum → Arthur's Pass → Greymouth → Punakaiki → Westport | Proper alpine lunch and driver breaks protected. Cape Foulwind optional. |
 | 10 · Sun 3 Jan | Westport → Kaikōura lunch/Point Kean → Ōhau → Picton | Long cross-island positioning day; Picton arrival and dinner outrank extensions. |
 | 11 · Mon 4 Jan | Bluebridge → Wellington Airport → Omega licence verification | Only genuinely tight joining day. Ferry, airport meeting and licence sighting are fixed. |
-| 12 · Tue 5 Jan | Wellington/Wētā → Kaitoke/Rivendell → National Park | Wētā should be the first practical tour; avoid overloading Wellington. |
-| 13 · Wed 6 Jan | Tongariro landscape day → Taupō | Full Crossing only with suitable weather and group consent; use lower-walking volcanic alternatives otherwise. |
-| 14 · Thu 7 Jan | Taupō/Aratiatia/Huka → Rotorua trial flight + Redwoods/Te Puia | Trial flight needs weather/rebooking terms. |
-| 15 · Fri 8 Jan | Hobbiton → Auckland Airport | Morning Hobbiton preferred; sleep at airport. |
+| 12 · Tue 5 Jan | Wellington/Wētā → Harcourt Park/Isengard → Hutt River/Anduin → Kaitoke/Rivendell → Rangitīkei Gorge/Anduin → National Park | Two authorised drivers make the longer film-location spine reasonable. Protect a seated lunch; Rangitīkei is the first cut if Wētā or traffic runs late. |
+| 13 · Wed 6 Jan | Tongariro landscape day → Taupō | Full Crossing only with suitable weather and group consent. While Howard walks Taranaki Falls, the authorised second driver and friend may use the drive-to Mangawhero Falls option, then regroup for Sky Waka. |
+| 14 · Thu 7 Jan | Taupō → Wai-O-Tapu → Redwoods → Rotorua trial flight + Te Puia | Wai-O-Tapu adds the North Island's most colourful geothermal landscape on the direct road; use its short circuit and skip Lady Knox to protect lunch and the flight. |
+| 15 · Fri 8 Jan | Current-inventory branch: Waitomo Glowworm Cave → Hamilton Gardens → Auckland Airport; Hobbiton reinstated only if an alert succeeds | The official Hobbiton calendar was checked live for three people on 18 Dec: every Signature departure on 8 Jan was fully booked, as were the Lunch Combo and Second Breakfast. Register official live-availability alerts immediately, but do not leave the day empty waiting for a cancellation. Protect Waitomo, proper lunch, Hamilton Gardens and the airport hotel as the bookable fallback. |
 | 16 · Sat 9 Jan | Auckland → Sydney | Return car 08:15; NZ105 11:15; friend's Scoot 20:05. |
 
 ## Mobile coverage and navigation — checked 16 December 2026
@@ -100,7 +101,7 @@
 - Treat these as **intermittent/patchy corridors**: Crown Range/Cardrona, Lindis Pass and SH80 to Aoraki, SH73 through Arthur's Pass, Buller/West Coast highway sections, and Tongariro/Whakapapa away from the villages. Aoraki/Mount Cook Village advertises variable 4G, but the approach road and walks must not depend on it.
 - North Island urban and intercity coverage is materially easier: Wellington–Taupō–Rotorua–Hobbiton–Auckland is generally connected, with Tongariro National Park the important exception.
 - Waze has no true downloadable offline map. It may continue a route loaded while online, but live traffic, hazards and rerouting stop when data disappears. Use Waze only as the live layer.
-- Download Google Maps or Apple Maps offline for four blocks before departure: (1) Queenstown–Fiordland–Catlins–Dunedin, (2) Dunedin–Aoraki–Tekapo–Mount Sunday–Christchurch, (3) Christchurch–Arthur's Pass–West Coast–Kaikōura–Picton, and (4) Wellington–Tongariro–Taupō–Rotorua–Hobbiton–Auckland. Save exact pins and screenshots of remote junctions.
+- Download Google Maps or Apple Maps offline for four blocks before departure: (1) Queenstown–Fiordland–Catlins–Dunedin, (2) Dunedin–Aoraki–Tekapo–Mount Sunday–Christchurch, (3) Christchurch–Arthur's Pass–West Coast–Kaikōura–Picton, and (4) Wellington–Tongariro–Taupō–Rotorua–Hobbiton–Waitomo–Auckland. Save exact pins and screenshots of remote junctions.
 - If choosing one ordinary terrestrial network, Spark is the slight rural-coverage preference. If the phone and plan are eligible, **One NZ is the more resilient trip choice** because its satellite service supports selected apps including Google Maps and WhatsApp outside tower coverage. Waze is not listed as satellite-supported. One NZ Satellite Data is included on selected plans or available as a NZD 20/month add-on for current Travel/Prepay plans; it needs clear sky and a compatible phone.
 - Do not treat any consumer phone as an emergency beacon. Tell someone the remote-day route, keep the vehicle on the planned road, carry water and retain the operator/rental emergency numbers offline.
 
@@ -110,15 +111,17 @@ Do not mark an attraction booked until its confirmation is seen.
 
 | Activity | Intended date | State | Rule |
 |---|---|---|---|
-| Deer Park Heights | 26 Dec | **Not confirmed** | Opens seven days ahead and needs actual vehicle registration/make/model. |
-| Glenorchy/Paradise guided LOTR | 27 Dec | **Not confirmed** | Core booking; guided access is deliberate. |
-| Milford Sound nature cruise | 28 Dec | **Not confirmed** | Core fixed booking. |
-| Te Anau Glowworm Caves | 29 Dec, 14:00 | **Not confirmed** | Timed anchor. |
-| Ata Whenua – Shadowland | 29 Dec, 17:00 | **Not confirmed** | Timed anchor before Invercargill transfer. |
-| Wētā Workshop | 5 Jan | **Not confirmed** | First practical Wellington slot. |
-| Rotorua trial flight | 7 Jan | **Not confirmed** | Require useful weather/rebooking policy. |
-| Te Puia/Te Pō | 7 Jan | **Not confirmed** | Evening option; do not conflict with trial flight. |
-| Hobbiton Movie Set | 8 Jan | **Not confirmed** | Prefer morning tour. |
+| Deer Park Heights | 26 Dec | **Not yet bookable** | Official price NZD 75/car; 07:00–21:00 summer access. Booking opens seven days ahead, capacity is capped at 80 cars/day and the form needs the actual rental registration/make/model. Book immediately after Omega supplies the assigned car details. |
+| Glenorchy/Paradise guided LOTR | 27 Dec | **Not booked — prior Experience Oz request declined and cancelled** | Core booking; guided access is deliberate. Refund request was submitted to the original payment method, with 5–10 business days quoted. Secure a replacement operator/session. |
+| Milford Sound nature cruise | 28 Dec | **Not confirmed — book now** | Southern Discoveries' official engine displayed 28 Dec at NZD 179/adult and the Nature Cruise product normally has 10:30, 12:45 and 13:30 departures; the exact 12:45 inventory still needs checkout verification. Direct cancellation/amendment is free until 24 hours before departure. |
+| Te Anau Glowworm Caves | 29 Dec, 14:00 | **Not confirmed — book now** | Direct price starts NZD 154/adult; duration 2.5 h; arrive 30 min early; direct bookings are refundable until 24 h before departure. Exact 14:00 inventory still needs the live checkout. |
+| Ata Whenua – Shadowland | 29 Dec, 17:00 | **Not confirmed — low cost but timed** | Official price NZD 14/adult; film runs 32 min. Summer schedule normally includes 17:00, 18:00 and 19:00, but the exact 29 Dec timetable still needs confirmation. |
+| Wētā Workshop | 5 Jan | **Not confirmed — book now** | First practical Wellington slot. The official peak-period schedule runs daily 07:45–20:45 from 19 Dec–10 Jan; tour is about 90 min and high-season sessions can fill. |
+| Rotorua trial flight | 7 Jan | **Not confirmed — contact operator** | Rotorua Aero Club lists NZD 250 for a 30-minute C172 flight plus briefing, with one participant at the controls and up to two rear-seat companions. Confirm weather/rebooking terms before payment. |
+| Te Puia/Te Pō | 7 Jan | **Not confirmed — book after flight time** | Te Pō starts 17:30 at NZD 203; the Te Pō Combo starts 16:00 at NZD 290 and adds the guided geothermal visit. Official changes/cancellations require at least 48 h. Do not conflict with the flight. |
+| Wai-O-Tapu Thermal Wonderland | 7 Jan | **Not confirmed — can wait** | Official opening is 08:30–16:30, last entry 15:00. The operator says walk-ins are accepted and the park does not sell out; use an 08:30 arrival and the short circuit, skipping the separate 10:15 Lady Knox presentation. |
+| Hobbiton Movie Set | 8 Jan | **Not booked — official inventory currently fully booked** | Live official check on 18 Dec for three adults found every 8 Jan Signature departure fully booked. The Tour + Lunch Combo and Second Breakfast were also fully booked. Register official live-availability alerts; do not prepay a reseller unless the exact operator-confirmed session is shown. |
+| Waitomo Glowworm Cave | 8 Jan | **Not confirmed — book now** | Now the fixed fallback-day anchor rather than waiting on Hobbiton. Target a morning/late-morning 45-minute tour, followed by proper lunch and Hamilton Gardens. Official direct changes/cancellations require 24 h. If a Hobbiton alert succeeds, re-time Waitomo only after the actual Hobbiton session is held. |
 
 ## Road-permission questions still open
 
@@ -143,15 +146,19 @@ Gold Cover is not permission to use a prohibited or unapproved road.
 - **Clay Cliffs and Tasman Glacier View:** removed to protect fatigue and the New Year's Eve check-in.
 - **Hooker Valley:** conditional; first/second bridge is the fatigue/weather fallback.
 - **Tongariro Alpine Crossing:** do not prepay until weather and group willingness are credible.
+- **North Island expansion:** after the wife is authorised, use the two-driver advantage. Add Harcourt Park/Isengard and Hutt River/Anduin on 5 Jan, make Rangitīkei Gorge/Anduin the recommended timing-dependent extension that afternoon, use Mangawhero Falls as the low-walking split option on 6 Jan, add Wai-O-Tapu on 7 Jan, and add Waitomo after Hobbiton on 8 Jan. Hamilton Gardens is a stretch stop only when the final day is at least 30 minutes ahead.
+- **North Island long detours:** Putangirua Pinnacles, New Plymouth/Mount Taranaki, Napier/Hawke's Bay, Coromandel and Bay of Islands remain outside the active route. The reason is now explicit: two drivers solve fatigue, but not the missing half/full attraction day or substantial walking; each would still displace Tongariro, Rotorua, Hobbiton/Waitomo or the protected airport night.
 - **Mount Sunday:** core LOTR objective only with road approval; Rakaia Gorge is the sealed fallback.
 - **Proper lunch:** protected daily. Cut optional viewpoints/walks before cutting lunch.
 
 ## Immediate booking queue
 
-1. Christchurch, 1–2 Jan — New Year's Day arrival after Edoras.
-2. Wellington, National Park/Whakapapa, Taupō, Rotorua and Auckland Airport.
-3. Reconcile Scenic Hotel Dunedin City and the two Fiordland/Te Anau confirmation emails so exact room/property names, prices and cancellation terms replace provisional wording.
-4. Lock the core timed attractions after accommodation is secured.
+1. Book the six open hotel nights using the exact-date shortlist above. Christchurch, Wellington and National Park have the tightest preferred-room counts.
+2. Give Taupō one final price comparison because the current AUD 282 option is weak value, but do not leave the night unresolved.
+3. Replace the declined/cancelled Glenorchy/Paradise tour for 27 Dec, then secure Milford Sound for 28 Dec and the two timed Te Anau activities for 29 Dec.
+4. Register the official Hobbiton live-availability alert for 8 Jan and secure Waitomo as the current-inventory anchor. Treat Waitomo + Hamilton Gardens as the active fallback, not an empty placeholder.
+5. Lock the remaining North Island timed attractions after accommodation is secured.
+6. Reconcile Scenic Hotel Dunedin City's exact room/rate/cancellation terms and separately confirm its limited NZD 35 parking.
 
 ## Picton accommodation decision — checked 16 December 2026
 
@@ -184,16 +191,16 @@ Gold Cover is not permission to use a prohibited or unapproved road.
 - **Decision rule:** if separate beds are preferred, book Scenic Hotel Dunedin City's Agoda Superior Twin QQ and pre-confirm its NZD 35 parking. If sharing one king bed is genuinely acceptable, Southern Cross through Agoda is the lower-cost choice; select AUD 114 only if the short 17 December cancellation window is accepted, otherwise pay AUD 139 at the hotel for flexibility through 28 December. March Apartments remains the parking-included fallback.
 - Recommended Scenic special request: `We expect to arrive around 8:00–9:00pm on 30 December after driving through the Catlins. We will have one rental car; please confirm and reserve an onsite parking space at NZD 35. Please keep the two queen beds prepared for two adults and, if possible, allocate a quiet non-smoking room away from lift and road noise. We may dine at Princes on Dowling if we arrive before 9:00pm.`
 
-## Christchurch accommodation comparison — checked 16 December 2026
+## Christchurch accommodation comparison — checked 16 and refreshed 18 December 2026
 
 - **Best operational fit:** **Pavilions Hotel**, 42 Papanui Road, for 1–2 January. It combines free onsite parking, 24-hour reception/check-in, an onsite restaurant and bar, and a 24-hour room-service/snack fallback. This protects the late arrival after Mount Sunday/Edoras on New Year's Day better than the cheaper motels with limited reception hours.
-- **Best flexible channel:** Booking.com showed an **Executive Spa Studio at about AUD 142 including taxes**, with free cancellation before **30 December** and payment scheduled for **28 December**. The room is about 26 m² and may contain one queen or one queen plus one single; bedding should be requested but is not guaranteed.
-- **Cheapest live channel:** logged-in Agoda VIP Diamond showed the same **Executive Spa Studio at AUD 126 including taxes**, pay now. Although advertised as free cancellation, the detailed policy only allowed free cancellation before **17 December**; after that, a 61% charge applies within 15 days and 100% within two days. Agoda's flexible/pay-later Executive Spa Studio was **AUD 169**, with free cancellation before check-in day and payment on 30 December. Therefore, Agoda AUD 126 is only sensible if the stay is effectively locked; Booking.com AUD 142 is the better risk-adjusted rate.
+- **Current live flexible channel (18 Dec):** Booking.com showed an **Executive Spa Studio at AUD 192 including taxes**, with two rooms remaining, free cancellation before **30 December** and payment scheduled for **28 December**. The room is about 26 m² and may contain one queen or one queen plus one single; bedding should be requested but is not guaranteed. The earlier AUD 142 Booking.com result was a live 16 Dec snapshot and is no longer current.
+- **Historical cheaper comparison (16 Dec; not revalidated on 18 Dec):** logged-in Agoda VIP Diamond showed the same **Executive Spa Studio at AUD 126 including taxes**, pay now. Although advertised as free cancellation, the detailed policy only allowed free cancellation before **17 December**; after that, a 61% charge applies within 15 days and 100% within two days. Agoda's flexible/pay-later Executive Spa Studio was **AUD 169**, with free cancellation before check-in day and payment on 30 December. Do not assume either Agoda rate remains available without reopening the exact 1–2 Jan, two-adult checkout.
 - Hotel-direct quoted **NZD 187** for the Executive Spa Studio and did not beat the OTA offers. Official terms disclose a **1.5% credit-card surcharge**.
 - Official operating details: Jimmys Restaurant dinner **18:00–21:30 daily**, bar **11:00–23:00**, reception/check-in 24 hours, and free onsite parking. Planned arrival around 18:35–19:30 fits dinner without rushing; 24-hour room service is the road-delay fallback.
 - **Route-position fallback:** Golden Star Motel, Riccarton, about **AUD 157**, with kitchenette, free onsite parking, free cancellation and pay at property. It is slightly better positioned for the Air Force Museum/Arthur's Pass departure but check-in ends around 21:00–21:30 and there is no onsite dinner, so it is operationally weaker.
 - **Rejected despite price/location:** 2 on Whiteleigh was about **AUD 147** with free private parking and a strong 9.0 score, but published check-in is only **14:00–18:00** and arrival time must be advised in advance. That is too brittle after Edoras. Gothic Heights at about AUD 140 also lacks Pavilions' arrival and dinner protection.
-- Decision: select **Pavilions via Booking.com** if flexibility matters; select **Agoda AUD 126 pay-now** only if willing to treat the booking as non-flexible after 17 December. Pavilions adds roughly 10–15 minutes to the following morning compared with a Riccarton motel, but the 24-hour arrival and New Year's Day dinner protection justify it.
+- Decision: Pavilions remains the preferred property. The currently verified flexible option is Booking.com at AUD 192; compare Agoda once more only if its checkout still shows the exact dates, occupancy and cancellation terms. Pavilions adds roughly 10–15 minutes to the following morning compared with a Riccarton motel, but the 24-hour arrival and New Year's Day dinner protection justify it.
 - Recommended special request: `We expect to arrive around 6:30–7:30pm on 1 January after driving from Mount Sunday/Edoras. We will have one rental car and would appreciate onsite parking. Please prepare the queen and single beds for two adults if that bedding is available, and allocate a quiet non-smoking room away from road, bar, pool and parking noise. Please confirm New Year's Day dinner service and the late-arrival procedure if road conditions delay us. Thank you.`
 
 ## Known prior assistant errors — explicitly corrected
@@ -236,3 +243,16 @@ For every material change, add a dated note containing:
 - User reported Scenic Hotel Dunedin City booked for 30–31 December. Recorded the booking as confirmed by the user; exact confirmation terms and the limited NZD 35 parking reservation still require reconciliation.
 - Rechecked Christchurch across logged-in Agoda, logged-in Booking.com and the hotel-direct engine. Pavilions is the best operational fit. Agoda's AUD 126 pay-now rate saves about AUD 16 but loses meaningful flexibility after 17 December; Booking.com's AUD 142 rate protects cancellation through 30 December. No Christchurch room has been booked yet.
 - Audited mobile coverage across the active route. Recorded the four planned blackout clusters, patchy alpine corridors, offline-map download blocks and the Spark-versus-One-NZ-satellite decision rule.
+- Audited the North Island using the same drive-to/low-walking/value test used for the South Island. Added Harcourt Park/Isengard on the existing Wētā–Kaitoke line, Mangawhero Falls as the authorised-second-driver split while Howard walks Taranaki Falls, and a timed 45-minute Waitomo Glowworm Cave tour after an early Hobbiton visit. Hamilton Gardens is now the Waitomo fallback. No booking or financial commitment was made.
+- Explicitly rejected Putangirua Pinnacles, New Plymouth/Mount Taranaki, Napier, Coromandel and Bay of Islands for this fixed four-day North Island segment because they require a half/full extra day, substantial walking or sacrificing a higher-value anchor.
+- User clarified that North Island driving is not a constraint once his wife joins and is authorised. Re-audited the route on that basis: added Hutt River/Anduin beside Harcourt Park, promoted the Rangitīkei Gorge/Anduin bridge viewpoint as the timing-dependent extension on the northbound day, added Wai-O-Tapu before Rotorua, and allowed Hamilton Gardens only as an ahead-of-schedule stretch stop after Waitomo. Napier, Taranaki, Coromandel and Bay of Islands remain excluded because they consume attraction days rather than merely driving stamina. No booking or financial commitment was made.
+
+### 18 December 2026
+
+- Reconciled the booking inbox against this master record. Confirmed the 27–28 Dec Fiordland Hotel Standard Room as paid at AUD 337.91, non-refundable/non-amendable, with check-in after 15:00 and checkout before 10:00.
+- Confirmed the 28–29 Dec Te Anau Lakefront Backpackers Double Room with Private Bathroom at NZD 166, check-in 14:00–20:00 and checkout by 10:00. Its free-cancellation window has ended; cancellation now costs the full NZD 166.
+- Verified that the Experience Oz request for All About Paradise Glenorchy was unavailable, cancelled and sent for refund processing. The quoted processing time is 5–10 business days. No replacement Glenorchy/Paradise tour is booked, so Day 3 remains an urgent booking gap.
+- Email audit found no confirmation for Christchurch or the five North Island overnights, and no confirmation for Milford, Glowworms, Ata Whenua, Wētā, Wai-O-Tapu, Rotorua flight/Te Puia, Hobbiton or Waitomo. These remain open work; no inventory or cancellation-policy claim was inferred from absence of email.
+- Completed an exact-date, exact-occupancy live hotel audit. Preferred flexible rates seen were Pavilions Christchurch AUD 192 for two; Apollo Lodge Wellington AUD 150 for three; Adventure Lodge National Park AUD 236 private-bathroom room for three; Lake Breeze Taupō AUD 282 for three; PURE Motel Rotorua AUD 208 for three; and Airport Gateway Auckland AUD 127 for three. These are live inventory snapshots, not held bookings. No financial commitment was made.
+- Checked the official Hobbiton calendar for three people on 8 January. Every Signature Tour departure was fully booked. The official Tour + Lunch Combo and Second Breakfast were also fully booked. Added official live-availability alerts as the recovery route and changed the active fallback day to Waitomo + proper lunch + Hamilton Gardens + the protected Auckland Airport overnight. No booking or financial commitment was made.
+- Completed an operator-policy audit of every still-open attraction. Deer Park is deliberately deferred until its seven-day window and car registration are available; Wai-O-Tapu accepts walk-ins and is low booking risk. Milford, Te Anau Glowworms, Wētā, the replacement Glenorchy tour, Rotorua trial flight/Te Puia and Waitomo remain the real timed booking work. Ata Whenua is inexpensive but its exact holiday timetable still needs confirmation. No booking or financial commitment was made.

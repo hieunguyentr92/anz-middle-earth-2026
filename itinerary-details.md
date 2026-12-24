@@ -23,8 +23,8 @@
 
 ### Book immediately
 
-1. **Accommodation:** Queenstown, the two Fiordland/Te Anau nights, Invercargill, Dunedin, Kimbell, Westport and Picton are booked. Reconcile the exact room/rate terms of Dunedin and the two Fiordland confirmations, then book Christchurch, Wellington, National Park/Whakapapa, Taupō, Rotorua and Auckland Airport. Lake Tekapo remains a visit rather than an overnight. `MASTER-TRIP-STATE.md` is authoritative for booking status.
-2. **Peak attractions:** Glenorchy/Paradise LOTR tour, Milford cruise, Te Anau Glowworm Caves, Ata Whenua, Wētā Workshop, Wai-O-Tapu, Rotorua trial flight, Te Puia evening experience, Hobbiton and the 45-minute Waitomo Glowworm Cave tour. Deer Park is handled separately because its booking window and rental-vehicle registration rule prevent normal advance booking.
+1. **Accommodation:** Queenstown, Fiordland Hotel (27–28 Dec), Te Anau Lakefront Backpackers (28–29 Dec), Invercargill, Dunedin, Kimbell, Westport and Picton are booked. Reconcile Dunedin's exact room/rate terms, then book Christchurch, Wellington, National Park/Whakapapa, Taupō, Rotorua and Auckland Airport. Lake Tekapo remains a visit rather than an overnight. `MASTER-TRIP-STATE.md` is authoritative for booking status.
+2. **Peak attractions:** replace the declined/cancelled Glenorchy/Paradise LOTR request first, then book Milford cruise, Te Anau Glowworm Caves, Ata Whenua, Wētā Workshop, Rotorua trial flight, Te Puia evening experience and the 45-minute Waitomo Glowworm Cave tour. Register the official Hobbiton live-availability alert immediately: the official 18 Dec check for three people showed all 8 Jan Signature, Lunch Combo and Second Breakfast inventory fully booked. Wai-O-Tapu accepts walk-ins and is lower booking risk. Deer Park is handled separately because its booking window and rental-vehicle registration rule prevent normal advance booking.
 
 ### Transport already settled
 
@@ -41,8 +41,10 @@
 - Wētā Workshop on the first practical 5 Jan tour. The 4 Jan ferry/airport/licence-verification sequence makes a same-day tour unrealistic.
 - Rotorua trial flight on 7 Jan, with a weather/rebooking policy.
 - Wai-O-Tapu for an 08:30 entry on 7 Jan. Use the colourful main thermal area and skip the separate 10:15 Lady Knox presentation; the trial-flight reporting time and proper lunch outrank completing every loop.
-- Hobbiton Movie Set tour on 8 Jan, targeting the earliest practical Shire's Rest departure so Waitomo remains comfortable.
-- Waitomo Glowworm Cave on 8 Jan, targeting about 14:30 after Hobbiton and a proper lunch. The tour is 45 minutes and advance booking is strongly recommended in the December–March peak. Hamilton Gardens is a stretch stop only if the final day is at least 30 minutes ahead and Friday traffic remains reasonable.
+- Hobbiton Movie Set on 8 Jan is a cancellation-alert objective, not available inventory. All official Signature departures plus the Lunch Combo and Second Breakfast were fully booked for three people at the 18 Dec live check.
+- Waitomo Glowworm Cave becomes the fallback day's fixed attraction. If Hobbiton remains unavailable, book a morning or late-morning 45-minute cave tour, follow it with proper lunch and use Hamilton Gardens before the Auckland Airport hotel. If a Hobbiton alert succeeds, re-time Waitomo only after the exact Hobbiton session is held.
+
+Live-policy notes checked 18 Dec: Southern Discoveries displayed 28 Dec Nature Cruise pricing from NZD 179/adult but the exact 12:45 session still needs checkout confirmation; RealNZ Glowworms starts at NZD 154/adult with direct cancellation at least 24 h before departure; Ata Whenua is NZD 14/adult and 32 minutes; Wētā runs extended peak hours but can fill; Rotorua's trial flight is NZD 250 and requires direct contact; Te Pō is NZD 203 from 17:30 or NZD 290 for the 16:00 combo; Wai-O-Tapu accepts walk-ins; Waitomo direct changes/cancellations require 24 h. These are current operator terms, not held inventory.
 
 ### Do not prepay yet
 
@@ -139,7 +141,7 @@ Use a guided tour. Pure Glenorchy happens to transport guests in comfortable 4WD
 | 11:00–12:15 | **Proper seated lunch in Queenstown.** Preserve this even if Skyline runs late. |
 | 12:15–13:00 | Return to the hotel or operator area, use toilets and reset before the tour. |
 | 13:15 | Reach the operator's Queenstown meeting point. |
-| **Target 13:30–18:00** | **Pure Glenorchy half-day LOTR tour — book/verify this session.** Travel as passengers in the operator's comfortable 4WD van to Glenorchy, Paradise and its exclusive private Arcadia Station locations. This is primarily a guided scenic/film-location tour, not a technical off-road activity. Ask for Isengard/Dart Valley viewpoints, Lothlórien country and short photo stops. Advertised walking is limited to short walks of up to about 15–20 minutes; tell the operator about the group's preference for minimal walking. |
+| **Target 13:30–18:00** | **Replacement Glenorchy/Paradise guided LOTR tour — urgently rebook.** The Experience Oz request for All About Paradise was declined as unavailable, then cancelled with a refund submitted. Do not treat the old session as held. Seek a guided scenic/film-location tour with short walking and Paradise/Arcadia-style access; tell the operator about the group's preference for minimal walking. |
 | 18:00–19:00 | Return to Queenstown and have a proper early dinner. Skyline is no longer an evening option because the repositioning drive is more valuable. |
 | **19:00–21:15** | **Queenstown → Te Anau, about 171 km / allow 2 h 15.** The guided operator has done the afternoon driving, so use the remaining summer light to reposition. Stop immediately if sleepy; do not compress the road time. Search the booked Te Anau accommodation directly. |
 | 21:15 onward | Check in, shower and sleep. Prepare tomorrow's Milford day-bag tonight only if it has not already been packed. |
@@ -408,29 +410,30 @@ This uses the authorised second driver after Omega has sighted her licence. Howa
 **Overnight:** Rotorua.  
 **Weather fallback:** ask the flying school to move the flight to early 8 January; Hobbiton timing then becomes the constraint. Te Puia remains the evening anchor.
 
-## Day 15 — Friday 8 January: Hobbiton → Waitomo Glowworm Cave → Auckland Airport
+## Day 15 — Friday 8 January: Waitomo + Hamilton Gardens fallback; Hobbiton only if an alert succeeds
 
 | Time | Plan |
 |---|---|
-| 06:45–07:20 | Breakfast, check-out and load the car. An early start is the price of adding Waitomo without weakening the airport night. |
-| 07:20–08:30 | **Rotorua → The Shire's Rest, about 75 km / allow 1 h 10.** Search: `Hobbiton Movie Set Tours, 501 Buckland Road, Hinuera`. |
-| **Target about 09:00–11:30** | **Hobbiton Movie Set Signature Tour**, including Bagshot Row interior and the Green Dragon stop. Secure the earliest practical departure around 08:30–09:00 and arrive at least 20 minutes early. If only a substantially later tour is available, reassess Waitomo rather than compressing the drive. |
-| **11:30–12:30** | **Proper seated lunch** at The Shire's Rest or in Matamata. Do not substitute snacks merely to chase the cave time. |
-| 12:30–14:00 | **Hobbiton → [`Waitomo Glowworm Caves, 39 Waitomo Village Road`](https://www.google.com/maps/search/?api=1&query=Waitomo+Glowworm+Caves%2C+39+Waitomo+Village+Road), about 1 h 30.** |
-| **Target 14:30–15:15** | **Pre-booked Waitomo Glowworm Cave tour:** about 45 minutes through the cave and a silent glowworm-grotto boat ride. It includes stairs and no photography is permitted. Check in at the visitor centre as instructed by the confirmation. |
-| 15:15–18:30 | **Default: Waitomo → Auckland Airport area, roughly 200 km / allow about 3 h 15 including a proper driver break and Friday-traffic margin.** |
-| **Stretch only: about 16:20–17:05** | If the cave ends on time, everyone still has energy and live Friday traffic remains reasonable, stop at [`Hamilton Gardens`](https://www.google.com/maps/search/?api=1&query=Hamilton+Gardens%2C+New+Zealand) for one focused enclosed-garden cluster. This should move airport-hotel arrival to roughly 19:15–19:45. Skip it automatically if the day is not at least 30 minutes ahead or anyone wants rest. |
+| 07:00–07:40 | Breakfast, check-out and load the car. |
+| 07:40–09:45 | **Current-inventory default: Rotorua → [`Waitomo Glowworm Caves, 39 Waitomo Village Road`](https://www.google.com/maps/search/?api=1&query=Waitomo+Glowworm+Caves%2C+39+Waitomo+Village+Road), about 150 km / allow just over 2 h.** |
+| **Target 10:15–11:00** | **Pre-booked Waitomo Glowworm Cave tour:** about 45 minutes through the cave and a silent glowworm-grotto boat ride. It includes stairs and no photography is permitted. Arrive according to the confirmation's check-in instruction. |
+| 11:00–12:15 | Proper seated early lunch at Waitomo or Te Kūiti. Do not turn the fallback into another snack-only day. |
+| 12:15–13:45 | Waitomo → [`Hamilton Gardens`](https://www.google.com/maps/search/?api=1&query=Hamilton+Gardens%2C+New+Zealand), allow about 1 h 30. |
+| 13:45–15:15 | Explore one focused enclosed-garden cluster. Keep the visit adjustable for the friend's walking tolerance. |
+| 15:15–17:45 | Hamilton Gardens → Auckland Airport area with a driver reset and Friday-traffic margin. |
 | 18:30 onward | Check in at an airport-area hotel; refuel if required, confirm tomorrow's return route and repack. |
 | Evening | Early dinner, repack and complete online check-in when available. Do not drive into Auckland CBD simply to claim another stop. |
 
-**Driving:** about 350–370 km / roughly 5 h 45–6 h 15. This is a full but coherent final touring day, followed by a protected airport night rather than a same-day flight.
+**Hobbiton alert branch:** the official 18 Dec check found every 8 Jan Signature departure fully booked for three, and the Lunch Combo and Second Breakfast were also full. Register official live-availability alerts. If an alert produces an operator-confirmed morning session, restore the original Hobbiton → proper lunch → Waitomo sequence and drop Hamilton Gardens first. Do not buy an unconfirmed reseller request.
+
+**Driving:** about 330–350 km / roughly 5 h 30–6 h including margins. This is a full but coherent final touring day, followed by a protected airport night rather than a same-day flight.
 
 **Overnight:** Auckland Airport area.
 
-**Must-do:** Hobbiton and the airport hotel.
-**Recommended expansion:** Waitomo because it is distinctive, low-to-moderate walking and pairs naturally with Hobbiton.
-**Stretch stop:** Hamilton Gardens may now be added after Waitomo only under the strict on-time rule above; it is never allowed to weaken the airport hotel or the 8 January dinner/repacking window.
-**Fallback:** if Hobbiton timing makes Waitomo unsafe, use Hamilton Gardens instead. Auckland-CBD sightseeing remains excluded.
+**Must-do under current inventory:** Waitomo and the airport hotel.
+**Recommended fallback:** Hamilton Gardens because it is flexible, low-cost and can be shortened without compromising the airport night.
+**Recovery objective:** Hobbiton only through official live-availability alerts; if secured, it displaces Hamilton Gardens rather than Waitomo or the airport hotel.
+**Excluded:** Auckland-CBD sightseeing remains excluded.
 
 ## North Island expansion audit
 
@@ -471,18 +474,19 @@ This uses the authorised second driver after Omega has sighted her licence. Howa
 | Nights | Base | Booking logic |
 |---|---|---|
 | 25–26 Dec | **Ramada Remarkables Park, Queenstown — BOOKED** | Executive King Studio for two, 25–27 Dec; total **NZ$879.76**, Booking.com auto-charge pending. Free cancellation through 23 Dec 23:59 NZDT; NZ$439.88 from 24 Dec. NZ$300 refundable card deposit. Late-arrival instructions still require direct written confirmation. |
-| 27–28 Dec | Fiordland/Te Anau split stay — **BOOKED; exact confirmation names pending reconciliation** | Positions Milford, then retains Glowworms/Ata Whenua before moving south. The failed Arran request is not active. |
+| 27–28 Dec | **Fiordland Hotel, Te Anau — BOOKED** | Standard Room for two; paid **AUD 337.91**; check-in after 15:00 and checkout before 10:00. The booking is non-refundable and non-amendable. Free Wi-Fi and parking are included. Positions Milford. |
+| 28–29 Dec | **Te Anau Lakefront Backpackers — BOOKED** | Double Room with Private Bathroom for two; **NZD 166**; check-in 14:00–20:00 and checkout by 10:00. No meal plan. Cancellation now costs the full NZD 166. Retains Glowworms/Ata Whenua before moving south. |
 | 29 Dec | **Tower Lodge Motel, Invercargill — BOOKED** | The crucial repositioning night that turns 30 December into a genuine Bluff–Catlins day. |
 | 30 Dec | Scenic Hotel Dunedin City, 1 night — **BOOKED** | Recovery-only overnight after the Catlins; no city sightseeing is promised. Confirm the limited NZD 35 onsite parking separately. |
 | 31 Dec | **Mt Dobson Motel, Kimbell — BOOKED** | Family Studio, NZD 230; free cancellation before 23:59 on 28 Dec; check-in ends 21:00. Kimbell is the settled route/value choice over Ōmarama. |
-| 1 Jan | Christchurch, 1 night | **Not booked.** Pavilions is the best operational fit: free parking, 24-hour reception, dinner to 21:30 and 24-hour food fallback. Live 16 Dec comparison: Agoda AUD 126 pay-now but cancellation becomes costly after 17 Dec; Booking.com AUD 142 with free cancellation before 30 Dec and payment on 28 Dec. Golden Star Riccarton is the westbound-route fallback at about AUD 157. |
+| 1 Jan | Christchurch, 1 night | **Not booked.** Pavilions remains the best operational fit. Live 18 Dec Booking.com check: Executive Spa Studio AUD 192 flexible for two, two left, free cancellation before 30 Dec, payment 28 Dec, free parking and 24-hour reception. The earlier AUD 142 snapshot is stale. |
 | 2 Jan | Westport, 1 night | Enables Arthur's Pass, Greymouth and Punakaiki. Live search found several private-room/motel options around NZ$135–167; choose parking, late check-in and refundable terms over a tiny headline saving. |
 | 3 Jan | Picton, 1 night | Essential for the 06:45 vehicle check-in closure; choose easy terminal access and parking. |
-| 4 Jan | Wellington, 1 night | Vehicle ferry arrives 11:15; meet QF193, visit Omega Wellington, then keep the afternoon light. Parking is required. |
-| 5 Jan | National Park/Whakapapa, 1 night | Positions the Tongariro landscape day. |
-| 6 Jan | Taupō, 1 night | Proper dinner/rest after Tongariro and near Aratiatia. |
-| 7 Jan | Rotorua, 1 night | Trial flight and Redwoods. |
-| 8 Jan | Auckland Airport, 1 night | Protects NZ105; avoid CBD traffic. |
+| 4 Jan | Wellington, 1 night | **Not booked.** Apollo Lodge Twin Studio was AUD 150 flexible for three on 18 Dec, one left, free cancellation before 2 Jan, payment 31 Dec, kitchenette and one free first-come parking bay. |
+| 5 Jan | National Park/Whakapapa, 1 night | **Not booked.** Adventure Lodge private-bath Double/Twin was AUD 236 flexible for three; shared-bath budget room was AUD 164. Free cancellation before 31 Dec, payment 29 Dec and free parking. |
+| 6 Jan | Taupō, 1 night | **Not booked.** Lake Breeze ground-floor apartment was AUD 282 flexible for three, one left and free parking. Late arrival must be arranged because normal reception ends 19:00. Recompare once before payment because this is weak value. |
+| 7 Jan | Rotorua, 1 night | **Not booked.** PURE Motel Deluxe Suite was AUD 208 flexible for three, one left, free cancellation before 4 Jan, prepayment before arrival and free parking. |
+| 8 Jan | Auckland Airport, 1 night | **Not booked.** Airport Gateway Triple was AUD 127 flexible for three, six left, free cancellation before 6 Jan, no prepayment, three single beds, free parking and complimentary airport shuttle. Basic quality but strong logistics/value. |
 
 Choose refundable rates with free parking where a car is held. For Queenstown, Christchurch, Westport and Wellington, compare the total including parking rather than the headline room price. Christchurch prices above were checked live on 16 December and are not held inventory.
 
@@ -527,14 +531,14 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 ### Core activities to book
 
 - Deer Park Heights self-drive film locations and animal stops — target 26 Dec, but booking opens only seven days ahead and needs the rental-car registration/make/model.
-- Guided Glenorchy/Paradise LOTR day — 27 Dec.
+- Replacement guided Glenorchy/Paradise LOTR day — 27 Dec. The original Experience Oz request was declined, cancelled and sent for refund; no active tour is currently held.
 - Milford Sound nature cruise — 28 Dec.
 - Te Anau Glowworm Caves at 14:00 and Ata Whenua at 17:00 — 29 Dec.
 - Wētā Workshop — morning of 5 Jan.
 - Rotorua trial flight — 7 Jan, with a useful weather/rebooking policy.
 - Wai-O-Tapu — target 08:30 entry on 7 Jan; choose terms that remain workable beside the weather-dependent trial flight.
-- Hobbiton Movie Set — earliest practical morning departure on 8 Jan.
-- Waitomo Glowworm Cave — target about 14:30 on 8 Jan after Hobbiton and lunch; book only after the Hobbiton time is secured.
+- Hobbiton Movie Set — official Signature, Lunch Combo and Second Breakfast inventory was fully booked for three on 8 Jan at the 18 Dec check. Register official live-availability alerts; do not treat a reseller request as held inventory.
+- Waitomo Glowworm Cave — target a morning or late-morning tour on 8 Jan as the current-inventory anchor, followed by proper lunch and Hamilton Gardens. Re-time only if an official Hobbiton alert succeeds.
 
 ### Included without advance booking
 
@@ -559,7 +563,8 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 - [x] Bluebridge vehicle ferry confirmed, 4 Jan 07:45–11:15; check-in closes 06:45.
 - [x] Second driver named and licence copy supplied; physical licence must be sighted at Omega Wellington before she drives.
 - [x] Queenstown accommodation: Ramada Remarkables Park, Executive King Studio, 25–27 Dec, NZ$879.76.
-- [x] Fiordland/Te Anau split accommodation confirmed in the booking flow; reconcile exact property names, prices and cancellation terms from email.
+- [x] Fiordland Hotel confirmed for 27–28 Dec: Standard Room, AUD 337.91 paid, non-refundable/non-amendable, check-in after 15:00.
+- [x] Te Anau Lakefront Backpackers confirmed for 28–29 Dec: Double Room with Private Bathroom, NZD 166, check-in 14:00–20:00; full cancellation charge now applies.
 - [x] Invercargill accommodation: Tower Lodge Motel, 29–30 Dec.
 - [x] New Year's Eve accommodation: Mt Dobson Motel, Kimbell, Family Studio, 31 Dec–1 Jan, NZD 230.
 - [ ] Remaining South Island accommodation: Christchurch 1 Jan only. Westport and Picton are booked; Picton protects the 06:45 ferry check-in.
@@ -567,15 +572,15 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 - [ ] Milford cruise.
 - [ ] Te Anau Glowworm Caves, 29 Dec 14:00.
 - [ ] Ata Whenua – Shadowland, 29 Dec 17:00.
-- [ ] Glenorchy/Paradise LOTR tour.
+- [ ] Replacement Glenorchy/Paradise LOTR tour; the prior Experience Oz request was declined/cancelled and is not an active booking.
 - [ ] Deer Park Heights: request the Omega registration early; booking opens seven days ahead and otherwise must be attempted after pickup.
 - [ ] Written Omega approval for Deer Park Heights access, Slope Point Road, Rewcastle Road/McLean Falls, Nugget Point Road and Hakatere Potts Road.
 - [ ] Wētā Workshop.
 - [ ] Rotorua trial flight.
 - [ ] Te Puia evening/Te Pō experience.
 - [ ] Wai-O-Tapu, target 08:30 on 7 Jan.
-- [ ] Hobbiton.
-- [ ] Waitomo Glowworm Cave, target about 14:30 on 8 Jan after an early Hobbiton booking.
+- [ ] Register official Hobbiton live-availability alerts for 8 Jan; current official Signature, Lunch Combo and Second Breakfast inventory is fully booked for three.
+- [ ] Waitomo Glowworm Cave, target a morning or late-morning 8 Jan session unless an official Hobbiton alert succeeds.
 
 ## Route search list
 

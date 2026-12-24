@@ -170,9 +170,9 @@
       {id:'redwoods',name:'Redwoods / Whakarewarewa Forest',search:'Redwoods Whakarewarewa Forest, Long Mile Road, Rotorua',date:'7 Jan · 09:40',group:'north',kind:'nature',coords:[-38.1961025,176.2854193],major:false,detail:true,copy:'Split short and longer forest walks from the same visitor-centre reunion point.'},
       {id:'rotorua',name:'Rotorua trial flight',date:'7 Jan · 13:15',group:'north',kind:'flight',coords:[-38.1368,176.2497],major:true,dir:'right',copy:'Hands-on trial-flight anchor before Te Puia.'},
       {id:'tepuia',name:'Te Puia evening experience',search:'Te Puia, Hemo Road, Rotorua',date:'7 Jan · about 16:00–20:00',group:'north',kind:'nature',coords:[-38.1643506,176.2501709],major:false,detail:true,copy:'Geothermal valley, cultural performance and proper hāngī dinner in one booked evening.'},
-      {id:'hobbiton',name:'Hobbiton',date:'8 Jan',group:'north',kind:'lotr',coords:[-37.8720,175.6830],major:true,dir:'left',copy:'Morning preserved-set tour and Green Dragon stop.'},
-      {id:'waitomo',name:'Waitomo Glowworm Cave',search:'Waitomo Glowworm Caves, 39 Waitomo Village Road',date:'8 Jan · target 14:30',group:'north',kind:'nature',coords:[-38.2608690,175.1035429],major:true,dir:'left',copy:'Pre-booked 45-minute cave and glowworm-grotto boat tour after Hobbiton and a proper lunch.'},
-      {id:'hamilton',name:'Hamilton Gardens',search:'Hamilton Gardens, New Zealand',date:'8 Jan · strict on-time stretch/fallback',group:'north',kind:'option',coords:[-37.8050690,175.3010994],major:false,detail:true,copy:'Focused 45-minute stop after Waitomo only if the day is at least 30 minutes ahead and Friday traffic still protects the airport hotel.'},
+      {id:'hobbiton',name:'Hobbiton alert branch',date:'8 Jan · official inventory currently full',group:'north',kind:'option',coords:[-37.8720,175.6830],major:false,dir:'left',copy:'All official Signature, Lunch Combo and Second Breakfast sessions were full for three at the 18 Dec check. Restore only if an official live-availability alert succeeds.'},
+      {id:'waitomo',name:'Waitomo Glowworm Cave',search:'Waitomo Glowworm Caves, 39 Waitomo Village Road',date:'8 Jan · target morning/late morning',group:'north',kind:'nature',coords:[-38.2608690,175.1035429],major:true,dir:'left',copy:'Current-inventory anchor: pre-book a 45-minute cave and glowworm-grotto boat tour, then take a proper lunch.'},
+      {id:'hamilton',name:'Hamilton Gardens',search:'Hamilton Gardens, New Zealand',date:'8 Jan · planned fallback stop',group:'north',kind:'option',coords:[-37.8050690,175.3010994],major:false,detail:true,copy:'Flexible low-cost stop after Waitomo. Drop it first if an official Hobbiton alert succeeds or Friday traffic threatens the airport hotel.'},
       {id:'akl',name:'Auckland Airport',date:'8–9 Jan',group:'north',kind:'flight',coords:[-37.0082,174.7850],major:true,dir:'left',copy:'Airport-area final night; return the continuous Omega rental at 08:15 for NZ105.'},
       {id:'inv',name:'Invercargill',date:'29–30 Dec · active',group:'far-south',kind:'option',coords:[-46.4132,168.3538],major:true,dir:'right',copy:'Active overnight/service base before Bluff and the Catlins.'},
       {id:'bluff',name:'Bluff',date:'30 Dec · active',group:'far-south',kind:'option',coords:[-46.6000,168.3333],major:true,dir:'left',copy:'Bluff Hill and Stirling Point are active at the start of the full far-south day.'},
@@ -203,7 +203,7 @@
       day12:{number:12,date:'Tuesday 5 January',title:'Wētā → Isengard → Hutt Anduin → Rivendell → Rangitīkei Anduin → Tongariro',ids:northDays[0],mode:'road',focus:'harcourt'},
       day13:{number:13,date:'Wednesday 6 January',title:'Split Tongariro walks + Sky Waka → Aratiatia → Taupō',ids:northDays[1],mode:'road',focus:'skywaka'},
       day14:{number:14,date:'Thursday 7 January',title:'Wai-O-Tapu + Redwoods + Rotorua trial flight + Te Puia',ids:northDays[2],mode:'road',focus:'waiotapu'},
-      day15:{number:15,date:'Friday 8 January',title:'Hobbiton → Waitomo → optional Hamilton Gardens → Auckland Airport',ids:northDays[3],mode:'road',focus:'waitomo'},
+      day15:{number:15,date:'Friday 8 January',title:'Waitomo → Hamilton Gardens → Auckland Airport · Hobbiton alert branch',ids:northDays[3],mode:'road',focus:'waitomo'},
       day16:{number:16,date:'Saturday 9 January',title:'Auckland → Sydney',ids:['akl','syd'],mode:'flight',focus:'akl'}
     };
     const street=L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors'});
@@ -261,7 +261,7 @@
       const content={
         all:['Whole journey overview','Choose South Island or a date above to see the day-by-day timetable next to the map.'],
         south:['South Island · 10 nights','Nine full touring days run from 26 December to 3 January, with an arrival night on 25 December and the Picton ferry on 4 January.'],
-        north:['Wellington → Auckland','Once the wife is authorised, the two-driver plan adds the Hutt and Rangitīkei Anduin locations, Wai-O-Tapu and Waitomo. Hamilton Gardens remains a strict on-time stretch so the airport night stays protected.'],
+        north:['Wellington → Auckland','Once the wife is authorised, the two-driver plan adds the Hutt and Rangitīkei Anduin locations, Wai-O-Tapu and Waitomo. Hamilton Gardens is the current fallback-day stop; Hobbiton returns only through an official availability alert.'],
         'far-south':['Far south + Stewart comparison','Bluff and the full Catlins coast are active on 30 December. The separate Stewart Island ferry branch shows the only major far-south omission; select 30 December for the working road schedule.']
       }[view]||['Trip overview','Choose a date above for the full schedule.'];
       dayKicker.textContent=content[0];dayTitle.textContent='Choose a date for the detailed plan';
