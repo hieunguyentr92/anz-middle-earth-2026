@@ -23,7 +23,7 @@
 
 ### Book immediately
 
-1. **Accommodation:** Queenstown, Fiordland Hotel (27–28 Dec), Te Anau Lakefront Backpackers (28–29 Dec), Invercargill, Dunedin, Kimbell, Westport and Picton are booked. Reconcile Dunedin's exact room/rate terms, then book Christchurch, Wellington, National Park/Whakapapa, Taupō, Rotorua and Auckland Airport. Lake Tekapo remains a visit rather than an overnight. `MASTER-TRIP-STATE.md` is authoritative for booking status.
+1. **Accommodation:** Queenstown, Fiordland Hotel (27–28 Dec), Te Anau Lakefront Backpackers (28–29 Dec), Invercargill, Dunedin, Kimbell, Westport and Picton are booked. Reconcile Dunedin's exact room/rate terms, then book Christchurch, Wellington, National Park/Whakapapa, Taupō, Rotorua and Auckland Airport using the live 25 December shortlist below. Lake Tekapo remains a visit rather than an overnight. `MASTER-TRIP-STATE.md` is authoritative for booking status.
 2. **Peak attractions:** replace the declined/cancelled Glenorchy/Paradise LOTR request first, then book Milford cruise, Te Anau Glowworm Caves, Ata Whenua, Wētā Workshop, Rotorua trial flight, Te Puia evening experience and the 45-minute Waitomo Glowworm Cave tour. Register the official Hobbiton live-availability alert immediately: the official 18 Dec check for three people showed all 8 Jan Signature, Lunch Combo and Second Breakfast inventory fully booked. Wai-O-Tapu accepts walk-ins and is lower booking risk. Deer Park is handled separately because its booking window and rental-vehicle registration rule prevent normal advance booking.
 
 ### Transport already settled
@@ -479,16 +479,16 @@ This uses the authorised second driver after Omega has sighted her licence. Howa
 | 29 Dec | **Tower Lodge Motel, Invercargill — BOOKED** | The crucial repositioning night that turns 30 December into a genuine Bluff–Catlins day. |
 | 30 Dec | Scenic Hotel Dunedin City, 1 night — **BOOKED** | Recovery-only overnight after the Catlins; no city sightseeing is promised. Confirm the limited NZD 35 onsite parking separately. |
 | 31 Dec | **Mt Dobson Motel, Kimbell — BOOKED** | Family Studio, NZD 230; free cancellation before 23:59 on 28 Dec; check-in ends 21:00. Kimbell is the settled route/value choice over Ōmarama. |
-| 1 Jan | Christchurch, 1 night | **Not booked.** Pavilions remains the best operational fit. Live 18 Dec Booking.com check: Executive Spa Studio AUD 192 flexible for two, two left, free cancellation before 30 Dec, payment 28 Dec, free parking and 24-hour reception. The earlier AUD 142 snapshot is stale. |
+| 1 Jan | Christchurch, 1 night | **Not booked.** Pavilions remains the best operational fit. Live 25 Dec Booking.com check: Executive Spa Studio AUD 192 flexible for two, with free parking and 24-hour reception. Recheck the cancellation/payment line at checkout because inventory is not held. |
 | 2 Jan | Westport, 1 night | Enables Arthur's Pass, Greymouth and Punakaiki. Live search found several private-room/motel options around NZ$135–167; choose parking, late check-in and refundable terms over a tiny headline saving. |
 | 3 Jan | Picton, 1 night | Essential for the 06:45 vehicle check-in closure; choose easy terminal access and parking. |
-| 4 Jan | Wellington, 1 night | **Not booked.** Apollo Lodge Twin Studio was AUD 150 flexible for three on 18 Dec, one left, free cancellation before 2 Jan, payment 31 Dec, kitchenette and one free first-come parking bay. |
-| 5 Jan | National Park/Whakapapa, 1 night | **Not booked.** Adventure Lodge private-bath Double/Twin was AUD 236 flexible for three; shared-bath budget room was AUD 164. Free cancellation before 31 Dec, payment 29 Dec and free parking. |
-| 6 Jan | Taupō, 1 night | **Not booked.** Lake Breeze ground-floor apartment was AUD 282 flexible for three, one left and free parking. Late arrival must be arranged because normal reception ends 19:00. Recompare once before payment because this is weak value. |
-| 7 Jan | Rotorua, 1 night | **Not booked.** PURE Motel Deluxe Suite was AUD 208 flexible for three, one left, free cancellation before 4 Jan, prepayment before arrival and free parking. |
-| 8 Jan | Auckland Airport, 1 night | **Not booked.** Airport Gateway Triple was AUD 127 flexible for three, six left, free cancellation before 6 Jan, no prepayment, three single beds, free parking and complimentary airport shuttle. Basic quality but strong logistics/value. |
+| 4 Jan | Wellington, 1 night | **Not booked.** Apollo Lodge Twin Studio was AUD 150 flexible for three on 25 Dec, one left, free cancellation before 2 Jan, payment 31 Dec, kitchenette and one free first-come parking bay. |
+| 5 Jan | National Park/Whakapapa, 1 night | **Not booked.** National Park Backpackers Twin Room with Private Bathroom was AUD 100 flexible for three on 25 Dec, with one double plus one single, free cancellation before 3 Jan, payment 1 Jan and free parking. Check-in is 14:00–20:00; three remained. The AUD 104 private-bath quadruple is the small fallback. |
+| 6 Jan | Taupō, 1 night | **Not booked.** Lake Breeze ground-floor apartment was AUD 282 flexible for three on 25 Dec, one left and free parking. Late arrival must be arranged because normal reception ends 19:00. Recompare once before payment because this is weak value. |
+| 7 Jan | Rotorua, 1 night | **Not booked.** PURE Motel Family Suite was AUD 216 flexible for three on 25 Dec, two left, one double plus two singles, free cancellation before 4 Jan, prepayment before arrival and free parking. The smaller Deluxe Suite was AUD 208. |
+| 8 Jan | Auckland Airport, 1 night | **Not booked.** Travel Air Motel Twin Room was AUD 131 flexible for three on 25 Dec, one left, free cancellation before 7 Jan, payment 5 Jan, free parking and complimentary airport drop-off from 05:00–10:00. Check-in ends 21:00; no airport pickup; NZD 100 card deposit. |
 
-Choose refundable rates with free parking where a car is held. For Queenstown, Christchurch, Westport and Wellington, compare the total including parking rather than the headline room price. Christchurch prices above were checked live on 16 December and are not held inventory.
+Choose refundable rates with free parking where a car is held. For Queenstown, Christchurch, Westport and Wellington, compare the total including parking rather than the headline room price. Open hotel prices above were checked live on 25 December and are not held inventory.
 
 ## Fuel plan
 

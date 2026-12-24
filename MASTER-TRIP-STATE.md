@@ -45,7 +45,7 @@
 
 ## Accommodation ledger
 
-| Night(s) | Base/property | State on 16 Dec | Decision/action |
+| Night(s) | Base/property | State on 25 Dec | Decision/action |
 |---|---|---|---|
 | 25–27 Dec | Ramada Remarkables Park, Queenstown — Executive King Studio | **Confirmed** | Keep. Late-arrival/lockbox instructions still need written confirmation. |
 | 27–28 Dec | Fiordland Hotel, Te Anau — Standard Room | **Confirmed and paid; AUD 337.91** | Check-in after 15:00; checkout before 10:00. Non-refundable and non-amendable from 16 Dec; no-show charge is 100%. Free Wi-Fi and parking are included. |
@@ -57,10 +57,10 @@
 | 2–3 Jan | Buller Court on Palmerston, Westport — Basic Studio | **Confirmed** | Advance-payment partner offer, about AUD 119; double and single beds. Planned arrival 19:15–20:00; parking and delay/key-collection procedure requested. |
 | 3–4 Jan | AAA Marlin Motel, Picton | **Confirmed** | Keep. Planned arrival 17:15–18:00; early departure about 06:00 for Bluebridge vehicle check-in. Early key-return procedure and parking requested. |
 | 4–5 Jan | Wellington | **Not booked** | **Apollo Lodge Twin Studio is the current preferred live option:** AUD 150 for three, free cancellation before 2 Jan, payment 31 Dec, kitchenette and one free first-come parking bay. One room remained at the 18 Dec check. |
-| 5–6 Jan | National Park/Whakapapa | **Not booked** | **Adventure Lodge Double/Twin with private bathroom is the current preferred live option:** AUD 236 for three, free cancellation before 31 Dec and payment 29 Dec. The AUD 164 budget room has a shared bathroom. |
+| 5–6 Jan | National Park/Whakapapa | **Not booked** | **National Park Backpackers Twin Room with Private Bathroom is the current preferred live option:** AUD 100 for three, one double plus one single bed, free cancellation before 3 Jan, payment 1 Jan, free onsite parking and 14:00–20:00 check-in. Three rooms remained at the 25 Dec check. The AUD 104 private-bath quadruple is the small upgrade/fallback. |
 | 6–7 Jan | Taupō | **Not booked** | **Lake Breeze ground-floor apartment is the current workable live option:** AUD 282 for three, free cancellation, one room remaining and free parking. Reception normally closes 19:00, so late arrival must be arranged. This is the weakest-value hotel night and deserves one more comparison before payment. |
-| 7–8 Jan | Rotorua | **Not booked** | **PURE Motel Deluxe Suite is the current preferred live option:** AUD 208 flexible for three, free cancellation before 4 Jan, prepayment before arrival and free parking. One flexible suite remained at the 18 Dec check. |
-| 8–9 Jan | Auckland Airport | **Not booked** | **Airport Gateway Triple Room is the current value option:** AUD 127 flexible for three, free cancellation before 6 Jan, no prepayment, three separate beds, free parking and complimentary airport shuttle. Six rooms remained at the 18 Dec check. Quality is basic; the hotel is chosen for logistics/value, not as a destination stay. |
+| 7–8 Jan | Rotorua | **Not booked** | **PURE Motel Family Suite is the current preferred live option:** AUD 216 flexible for three, one double plus two singles, free cancellation before 4 Jan, prepayment before arrival and free parking. Two suites remained at the 25 Dec check. The smaller Deluxe Suite was AUD 208 with one single plus one double. |
+| 8–9 Jan | Auckland Airport | **Not booked** | **Travel Air Motel Twin Room is the current preferred live option:** AUD 131 flexible for three, one double plus one single, free cancellation before 7 Jan, payment 5 Jan, free onsite parking and complimentary airport **drop-off** from 05:00–10:00. Check-in ends 21:00 and a NZD 100 card deposit applies. One room remained at the 25 Dec check. It rates 8.1 versus Airport Gateway's 6.3 and costs only about AUD 17 more than Gateway's current headline rate. |
 
 ### Locked Kimbell decision — do not lose this context
 
@@ -153,7 +153,7 @@ Gold Cover is not permission to use a prohibited or unapproved road.
 
 ## Immediate booking queue
 
-1. Book the six open hotel nights using the exact-date shortlist above. Christchurch, Wellington and National Park have the tightest preferred-room counts.
+1. Book the six open hotel nights using the exact-date shortlist above. Christchurch, Wellington, National Park and Auckland have the tightest preferred-room counts at the 25 Dec live check.
 2. Give Taupō one final price comparison because the current AUD 282 option is weak value, but do not leave the night unresolved.
 3. Replace the declined/cancelled Glenorchy/Paradise tour for 27 Dec, then secure Milford Sound for 28 Dec and the two timed Te Anau activities for 29 Dec.
 4. Register the official Hobbiton live-availability alert for 8 Jan and secure Waitomo as the current-inventory anchor. Treat Waitomo + Hamilton Gardens as the active fallback, not an empty placeholder.
@@ -256,3 +256,11 @@ For every material change, add a dated note containing:
 - Completed an exact-date, exact-occupancy live hotel audit. Preferred flexible rates seen were Pavilions Christchurch AUD 192 for two; Apollo Lodge Wellington AUD 150 for three; Adventure Lodge National Park AUD 236 private-bathroom room for three; Lake Breeze Taupō AUD 282 for three; PURE Motel Rotorua AUD 208 for three; and Airport Gateway Auckland AUD 127 for three. These are live inventory snapshots, not held bookings. No financial commitment was made.
 - Checked the official Hobbiton calendar for three people on 8 January. Every Signature Tour departure was fully booked. The official Tour + Lunch Combo and Second Breakfast were also fully booked. Added official live-availability alerts as the recovery route and changed the active fallback day to Waitomo + proper lunch + Hamilton Gardens + the protected Auckland Airport overnight. No booking or financial commitment was made.
 - Completed an operator-policy audit of every still-open attraction. Deer Park is deliberately deferred until its seven-day window and car registration are available; Wai-O-Tapu accepts walk-ins and is low booking risk. Milford, Te Anau Glowworms, Wētā, the replacement Glenorchy tour, Rotorua trial flight/Te Puia and Waitomo remain the real timed booking work. Ata Whenua is inexpensive but its exact holiday timetable still needs confirmation. No booking or financial commitment was made.
+
+### 25 December 2026
+
+- Rechecked the booking inbox for confirmations received after 18 December. The search found the already-recorded Tower Lodge, Fiordland and flight messages but no confirmation for the six open hotel nights or the still-open timed attractions. This is evidence for the connected mailbox only; no booking was cancelled or altered.
+- Rechecked all six open hotel nights for the exact dates and occupancy. Live flexible prices were Pavilions Christchurch AUD 192 for two; Apollo Lodge Wellington AUD 150 for three; National Park Backpackers private-bath twin AUD 100 for three; Lake Breeze Taupō AUD 282 for three; PURE Motel Rotorua family suite AUD 216 for three; and Travel Air Motel Auckland twin AUD 131 for three. Inventory is not held and no financial commitment was made.
+- Replaced Adventure Lodge with National Park Backpackers as the preferred 5 January overnight: the private-bath twin has the required one double plus one single, free parking, an 8.3 rating and flexible terms for AUD 100. Three remained at the check.
+- Replaced Airport Gateway with Travel Air Motel as the preferred 8 January overnight. Travel Air has materially stronger reviews, free parking and complimentary 05:00–10:00 airport drop-off for AUD 131; it does not provide airport pickup, check-in ends 21:00 and the NZD 100 card deposit must be budgeted.
+- Promoted PURE Motel's AUD 216 flexible Family Suite over the AUD 208 Deluxe Suite because the extra two-single-bed layout is a meaningful comfort improvement for three adults at only AUD 8 more.
