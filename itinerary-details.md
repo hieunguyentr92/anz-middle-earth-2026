@@ -23,7 +23,7 @@
 
 ### Book immediately
 
-1. **Accommodation:** all 15 nights from 25 December through 9 January are confirmed across 14 properties. Do not book another hotel unless deliberately replacing an existing reservation. The remaining operational checks are the Park Hotel's three-adult occupancy, Ramada's reply plus the arrival-evening lockbox PIN/instructions, and Scenic Dunedin's limited NZD 35 parking. The Ramada follow-up is now visible in Booking.com's property chat at 10:15 on 25 Dec. Lake Tekapo remains a visit rather than an overnight. `MASTER-TRIP-STATE.md` is authoritative for booking status.
+1. **Accommodation:** all 15 nights from 25 December through 9 January are confirmed across 14 properties. Do not book another hotel unless deliberately replacing an existing reservation. Ramada's after-hours arrival instructions have now arrived: use the external **CORONET ENTRANCE** lockbox/safe and the named key envelope; keep the actual code private in the registered email. The remaining operational checks are the Park Hotel's three-adult occupancy, providing Ramada with the rental registration after 26 Dec pickup, and Scenic Dunedin's limited NZD 35 parking. Lake Tekapo remains a visit rather than an overnight. `MASTER-TRIP-STATE.md` is authoritative for booking status.
 2. **Peak attractions:** Skyline Gondola + five Luge rides, Nomad Glenorchy/Paradise LOTR, RealNZ Milford and RealNZ Te Anau Glowworms are now confirmed. Remaining timed work is Ata Whenua, Wētā Workshop, Rotorua trial flight, Te Puia evening experience and the 45-minute Waitomo Glowworm Cave tour. Deer Park is no longer actionable: its live official calendar shows 26 Dec closed and 27–28 Dec sold out. Register the official Hobbiton live-availability alert immediately: the official 18 Dec check for three people showed all 8 Jan Signature, Lunch Combo and Second Breakfast inventory fully booked. Wai-O-Tapu accepts walk-ins and is lower booking risk.
 
 ### Transport already settled
@@ -93,7 +93,7 @@ Christmas Day is an airport-transfer day, not a sightseeing day. The Scoot arriv
 | 12:10 | Friend's scheduled Scoot arrival at Sydney T1. Follow the transfer instructions applicable to the separately booked Qantas sector and be prepared for Australian border formalities if airside transfer is not accepted. |
 | By 13:05 | Both passengers should be at the correct Qantas international check-in area with boarding passes and travel documents. Do not leave the airport. |
 | 16:05–21:05 | **QF123 Sydney → Queenstown.** |
-| After Queenstown arrival | Complete New Zealand entry formalities and take a taxi/rideshare to **Ramada Remarkables Park, 24 Hawthorne Drive**. The Executive King Studio is confirmed and paid. After the first email bounced, the 22:15–22:45 arrival estimate, lockbox-email reminder and post-collection car-detail question were successfully submitted through Booking.com's property chat at 10:15 on 25 Dec; Ramada's reply is pending. The hotel previously confirmed an external after-hours lockbox and will send its PIN/instructions to the registered email on the evening of arrival, so check the email before leaving Queenstown Airport. Do not collect the rental; it begins tomorrow. |
+| After Queenstown arrival | Complete New Zealand entry formalities and take a taxi/rideshare to **Ramada Remarkables Park, 24 Hawthorne Drive**. The Executive King Studio is confirmed and paid. Ramada's 25 Dec reply says reception closes at 22:00; use the external box marked **CORONET ENTRANCE**, enter the safe code kept privately in the registered email and collect the envelope bearing the guest name/temporary key. Use the intercom/phone if access fails. Do not collect the rental; it begins tomorrow. The rental registration question was not answered, so give the plate/make/model to reception or Booking.com property chat after pickup. |
 
 **Overnight:** **Ramada Hotel & Suites by Wyndham, Remarkables Park Queenstown — booked, Executive King Studio, 25–27 December.**
 **Fixed anchor:** QF123.  
@@ -101,35 +101,36 @@ Christmas Day is an airport-transfer day, not a sightseeing day. The Scoot arriv
 
 ## Day 2 — Saturday 26 December: Arrowtown → Crown Range → Wānaka → Kawarau
 
-This deliberately absorbs Crown Range, Cardrona and Wānaka early in the trip, freeing 31 December for Aoraki and the westward crossing. It is a long scenic loop, but almost every attraction is drive-to. The live official Deer Park calendar shows 26 December closed and 27–28 December sold out, so Deer Park is removed rather than left as a false target. Lunch is protected and the recovered late afternoon keeps the day comfortable.
+This deliberately absorbs Crown Range, Cardrona and Wānaka early in the trip, freeing 31 December for Aoraki and the westward crossing. The live official Deer Park calendar shows 26 December closed and 27–28 December sold out, so Deer Park is removed rather than left as a false target. Cardrona Hotel's official holiday notice says it reopens at **12:00 noon on Boxing Day**; that makes Cardrona the strongest verified proper-lunch target if a table is available. The friend does not have to join every walk: he may sit in Arrowtown or return to the booked Ramada after Kawarau while Howard continues to Kelvin Grove alone. Puzzling World is deliberately excluded.
 
 | Time | Plan |
 |---|---|
 | 07:30–08:05 | Use the declared packaged chestnuts/biscuits as a small bridge breakfast. The friend may keep sleeping at Ramada while the primary driver goes to collect the car. |
 | 08:15–09:00 | Collect the confirmed Omega hybrid; photograph every panel, wheel, glass surface and the fuel gauge. Confirm Gold Cover and the authorised drivers printed on the agreement, then return to Ramada. |
 | 09:00–09:40 | **Proper breakfast at Eatery by Frank's beneath Ramada, subject to confirmed Boxing Day hours.** If closed, use the first open Frankton/Arrowtown café after collecting the car; do not let this become a long search. |
-| 09:40–10:15 | **Ramada → [`Arrowtown Chinese Settlement`](https://www.google.com/maps/search/?api=1&query=Arrowtown+Chinese+Settlement).** Use Buckingham Street and the settlement; keep the Arrow River extension to 20–30 minutes because this is no longer the walking day. |
-| 10:15–10:45 | Arrowtown Chinese Settlement and short river option. |
-| 10:45–11:15 | **Arrowtown → [`Crown Range Summit`](https://www.google.com/maps/search/?api=1&query=Crown+Range+Summit%2C+New+Zealand).** |
-| 11:15–11:35 | Crown Range drive-to panorama, weather and parking permitting. If the pass is unsafe or closed, use Arrow Junction → Cromwell → Luggate and skip Cardrona. |
-| 11:35–12:00 | **Crown Range → [`Cardrona Hotel`](https://www.google.com/maps/search/?api=1&query=Cardrona+Hotel%2C+New+Zealand).** Short exterior/photo stop only. |
-| 12:00–12:30 | **Cardrona → Wānaka.** Park centrally for lunch. |
-| **12:30–13:30** | **Proper seated lunch in Wānaka.** This is protected even if the summit stop ran late. |
-| 13:30–14:10 | Low-walking Wānaka pair: [`#ThatWānakaTree`](https://www.google.com/maps/search/?api=1&query=That+Wanaka+Tree) and the drive-to [`Wānaka War Memorial and Lookout`](https://www.google.com/maps/search/?api=1&query=Wanaka+War+Memorial+and+Lookout). Skip the tree first if parking is awkward. |
-| 14:10–15:20 | **Wānaka → Cromwell → [`Kawarau Bungy Centre`](https://www.google.com/maps/search/?api=1&query=Kawarau+Bungy+Centre).** Use this as the return route rather than backtracking over Crown Range. |
-| 15:20–16:00 | Historic bridge and gorge viewpoint. Watching is free; do not add a jump unless it was chosen in advance. The longer allowance replaces the unavailable Deer Park stop. |
-| 16:00–16:30 | **Kawarau → [`Kelvin Grove Beach / Grove Lane`](https://www.google.com/maps/search/?api=1&query=Grove+Lane+and+Cedar+Drive%2C+Kelvin+Heights%2C+Queenstown).** This is optional; drive directly to Ramada if the friend is tired or the weather is poor. |
-| **16:30–17:10 · optional** | **Seated lake-and-mountain view:** use the public shoreline access near the Grove Lane–Cedar Drive corner, where there are benches, a stony beach and nearby picnic areas. The friend can sit while Howard uses only a short out-and-back section of the sculpture trail. Do not attempt to enter Deer Park or the golf course. |
-| 17:10–17:30 | **Kelvin Grove → Ramada Remarkables Park.** |
-| 17:30–19:10 | **Flexible recovery block:** rest at Ramada, use Remarkables Park cafés/shops, or bring forward the tentative Charles catch-up. Skip Kelvin Grove first if more recovery time is needed. |
+| 09:40–10:15 | **Ramada → [`Arrowtown Chinese Settlement`](https://www.google.com/maps/search/?api=1&query=Arrowtown+Chinese+Settlement).** |
+| 10:15–10:55 | **Split option:** the friend may sit in central Arrowtown/Buckingham Green or a café while Howard walks the Chinese Settlement and an Arrow River out-and-back, returning to the same car. Shorten only if breakfast ran late. |
+| 10:55–11:25 | **Arrowtown → [`Crown Range Summit`](https://www.google.com/maps/search/?api=1&query=Crown+Range+Summit%2C+New+Zealand).** |
+| 11:25–11:45 | Crown Range drive-to panorama, weather and parking permitting. If the pass is unsafe or closed, use Arrow Junction → Cromwell → Luggate and skip Cardrona. |
+| 11:45–12:05 | **Crown Range → [`Cardrona Hotel`](https://www.google.com/maps/search/?api=1&query=Cardrona+Hotel%2C+New+Zealand).** The official holiday notice says the hotel reopens at 12:00 on Boxing Day. |
+| **12:05–13:05** | **Preferred proper seated lunch at Cardrona Hotel.** Call/reserve first because opening is verified but a table is not. If it cannot seat the group, continue to Wānaka and use a restaurant with confirmed Boxing Day service; never replace lunch with snacks. |
+| 13:05–13:35 | **Cardrona → Wānaka.** |
+| 13:35–14:15 | Low-walking group pair: [`#ThatWānakaTree`](https://www.google.com/maps/search/?api=1&query=That+Wanaka+Tree) and drive-to [`Wānaka War Memorial and Lookout`](https://www.google.com/maps/search/?api=1&query=Wanaka+War+Memorial+and+Lookout). If the friend wants to sit, use the lakefront while Howard handles the tree/photo stop. |
+| 14:15–15:25 | **Wānaka → Cromwell → [`Kawarau Bungy Centre`](https://www.google.com/maps/search/?api=1&query=Kawarau+Bungy+Centre).** Use this as the return route rather than backtracking over Crown Range. |
+| 15:25–16:05 | Historic bridge and gorge viewpoint. The official centre is open 08:30–17:00 in summer and operates on public holidays except Christmas Day; spectator entry and parking are free. |
+| 16:05–16:25 | **Kawarau → Ramada Remarkables Park.** This is the deliberate hotel drop-off: the friend can end his day here without constraining Howard's optional walk. |
+| 16:25–16:45 · optional | **Howard alone: Ramada → [`Kelvin Grove Beach / Grove Lane`](https://www.google.com/maps/search/?api=1&query=Grove+Lane+and+Cedar+Drive%2C+Kelvin+Heights%2C+Queenstown).** If the friend still wants the view, he can join and use the shoreline benches. |
+| **16:45–18:00 · optional** | **Kelvin Grove shoreline/sculpture-trail out-and-back.** Howard may take a longer walk because the friend is resting at the booked hotel; if both go, keep a clear reunion time at the same parked car and let the friend remain by the benches/picnic area. Do not attempt to enter Deer Park or the golf course. |
+| 18:00–18:20 | **Kelvin Grove → Ramada Remarkables Park.** |
+| 18:20–19:10 | Recovery/shower block before the tentative catch-up or dinner. Skip Kelvin Grove first if energy or weather is poor. |
 | 19:30 onward | Tentative catch-up with Charles if schedules align; otherwise Fergburger or another proper dinner. |
 
 **Driving:** roughly 190–215 km / about 3 h 30–4 h.
 **Overnight:** **Ramada Remarkables Park — booked second night.**
 **Priority target:** the complete Arrowtown–Crown Range–Cardrona–Wānaka scenic loop with a proper lunch.
-**Cut order:** Wānaka Tree → Kawarau → Cardrona exterior. Never cut lunch or safe driving.
+**Cut order:** Kelvin Grove solo extension → Wānaka Tree → Kawarau dwell time. Do not cut the verified-noon lunch target, safe driving or the Ramada rest/drop option.
 
-**Deer Park status:** unavailable. The live official calendar checked 25 December shows 26 December closed and 27–28 December sold out. Official access requires a valid vehicle booking and gate code; walking and cycling access are prohibited. Peninsula Hill and the film-location viewpoints are inside the private farm, so do not drive to the entrance hoping to look around. The public Kelvin Grove shoreline is the low-walking substitute. Queenstown Golf Club's café normally offers an excellent seated view, but the club officially closes on 26 December. Skyline is booked for tomorrow morning; do not duplicate it tonight. Nevis Swing remains too remote.
+**Deer Park status:** unavailable. The live official calendar checked 25 December shows 26 December closed and 27–28 December sold out. Official access requires a valid vehicle booking and gate code; walking and cycling access are prohibited. Peninsula Hill and the film-location viewpoints are inside the private farm, so do not drive to the entrance hoping to look around. The public Kelvin Grove shoreline is the substitute, with the Ramada drop-off allowing Howard to walk without making the friend wait. Queenstown Golf Club's café normally offers an excellent seated view, but the club officially closes on 26 December. Puzzling World is not included because it does not suit the friend's interests. Skyline is booked for tomorrow morning; do not duplicate it tonight. Nevis Swing remains too remote.
 
 **Shotover Jet alternative — choose instead of the Wānaka loop, not in addition:** after breakfast, use Arrowtown until about 10:35, drive to the Shotover Jet River Base at 3 Arthurs Point Road for an approximately 11:30 departure and check in 30 minutes beforehand. Allow about one hour total when self-driving, then take a proper 12:30–13:30 lunch before Kawarau and an early Ramada reset. This low-walking thrill branch costs NZD 199 per adult and deletes Crown Range Summit, Cardrona Hotel, Wānaka lunch and both Wānaka viewpoints. Use it only if both travellers actively prefer high-speed canyon riding to the scenic road loop.
 
@@ -526,22 +527,22 @@ This keeps the same Rotorua → Waitomo → Auckland route while giving Howard a
 
 | Nights | Base | Booking logic |
 |---|---|---|
-| 25–26 Dec | **Ramada Remarkables Park, Queenstown — BOOKED/PAID** | Executive King Studio for two, 25–27 Dec; total **NZD 879.76 paid**. Check-in 14:00–22:00 and checkout by 10:00. The hotel confirmed after-hours lockbox access and will email the PIN/instructions on the arrival evening. After the first email bounced, the 25 Dec follow-up with the 22:15–22:45 arrival estimate, lockbox reminder and post-collection car-detail question was successfully sent in Booking.com's property chat at 10:15; reply pending. Parking is limited and subject to availability. |
+| 25–26 Dec | **Ramada Remarkables Park, Queenstown — BOOKED/PAID** | Executive King Studio for two, 25–27 Dec; total **NZD 879.76 paid**. Check-in 14:00–22:00 and checkout by 10:00. Ramada's arrival-evening reply supplies the external **CORONET ENTRANCE** lockbox/safe and named-envelope procedure; the code stays private in the registered email. Reception is 07:00–22:00. The rental-registration question was not answered, so supply the plate/make/model after the 26 Dec pickup. Parking is limited and subject to availability. |
 | 27–28 Dec | **Fiordland Hotel, Te Anau — BOOKED** | Standard Room for two; paid **AUD 337.91**; check-in after 15:00 and checkout before 10:00. The booking is non-refundable and non-amendable. Free Wi-Fi and parking are included. Positions Milford. |
 | 28–29 Dec | **Te Anau Lakefront Backpackers — BOOKED** | Double Room with Private Bathroom for two; **NZD 166**; check-in 14:00–20:00 and checkout by 10:00. No meal plan. Cancellation now costs the full NZD 166. Retains Glowworms/Ata Whenua before moving south. |
 | 29 Dec | **Tower Lodge Motel, Invercargill — BOOKED** | Deluxe One-Bedroom Apartment for two; NZD 182 payable at the property; check-in 14:00–21:00 and checkout 07:30–10:00. Free cancellation through 27 Dec 23:59; full charge from 28 Dec. |
 | 30 Dec | **Scenic Hotel Dunedin City — BOOKED/PAID** | Two Double Beds for two; **AUD 127.63 paid through Agoda**; check-in after 14:00 and checkout before 10:00. Now non-refundable. Recovery-only overnight after the Catlins; no city sightseeing is promised. Parking was requested but remains unconfirmed; limited onsite parking is NZD 35. |
-| 31 Dec | **Mt Dobson Motel, Kimbell — BOOKED** | Family Studio, NZD 230; free cancellation before 23:59 on 28 Dec; check-in ends 21:00. Kimbell is the settled route/value choice over Ōmarama. |
+| 31 Dec | **Mt Dobson Motel, Kimbell — BOOKED** | Family Studio, NZD 230; a 25 Dec payment notice scheduled the automatic NZD 230 charge about 23 hours later, so verify success. Free cancellation remains before 23:59 on 28 Dec; check-in ends 21:00. Kimbell is the settled route/value choice over Ōmarama. |
 | 1 Jan | **Pavilions Hotel Christchurch — BOOKED/PAID** | Executive Spa Studio for two; **AUD 177.96 paid through Agoda**; check-in after 14:00 and checkout before 10:00. Parking and 24-hour reception are included benefits. Free cancellation applies before 27 Dec; 79% refund from 27 Dec and no refund from 28 Dec. Bedding/quiet-room requests remain subject to availability. |
 | 2 Jan | **Buller Court on Palmerston, Westport — BOOKED/PAID** | Basic Studio for two; **AUD 119.47 paid** through a restrictive Booking.com Partner Offer; check-in 14:00–21:00 and checkout by 10:00. Double and single beds. Free cancellation through 31 Dec 23:59; full charge from 1 Jan. |
-| 3 Jan | **AAA Marlin Motel, Picton — BOOKED** | Queen Studio for two; NZD 185, Booking.com charge pending; check-in 14:00–20:00 and checkout by 10:00. Arrival 17:15–18:00 is approved. Early key return and parking were requested for the 06:45 ferry check-in. |
+| 3 Jan | **AAA Marlin Motel, Picton — BOOKED** | Queen Studio for two; a 25 Dec payment notice scheduled the automatic NZD 185 charge about 23 hours later, so verify success. Check-in 14:00–20:00 and checkout by 10:00. Arrival 17:15–18:00 is approved. Early key return and parking were requested for the 06:45 ferry check-in. |
 | 4 Jan | **Apollo Lodge, Wellington — BOOKED** | Booking.com Twin Studio for three adults, **AUD 150.33 / NZD 181.80**; no payment recorded at the 25 Dec check. Arrival 19:00–20:00 is approved. Queen and single beds, a quiet room and parking were requested. Free cancellation through 1 Jan 23:59; full charge from 2 Jan. Budget for the disclosed 2% card fee and NZD 500 refundable damage deposit. The direct Edwardian Twin is a different upstairs room and is not booked. |
 | 5 Jan | **The Park Hotel Ruapehu, National Park — BOOKED/PAID** | Family Mezzanine; **AUD 151.37 paid** through a restrictive Booking.com Partner Offer; check-in 14:00–20:30 and checkout by 10:00. Free cancellation through 3 Jan 23:59; full charge from 4 Jan. **The confirmation and manage page omit occupancy, so confirm explicitly that all three adults are accepted.** |
 | 6 Jan | **Finlay Jack's Backpackers, Taupō — BOOKED** | Triple Room with Bathroom for three; NZD 188, Booking.com charge pending; check-in 14:00–19:00 and checkout 08:00–10:00. Arrival request approved. Free cancellation through 3 Jan 23:59; full charge from 4 Jan. Contact the property if timing may exceed 19:00. |
 | 7 Jan | **PURE Motel, Rotorua — BOOKED/PAID** | Family Suite Multi-space for three; queen plus single; **AUD 168.82 paid through Agoda**; check-in after 14:00 and checkout before 10:00. Parking is included. Free cancellation applies before 1 Jan; 79% refund from 1 Jan and no refund from 2 Jan. |
 | 8 Jan | **Airport Gold Star Motel, Auckland — BOOKED** | Deluxe Suite for three; NZD 150 payable at the property; check-in from 14:00 and checkout by 10:00. The arrival request was approved. Non-refundable and dates cannot be changed; 3% credit/overseas-card surcharge and NZD 100 refundable damage deposit apply. The shuttle is irrelevant because the Omega car is returned at 08:15. |
 
-All accommodation is now confirmed. Do not create duplicate reservations from the superseded pre-booking comparisons. The open accommodation checks are Park Hotel occupancy for three adults, Ramada's reply and arrival-evening lockbox message, Scenic Dunedin parking and the scheduled/pending OTA charges noted above.
+All accommodation is now confirmed. Do not create duplicate reservations from the superseded pre-booking comparisons. The open accommodation checks are Park Hotel occupancy for three adults, giving Ramada the rental registration after pickup, Scenic Dunedin parking and verifying the scheduled Mt Dobson/AAA Marlin OTA charges. Ramada's after-hours arrival procedure is no longer open.
 
 ## Fuel plan
 
@@ -570,6 +571,8 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 **Navigation rule:** use Waze for live traffic and hazard information only while connected. It has no true downloadable offline-map mode. Before travel, download Google Maps or Apple Maps for four blocks: Queenstown–Fiordland–Catlins–Dunedin; Dunedin–Aoraki–Tekapo–Mount Sunday–Christchurch; Christchurch–Arthur's Pass–West Coast–Kaikōura–Picton; and Wellington–Tongariro–Taupō–Rotorua–Hobbiton–Waitomo–Auckland. Save each remote destination pin and screenshot the final junctions.
 
 **Network choice:** Spark has the slight terrestrial-rural advantage. One NZ becomes the more resilient single-SIM choice if the phone and plan qualify for One NZ Satellite Data, because selected apps include Google Maps and WhatsApp outside tower coverage; Waze is not listed. Satellite service needs a compatible phone, eligible plan/add-on and clear view of the sky, and is a backup rather than broadband.
+
+**Purchased Spark status:** the 25 Dec emails confirm the Spark eSIM is active, but the attached Smart Prepaid base describes casual per-use data rather than an included travel bundle. Add and verify a proper value/data pack in MySpark before using it for navigation; otherwise keep mobile data off on that eSIM and rely on offline maps plus the other roaming/eSIM service.
 
 ## What the active plan deliberately does not force
 
@@ -626,7 +629,8 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 - [x] Remaining South Island accommodation: Scenic Dunedin, Mt Dobson Kimbell, Pavilions Christchurch, Buller Court Westport and AAA Marlin Picton are confirmed.
 - [x] North Island accommodation: Apollo Lodge Wellington, The Park Hotel National Park, Finlay Jack's Taupō, PURE Motel Rotorua and Airport Gold Star Auckland are confirmed.
 - [ ] Confirm that The Park Hotel's Family Mezzanine reservation accepts all three adults; occupancy is absent from both confirmation and manage-booking views.
-- [ ] Monitor Ramada's reply to the late-arrival/car-detail message successfully submitted in Booking.com's property chat at 10:15 on 25 Dec; then check the registered email before leaving Queenstown Airport for the actual lockbox PIN/instructions.
+- [x] Ramada after-hours procedure received: external CORONET ENTRANCE lockbox/safe and named key envelope; code retained privately in the registered email.
+- [ ] After 26 Dec car pickup, give Ramada the Omega registration/make/model because the reply did not answer how to pre-register a vehicle collected after check-in.
 - [ ] Confirm Scenic Dunedin's limited NZD 35 onsite parking; the request is not a reserved bay.
 - [x] RealNZ Milford Sound Classic Cruise for two, 28 Dec 13:55–15:25; peak-period plan arrives at least one hour early.
 - [x] RealNZ Te Anau Glowworm Caves for two, 29 Dec 10:15–12:30; check in 09:45.
@@ -634,6 +638,7 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 - [x] Nomad Safaris Glenorchy/Paradise LOTR 4WD tour for two, 27 Dec 13:30; meet at 37 Shotover Street by 13:25.
 - [x] Skyline Queenstown, 27 Dec at 09:30: confirmed Gondola + five Luge rides for two adults; NZD 208 paid. Reach the base by 08:45.
 - [x] Deer Park Heights ruled out: 26 Dec closed and 27–28 Dec sold out on the live official calendar.
+- [ ] Add and verify a proper Spark data/value pack; the activated Smart Prepaid eSIM currently shows casual data rates rather than a bundled allowance.
 - [ ] Written Omega approval for Slope Point Road, Rewcastle Road/McLean Falls, Nugget Point Road and Hakatere Potts Road.
 - [ ] Wētā Workshop.
 - [ ] Rotorua trial flight.
