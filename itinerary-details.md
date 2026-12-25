@@ -24,7 +24,7 @@
 ### Book immediately
 
 1. **Accommodation:** all 15 nights from 25 December through 9 January are confirmed across 14 properties. Do not book another hotel unless deliberately replacing an existing reservation. The remaining operational checks are the Park Hotel's three-adult occupancy, Ramada's reply plus the arrival-evening lockbox PIN/instructions, and Scenic Dunedin's limited NZD 35 parking. The Ramada follow-up is now visible in Booking.com's property chat at 10:15 on 25 Dec. Lake Tekapo remains a visit rather than an overnight. `MASTER-TRIP-STATE.md` is authoritative for booking status.
-2. **Peak attractions:** Nomad Glenorchy/Paradise LOTR, RealNZ Milford and RealNZ Te Anau Glowworms are now confirmed. Remaining timed work is Skyline (only if its 27 Dec morning slot still fits), Ata Whenua, Wētā Workshop, Rotorua trial flight, Te Puia evening experience and the 45-minute Waitomo Glowworm Cave tour. Deer Park is no longer actionable: its live official calendar shows 26 Dec closed and 27–28 Dec sold out. Register the official Hobbiton live-availability alert immediately: the official 18 Dec check for three people showed all 8 Jan Signature, Lunch Combo and Second Breakfast inventory fully booked. Wai-O-Tapu accepts walk-ins and is lower booking risk.
+2. **Peak attractions:** Skyline Gondola + five Luge rides, Nomad Glenorchy/Paradise LOTR, RealNZ Milford and RealNZ Te Anau Glowworms are now confirmed. Remaining timed work is Ata Whenua, Wētā Workshop, Rotorua trial flight, Te Puia evening experience and the 45-minute Waitomo Glowworm Cave tour. Deer Park is no longer actionable: its live official calendar shows 26 Dec closed and 27–28 Dec sold out. Register the official Hobbiton live-availability alert immediately: the official 18 Dec check for three people showed all 8 Jan Signature, Lunch Combo and Second Breakfast inventory fully booked. Wai-O-Tapu accepts walk-ins and is lower booking risk.
 
 ### Transport already settled
 
@@ -50,7 +50,7 @@ Live-policy notes: the 25 Dec confirmation audit supersedes the earlier Milford/
 
 - Tongariro Alpine Crossing shuttle: only book when the group wants the full 19.4 km hike and the weather window is credible.
 - Generic city attractions and optional short walks.
-- Skyline Gondola + three Luge rides is now planned for 27 Dec morning. Shotover Jet remains a complete 26 Dec alternative that replaces Wānaka/Cardrona/Crown Range; Nevis Swing remains optional. Do not stack these onto already full days.
+- Skyline Gondola + five Luge rides is confirmed for 27 Dec at 09:30. Shotover Jet remains a complete 26 Dec alternative that replaces Wānaka/Cardrona/Crown Range; Nevis Swing remains optional. Do not stack these onto already full days.
 
 ### Resolve before treating the route as locked
 
@@ -137,11 +137,12 @@ Use the confirmed Nomad Safaris tour. Its 4WD transport, guide and access throug
 
 | Time | Plan |
 |---|---|
-| 07:45–08:25 | Breakfast, check out and load the car. Keep the start efficient: the first practical Luge window and a proper lunch both need protection. |
+| 07:45–08:25 | Breakfast, check out and load the car. Keep the start efficient: the confirmed 09:30 Luge session and a proper lunch both need protection. |
 | 08:25–08:45 | **Ramada → [`Skyline Queenstown Base Terminal`](https://www.google.com/maps/search/?api=1&query=Skyline+Queenstown+Base+Terminal%2C+Brecon+Street%2C+Queenstown).** Use the multi-storey car park behind the Gondola base. |
-| **08:45–10:40** | **Planned Skyline Gondola + 3 Luge Rides.** Gondola opens 09:00 and Luge 09:30 on 27 Dec. Use the first practical booked ride window; allow for holiday queues and leave the top by 10:40 even if one ride remains. The checked adult package is NZD 99 each and official online changes/cancellations require at least 48 hours. |
-| 11:00–12:15 | **Proper seated lunch in Queenstown.** This is protected; Skyline does not run into lunch. |
-| 12:15–13:15 | Use toilets, collect anything needed from the car and walk to **[`Info & Track / Info & Snow, 37 Shotover Street`](https://www.google.com/maps/search/?api=1&query=Info+and+Track+37+Shotover+Street+Queenstown)**. Be ready by 13:25. |
+| **08:45–11:10** | **CONFIRMED — Skyline Gondola + 5 Luge Rides for two, 09:30 session.** The booking requires arrival at the base 45 minutes early. Gondola opens 09:00; allow at least 20 minutes per ride as instructed in the confirmation. The five-ride package is paid at NZD 208 total. |
+| 11:10–11:30 | Descend, validate the Gondola ticket for the advertised 20% parking discount and collect the car. The discount and a bay remain subject to availability. |
+| 11:35–12:35 | **Proper seated lunch in central Queenstown.** Keep service efficient but do not replace lunch with snacks. |
+| 12:35–13:20 | Use toilets, collect anything needed from the car and walk to **[`Info & Track / Info & Snow, 37 Shotover Street`](https://www.google.com/maps/search/?api=1&query=Info+and+Track+37+Shotover+Street+Queenstown)**. Be ready by 13:25. |
 | **13:30–about 17:45** | **CONFIRMED — Nomad Safaris Glenorchy Lord of the Rings 4WD Tour for two.** Four-hour guided trip through Glenorchy and Paradise; easy 15-minute return walk is optional for the friend. Busy-period pickup may run up to 15 minutes late, so treat 18:00 as the conservative finish. |
 | 17:45–18:30 | Proper early dinner in Queenstown. If pickup ran late, shorten restaurant browsing rather than skipping dinner. Skyline is no longer an evening option because the repositioning drive is more valuable. |
 | **18:30–20:45** | **Queenstown → Te Anau, about 171 km / allow 2 h 15.** The guided operator has done the afternoon driving, so use the remaining summer light to reposition. A 15-minute tour delay can move arrival toward 21:00. Stop immediately if sleepy; do not compress the road time. Search the booked Fiordland Hotel directly. |
@@ -151,7 +152,7 @@ Use the confirmed Nomad Safaris tour. Its 4WD transport, guide and access throug
 
 **Overnight:** Te Anau.
 
-**Must-do:** Skyline Gondola + three Luge rides in the morning, then guided LOTR landscapes.
+**Must-do:** confirmed Skyline Gondola + five Luge rides in the morning, then guided LOTR landscapes.
 **Weather fallback:** Queenstown indoor/rest afternoon; ask the operator about moving the tour.
 
 ## Day 4 — Monday 28 December: Milford Road + Milford Sound cruise
@@ -603,7 +604,7 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 - **Nevis Swing:** expensive and remote; only add it for strong specific interest.
 - **Fergburger:** flexible meal rather than a timed attraction.
 - **Charles catch-up:** tentative evening of 26 Dec; no venue or time is fixed.
-- **Skyline Gondola + three Luge rides:** planned for 27 Dec 08:45–10:40; book the NZD 99 adult package and protect the 10:40 hard stop. Stargazing remains optional only if energy, weather and sleep permit.
+- **Skyline Gondola + five Luge rides:** confirmed and paid for two adults on 27 Dec at 09:30, NZD 208 total. Reach the base by 08:45, allow at least 20 minutes per ride and protect the proper lunch plus the 13:25 Nomad meeting. Stargazing remains optional only if energy, weather and sleep permit.
 
 ## Final booking checklist
 
@@ -627,7 +628,7 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 - [x] RealNZ Te Anau Glowworm Caves for two, 29 Dec 10:15–12:30; check in 09:45.
 - [ ] Ata Whenua – Shadowland, 29 Dec 17:00; the live 25 Dec cinema timetable confirms this session.
 - [x] Nomad Safaris Glenorchy/Paradise LOTR 4WD tour for two, 27 Dec 13:30; meet at 37 Shotover Street by 13:25.
-- [ ] Skyline Queenstown, 27 Dec morning: Gondola + three Luge rides for two adults; target the first practical 09:30 Luge window and leave by 10:40.
+- [x] Skyline Queenstown, 27 Dec at 09:30: confirmed Gondola + five Luge rides for two adults; NZD 208 paid. Reach the base by 08:45.
 - [x] Deer Park Heights ruled out: 26 Dec closed and 27–28 Dec sold out on the live official calendar.
 - [ ] Written Omega approval for Slope Point Road, Rewcastle Road/McLean Falls, Nugget Point Road and Hakatere Potts Road.
 - [ ] Wētā Workshop.
