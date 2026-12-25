@@ -118,8 +118,10 @@ This deliberately absorbs Crown Range, Cardrona and Wānaka early in the trip, f
 | 13:30–14:10 | Low-walking Wānaka pair: [`#ThatWānakaTree`](https://www.google.com/maps/search/?api=1&query=That+Wanaka+Tree) and the drive-to [`Wānaka War Memorial and Lookout`](https://www.google.com/maps/search/?api=1&query=Wanaka+War+Memorial+and+Lookout). Skip the tree first if parking is awkward. |
 | 14:10–15:20 | **Wānaka → Cromwell → [`Kawarau Bungy Centre`](https://www.google.com/maps/search/?api=1&query=Kawarau+Bungy+Centre).** Use this as the return route rather than backtracking over Crown Range. |
 | 15:20–16:00 | Historic bridge and gorge viewpoint. Watching is free; do not add a jump unless it was chosen in advance. The longer allowance replaces the unavailable Deer Park stop. |
-| 16:00–16:40 | **Kawarau → Ramada Remarkables Park.** If the group preferred more Wānaka lakefront time, this can move later without threatening a booking. |
-| 16:40–19:10 | **Flexible recovery block:** rest at Ramada, use Remarkables Park cafés/shops, or bring forward the tentative Charles catch-up. Do not invent another long drive merely to fill Deer Park's former slot. |
+| 16:00–16:30 | **Kawarau → [`Kelvin Grove Beach / Grove Lane`](https://www.google.com/maps/search/?api=1&query=Grove+Lane+and+Cedar+Drive%2C+Kelvin+Heights%2C+Queenstown).** This is optional; drive directly to Ramada if the friend is tired or the weather is poor. |
+| **16:30–17:10 · optional** | **Seated lake-and-mountain view:** use the public shoreline access near the Grove Lane–Cedar Drive corner, where there are benches, a stony beach and nearby picnic areas. The friend can sit while Howard uses only a short out-and-back section of the sculpture trail. Do not attempt to enter Deer Park or the golf course. |
+| 17:10–17:30 | **Kelvin Grove → Ramada Remarkables Park.** |
+| 17:30–19:10 | **Flexible recovery block:** rest at Ramada, use Remarkables Park cafés/shops, or bring forward the tentative Charles catch-up. Skip Kelvin Grove first if more recovery time is needed. |
 | 19:30 onward | Tentative catch-up with Charles if schedules align; otherwise Fergburger or another proper dinner. |
 
 **Driving:** roughly 190–215 km / about 3 h 30–4 h.
@@ -127,7 +129,7 @@ This deliberately absorbs Crown Range, Cardrona and Wānaka early in the trip, f
 **Priority target:** the complete Arrowtown–Crown Range–Cardrona–Wānaka scenic loop with a proper lunch.
 **Cut order:** Wānaka Tree → Kawarau → Cardrona exterior. Never cut lunch or safe driving.
 
-**Deer Park status:** unavailable. The live official calendar checked 25 December shows 26 December closed and 27–28 December sold out. Skyline is already planned for tomorrow morning; do not duplicate it tonight. Nevis Swing remains too remote.
+**Deer Park status:** unavailable. The live official calendar checked 25 December shows 26 December closed and 27–28 December sold out. Official access requires a valid vehicle booking and gate code; walking and cycling access are prohibited. Peninsula Hill and the film-location viewpoints are inside the private farm, so do not drive to the entrance hoping to look around. The public Kelvin Grove shoreline is the low-walking substitute. Queenstown Golf Club's café normally offers an excellent seated view, but the club officially closes on 26 December. Skyline is booked for tomorrow morning; do not duplicate it tonight. Nevis Swing remains too remote.
 
 **Shotover Jet alternative — choose instead of the Wānaka loop, not in addition:** after breakfast, use Arrowtown until about 10:35, drive to the Shotover Jet River Base at 3 Arthurs Point Road for an approximately 11:30 departure and check in 30 minutes beforehand. Allow about one hour total when self-driving, then take a proper 12:30–13:30 lunch before Kawarau and an early Ramada reset. This low-walking thrill branch costs NZD 199 per adult and deletes Crown Range Summit, Cardrona Hotel, Wānaka lunch and both Wānaka viewpoints. Use it only if both travellers actively prefer high-speed canyon riding to the scenic road loop.
 
@@ -139,7 +141,9 @@ Use the confirmed Nomad Safaris tour. Its 4WD transport, guide and access throug
 |---|---|
 | 07:45–08:25 | Breakfast, check out and load the car. Keep the start efficient: the confirmed 09:30 Luge session and a proper lunch both need protection. |
 | 08:25–08:45 | **Ramada → [`Skyline Queenstown Base Terminal`](https://www.google.com/maps/search/?api=1&query=Skyline+Queenstown+Base+Terminal%2C+Brecon+Street%2C+Queenstown).** Use the multi-storey car park behind the Gondola base. |
-| **08:45–11:10** | **CONFIRMED — Skyline Gondola + 5 Luge Rides for two, 09:30 session.** The booking requires arrival at the base 45 minutes early. Gondola opens 09:00; allow at least 20 minutes per ride as instructed in the confirmation. The five-ride package is paid at NZD 208 total. |
+| 08:45–09:00 | Check in/queue at the Skyline base. The booking requires arrival 45 minutes before the 09:30 Luge session. |
+| **09:00–09:30** | **Take the Gondola at 09:00** and proceed to the Luge area, allowing time for the safety briefing and helmet. |
+| **09:30–11:10** | **CONFIRMED — five Luge rides for two.** Allow at least 20 minutes per ride as instructed in the confirmation. The Gondola + five-ride package is paid at NZD 208 total. |
 | 11:10–11:30 | Descend, validate the Gondola ticket for the advertised 20% parking discount and collect the car. The discount and a bay remain subject to availability. |
 | 11:35–12:35 | **Proper seated lunch in central Queenstown.** Keep service efficient but do not replace lunch with snacks. |
 | 12:35–13:20 | Use toilets, collect anything needed from the car and walk to **[`Info & Track / Info & Snow, 37 Shotover Street`](https://www.google.com/maps/search/?api=1&query=Info+and+Track+37+Shotover+Street+Queenstown)**. Be ready by 13:25. |
