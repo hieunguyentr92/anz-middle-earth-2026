@@ -8,7 +8,7 @@
   <script>
     if(window.self!==window.top){
       const embeddedDay=new URLSearchParams(window.location.search).get('day');
-      window.location.replace('anz-middle-earth-route.html?v=20261216a'+(embeddedDay?'&day='+encodeURIComponent(embeddedDay):''));
+      window.location.replace('anz-middle-earth-route.html?v=20261225b'+(embeddedDay?'&day='+encodeURIComponent(embeddedDay):''));
     }
   </script>
   <style>
@@ -32,7 +32,7 @@
     .day p{font-size:1rem;line-height:1.58}.tag{margin-top:16px;padding:5px 10px;font-size:.74rem}
     .checks li,.parked p{font-size:1rem;line-height:1.65}
     footer{font-size:.86rem}
-    @media(max-width:580px){.wrap{width:min(100% - 22px,1240px)}.day{min-height:0}.hero{padding-top:38px}}
+    @media(max-width:580px){.wrap{width:min(100% - 22px,1240px)}.day{min-height:0}.hero{padding-top:38px}.route-frame{height:860px;min-height:760px}}
   </style>
 </head>
 <body>
@@ -56,8 +56,8 @@
     </div>
     <div class="map-shell wrap">
       <div class="map-top"><h2>Route map + Stewart Island comparison</h2><p>Use the active-trip views or the far-south control to compare the only major southern omission: Stewart Island. Switch between street and satellite imagery; driving lines follow roads when the live router is available.</p></div>
-      <iframe class="route-frame" id="route-map" src="anz-middle-earth-route.html?v=20261216a" title="Interactive Queenstown to Auckland route map" loading="eager"></iframe>
-      <div class="map-bottom"><span>The audited route now includes the booked Ramada base, Bluff, the Catlins, Aoraki, Edoras, Arthur's Pass, Greymouth, Punakaiki, Westport, Kaikōura and protected lunch/driver-rest decisions.</span><a id="full-map-link" href="anz-middle-earth-route.html?v=20261216a">Open map full-screen</a></div>
+      <iframe class="route-frame" id="route-map" src="anz-middle-earth-route.html?v=20261225b" title="Interactive Queenstown to Auckland route map" loading="eager"></iframe>
+      <div class="map-bottom"><span>The audited route now includes the booked Ramada base, Bluff, the Catlins, Aoraki, Edoras, Arthur's Pass, Greymouth, Punakaiki, Westport, Kaikōura and protected lunch/driver-rest decisions.</span><a id="full-map-link" href="anz-middle-earth-route.html?v=20261225b">Open map full-screen</a></div>
     </div>
     <section class="wrap" id="day-by-day">
       <div class="section-head"><h2>Day by day</h2><p>The active plan begins in Queenstown, takes the same confirmed Omega hybrid across Cook Strait, and finishes at an Auckland Airport hotel before NZ105.</p></div>
@@ -113,7 +113,7 @@
     function openDayCard(card){
       const day=card.dataset.day;
       document.querySelectorAll('.day[data-day]').forEach(item=>item.setAttribute('aria-current',String(item===card)));
-      const detailUrl='anz-middle-earth-route.html?v=20261216a&day='+encodeURIComponent(day);
+      const detailUrl='anz-middle-earth-route.html?v=20261225b&day='+encodeURIComponent(day);
       if(window.matchMedia('(max-width:720px)').matches){window.location.href=detailUrl;return}
       pendingDay=day;sendDayToMap();
       fullMapLink.href=detailUrl;
