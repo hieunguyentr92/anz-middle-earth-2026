@@ -101,7 +101,7 @@ Christmas Day is an airport-transfer day, not a sightseeing day. The Scoot arriv
 
 ## Day 2 — Saturday 26 December: Arrowtown → Crown Range → Wānaka → Kawarau
 
-This deliberately absorbs Crown Range, Cardrona and Wānaka early in the trip, freeing 31 December for Aoraki and the westward crossing. The live official Deer Park calendar shows 26 December closed and 27–28 December sold out, so Deer Park is removed rather than left as a false target. Cardrona Hotel's official holiday notice says it reopens at **12:00 noon on Boxing Day**; that makes Cardrona the strongest verified proper-lunch target if a table is available. The friend does not have to join every walk: he may sit in Arrowtown or return to the booked Ramada after Kawarau while Howard continues to Kelvin Grove alone. Puzzling World is deliberately excluded.
+This deliberately absorbs Crown Range, Cardrona and Wānaka early in the trip, freeing 31 December for Aoraki and the westward crossing. **Only the 08:15 car pickup is fixed; every later time below is a guide rail, not an appointment.** The live official Deer Park calendar shows 26 December closed and 27–28 December sold out, so Deer Park is removed rather than left as a false target. Cardrona Hotel's official holiday notice says it reopens at **12:00 noon on Boxing Day**; use it as the preferred proper-lunch target if convenient, with Wānaka as the fallback. The friend does not have to join every walk: he may sit in Arrowtown or return to the booked Ramada after Kawarau while Howard continues to Kelvin Grove alone. Puzzling World is deliberately excluded.
 
 | Time | Plan |
 |---|---|
@@ -113,7 +113,7 @@ This deliberately absorbs Crown Range, Cardrona and Wānaka early in the trip, f
 | 10:55–11:25 | **Arrowtown → [`Crown Range Summit`](https://www.google.com/maps/search/?api=1&query=Crown+Range+Summit%2C+New+Zealand).** |
 | 11:25–11:45 | Crown Range drive-to panorama, weather and parking permitting. If the pass is unsafe or closed, use Arrow Junction → Cromwell → Luggate and skip Cardrona. |
 | 11:45–12:05 | **Crown Range → [`Cardrona Hotel`](https://www.google.com/maps/search/?api=1&query=Cardrona+Hotel%2C+New+Zealand).** The official holiday notice says the hotel reopens at 12:00 on Boxing Day. |
-| **12:05–13:05** | **Preferred proper seated lunch at Cardrona Hotel.** Call/reserve first because opening is verified but a table is not. If it cannot seat the group, continue to Wānaka and use a restaurant with confirmed Boxing Day service; never replace lunch with snacks. |
+| **Around 12:05–13:05** | **Preferred proper seated lunch at Cardrona Hotel.** This is not a fixed reservation. If timing, appetite or table availability does not suit, continue to Wānaka and choose a restaurant with confirmed Boxing Day service; never replace lunch with snacks. |
 | 13:05–13:35 | **Cardrona → Wānaka.** |
 | 13:35–14:15 | Low-walking group pair: [`#ThatWānakaTree`](https://www.google.com/maps/search/?api=1&query=That+Wanaka+Tree) and drive-to [`Wānaka War Memorial and Lookout`](https://www.google.com/maps/search/?api=1&query=Wanaka+War+Memorial+and+Lookout). If the friend wants to sit, use the lakefront while Howard handles the tree/photo stop. |
 | 14:15–15:25 | **Wānaka → Cromwell → [`Kawarau Bungy Centre`](https://www.google.com/maps/search/?api=1&query=Kawarau+Bungy+Centre).** Use this as the return route rather than backtracking over Crown Range. |
