@@ -24,7 +24,7 @@
 ### Book immediately
 
 1. **Accommodation:** all 15 nights from 25 December through 9 January are confirmed across 14 properties. Do not book another hotel unless deliberately replacing an existing reservation. The remaining operational checks are the Park Hotel's three-adult occupancy, Ramada's reply plus the arrival-evening lockbox PIN/instructions, and Scenic Dunedin's limited NZD 35 parking. The Ramada follow-up is now visible in Booking.com's property chat at 10:15 on 25 Dec. Lake Tekapo remains a visit rather than an overnight. `MASTER-TRIP-STATE.md` is authoritative for booking status.
-2. **Peak attractions:** replace the declined/cancelled Glenorchy/Paradise LOTR request first, then book Milford cruise, Te Anau Glowworm Caves, Ata Whenua, Wētā Workshop, Rotorua trial flight, Te Puia evening experience and the 45-minute Waitomo Glowworm Cave tour. Register the official Hobbiton live-availability alert immediately: the official 18 Dec check for three people showed all 8 Jan Signature, Lunch Combo and Second Breakfast inventory fully booked. Wai-O-Tapu accepts walk-ins and is lower booking risk. Deer Park is now inside its seven-day window but still requires the assigned rental plate/make/model.
+2. **Peak attractions:** Nomad Glenorchy/Paradise LOTR, RealNZ Milford and RealNZ Te Anau Glowworms are now confirmed. Remaining timed work is Skyline (only if its 27 Dec morning slot still fits), Deer Park after receiving the rental plate/make/model, Ata Whenua, Wētā Workshop, Rotorua trial flight, Te Puia evening experience and the 45-minute Waitomo Glowworm Cave tour. Register the official Hobbiton live-availability alert immediately: the official 18 Dec check for three people showed all 8 Jan Signature, Lunch Combo and Second Breakfast inventory fully booked. Wai-O-Tapu accepts walk-ins and is lower booking risk.
 
 ### Transport already settled
 
@@ -34,9 +34,9 @@
 
 ### Date-sensitive experiences
 
-- Milford Sound cruise on 28 Dec.
-- Te Anau Glowworm Caves at 14:00 and Ata Whenua at 17:00 on 29 Dec; book both because the Invercargill drive depends on those sessions finishing on time.
-- Guided Glenorchy/Paradise LOTR tour on 27 Dec. The operator carries you in a comfortable 4WD van; you are not booking a self-drive or technical off-road experience. The tour also avoids taking the rental onto questionable unsealed/private approaches.
+- **Confirmed:** RealNZ Milford Sound Classic Cruise on 28 Dec, 13:55–15:25 for two.
+- **Confirmed:** RealNZ Te Anau Glowworm Caves on 29 Dec, 10:15–12:30 for two. Ata Whenua at 17:00 remains unbooked.
+- **Confirmed:** Nomad Safaris Glenorchy/Paradise LOTR tour on 27 Dec at 13:30 for two. The operator carries you in a 4WD vehicle; you are not booking a self-drive or technical off-road experience. The tour also avoids taking the rental onto questionable unsealed/private approaches.
 - Deer Park Heights on 26 Dec: the booking window is open, but the official instructions require the actual registration, make and model. Ask Omega whether it can provide the assigned car details before collection; otherwise book immediately after the 08:15 pickup and use the documented fallback if sold out.
 - Wētā Workshop on the first practical 5 Jan tour. The 4 Jan ferry/airport/licence-verification sequence makes a same-day tour unrealistic.
 - Rotorua trial flight on 7 Jan, with a weather/rebooking policy.
@@ -44,7 +44,7 @@
 - Hobbiton Movie Set on 8 Jan is a cancellation-alert objective, not available inventory. All official Signature departures plus the Lunch Combo and Second Breakfast were fully booked for three people at the 18 Dec live check.
 - Waitomo Glowworm Cave becomes the fallback day's fixed attraction. If Hobbiton remains unavailable, book a morning or late-morning 45-minute cave tour, follow it with proper lunch and use Hamilton Gardens before the Auckland Airport hotel. If a Hobbiton alert succeeds, re-time Waitomo only after the exact Hobbiton session is held.
 
-Live-policy notes checked 18 Dec: Southern Discoveries displayed 28 Dec Nature Cruise pricing from NZD 179/adult but the exact 12:45 session still needs checkout confirmation; RealNZ Glowworms starts at NZD 154/adult with direct cancellation at least 24 h before departure; Ata Whenua is NZD 14/adult and 32 minutes; Wētā runs extended peak hours but can fill; Rotorua's trial flight is NZD 250 and requires direct contact; Te Pō is NZD 203 from 17:30 or NZD 290 for the 16:00 combo; Wai-O-Tapu accepts walk-ins; Waitomo direct changes/cancellations require 24 h. These are current operator terms, not held inventory.
+Live-policy notes: the 25 Dec confirmation audit supersedes the earlier Milford/Glowworm availability notes. Nomad's four-hour Glenorchy tour, RealNZ's 13:55 Classic Cruise and RealNZ's 10:15 Glowworm Caves are confirmed. RealNZ requires at least 24 h notice in NZ time for direct changes/cancellations. Ata Whenua is NZD 14/adult and 32 minutes; Wētā runs extended peak hours but can fill; Rotorua's trial flight is NZD 250 and requires direct contact; Te Pō is NZD 203 from 17:30 or NZD 290 for the 16:00 combo; Wai-O-Tapu accepts walk-ins; Waitomo direct changes/cancellations require 24 h.
 
 ### Do not prepay yet
 
@@ -134,7 +134,7 @@ This deliberately absorbs Crown Range, Cardrona and Wānaka early in the trip, f
 
 ## Day 3 — Sunday 27 December: Glenorchy and Paradise LOTR day
 
-Use a guided tour. Pure Glenorchy happens to transport guests in comfortable 4WD vans, but the value is the guide, exclusive Arcadia Station access, film-location interpretation and avoiding rental-contract anxiety on the rougher/private Paradise approaches—not a need for you to drive off-road.
+Use the confirmed Nomad Safaris tour. Its 4WD transport, guide and access through Glenorchy/Paradise provide the film-location content without taking the rental car onto questionable rough/private approaches. The tour includes an easy 15-minute return nature walk; the friend may remain in or near the vehicle.
 
 | Time | Plan |
 |---|---|
@@ -142,12 +142,11 @@ Use a guided tour. Pure Glenorchy happens to transport guests in comfortable 4WD
 | 08:25–08:45 | **Ramada → [`Skyline Queenstown Base Terminal`](https://www.google.com/maps/search/?api=1&query=Skyline+Queenstown+Base+Terminal%2C+Brecon+Street%2C+Queenstown).** Use the multi-storey car park behind the Gondola base. |
 | **08:45–10:40** | **Planned Skyline Gondola + 3 Luge Rides.** Gondola opens 09:00 and Luge 09:30 on 27 Dec. Use the first practical booked ride window; allow for holiday queues and leave the top by 10:40 even if one ride remains. The checked adult package is NZD 99 each and official online changes/cancellations require at least 48 hours. |
 | 11:00–12:15 | **Proper seated lunch in Queenstown.** This is protected; Skyline does not run into lunch. |
-| 12:15–13:00 | Return to the hotel or operator area, use toilets and reset before the tour. |
-| 13:15 | Reach the operator's Queenstown meeting point. |
-| **Target 13:30–18:00** | **Replacement Glenorchy/Paradise guided LOTR tour — urgently rebook.** The Experience Oz request for All About Paradise was declined as unavailable, then cancelled with a refund submitted. Do not treat the old session as held. Seek a guided scenic/film-location tour with short walking and Paradise/Arcadia-style access; tell the operator about the group's preference for minimal walking. |
-| 18:00–19:00 | Return to Queenstown and have a proper early dinner. Skyline is no longer an evening option because the repositioning drive is more valuable. |
-| **19:00–21:15** | **Queenstown → Te Anau, about 171 km / allow 2 h 15.** The guided operator has done the afternoon driving, so use the remaining summer light to reposition. Stop immediately if sleepy; do not compress the road time. Search the booked Te Anau accommodation directly. |
-| 21:15 onward | Check in, shower and sleep. Prepare tomorrow's Milford day-bag tonight only if it has not already been packed. |
+| 12:15–13:15 | Use toilets, collect anything needed from the car and walk to **[`Info & Track / Info & Snow, 37 Shotover Street`](https://www.google.com/maps/search/?api=1&query=Info+and+Track+37+Shotover+Street+Queenstown)**. Be ready by 13:25. |
+| **13:30–about 17:45** | **CONFIRMED — Nomad Safaris Glenorchy Lord of the Rings 4WD Tour for two.** Four-hour guided trip through Glenorchy and Paradise; easy 15-minute return walk is optional for the friend. Busy-period pickup may run up to 15 minutes late, so treat 18:00 as the conservative finish. |
+| 17:45–18:30 | Proper early dinner in Queenstown. If pickup ran late, shorten restaurant browsing rather than skipping dinner. Skyline is no longer an evening option because the repositioning drive is more valuable. |
+| **18:30–20:45** | **Queenstown → Te Anau, about 171 km / allow 2 h 15.** The guided operator has done the afternoon driving, so use the remaining summer light to reposition. A 15-minute tour delay can move arrival toward 21:00. Stop immediately if sleepy; do not compress the road time. Search the booked Fiordland Hotel directly. |
+| 20:45 onward | Check in, shower and sleep. Prepare tomorrow's Milford day-bag tonight only if it has not already been packed. |
 
 **Driving by you:** about 171 km / 2 h 15 after the guided tour.
 
@@ -163,15 +162,15 @@ Use a guided tour. Pure Glenorchy happens to transport guests in comfortable 4WD
 | 06:45–07:30 | Breakfast and final weather/road check. The repositioning drive was completed last night, so this is the normal safe Milford departure. |
 | 07:45–10:45 | **Te Anau → Milford, about 118 km / allow 3 h with stops.** Use Eglinton Valley and Mirror Lakes first; add Monkey Creek only if parking and weather cooperate. |
 | 10:45–11:15 | Homer Tunnel/Chasm-area stop only where officially open and signed; continue if parking is chaotic. |
-| **11:15–12:00** | **Proper early lunch in Milford.** Use the Discover Milford Sound Information Centre & Café or a confirmed cruise meal; the visitor-terminal building itself has no café. |
-| 12:00–12:20 | Park, walk to the terminal and complete the operator's required check-in. |
-| About 12:45–15:00 | **Milford Sound nature cruise.** |
-| 15:00–15:20 | Driver reset, toilets, water and snack before departure. |
-| 15:20–16:20 | **Milford → [`Lake Gunn Nature Walk car park`](https://www.google.com/maps/search/?api=1&query=Lake+Gunn+Nature+Walk+Car+Park).** |
-| **16:20–17:05 · optional** | **Lake Gunn Nature Walk:** easy, mostly flat 1.4 km / about 45 minutes. Howard may do it solo while the friend waits, but skip if the cruise is late or the driver needs to continue. |
-| 17:05–17:40 | Continue via [`Knobs Flat amenity centre and toilets`](https://www.google.com/maps/search/?api=1&query=Knobs+Flat+amenity+centre+and+toilets%2C+Te+Anau+Milford+Highway); use a 10-minute reset if required. |
-| 17:40–19:10 | **Knobs Flat → Te Anau.** If Lake Gunn was skipped, expect to return roughly 45 minutes earlier. |
-| 19:10 onward | Proper dinner and sleep in Te Anau. |
+| **11:15–12:15** | **Proper early lunch in Milford.** Use the Discover Milford Sound Information Centre & Café; the visitor-terminal building itself has no café. |
+| **12:15–13:35** | Park, walk to the terminal and complete check-in. RealNZ's normal minimum is 20 minutes, but its Christmas email recommends arriving at least one hour early because parking/check-in are congested from 27 Dec–10 Jan. The closest car park is still a 5–10 minute walk. |
+| **13:55–15:25** | **CONFIRMED — RealNZ Milford Sound Classic Cruise for two.** Keep tickets available on the phone and collect boarding passes at the RealNZ counter. |
+| 15:25–15:45 | Driver reset, toilets, water and snack before departure. |
+| 15:45–16:45 | **Milford → [`Lake Gunn Nature Walk car park`](https://www.google.com/maps/search/?api=1&query=Lake+Gunn+Nature+Walk+Car+Park).** |
+| **16:45–17:30 · optional** | **Lake Gunn Nature Walk:** easy, mostly flat 1.4 km / about 45 minutes. Howard may do it solo while the friend waits, but skip if the cruise is late or the driver needs to continue. |
+| 17:30–18:05 | Continue via [`Knobs Flat amenity centre and toilets`](https://www.google.com/maps/search/?api=1&query=Knobs+Flat+amenity+centre+and+toilets%2C+Te+Anau+Milford+Highway); use a 10-minute reset if required. |
+| 18:05–19:35 | **Knobs Flat → Te Anau.** If Lake Gunn was skipped, expect to return roughly 45 minutes earlier. |
+| 19:35 onward | Proper dinner and sleep in Te Anau. |
 
 **Driving:** about 236 km / allow 5 h 30 including scenic stops.
 **Overnight:** Te Anau.  
@@ -184,18 +183,19 @@ This converts the former positioning day into a low-driving experience day and m
 
 | Time | Plan |
 |---|---|
-| 08:00–09:00 | Relaxed breakfast, check-out and load the car. Ask the accommodation to hold the car/luggage until departure if required. |
-| 09:15–10:00 | **[`Punanga Manu o Te Anau / Te Anau Bird Sanctuary`](https://www.google.com/maps/search/?api=1&query=Punanga+Manu+o+Te+Anau).** Use the entrance car park and only the aviary/takahē loop. |
-| 10:05–11:15 | **Optional Manapōuri excursion:** drive about 20 minutes each way to [`Pearl Harbour, View Street, Manapōuri`](https://www.google.com/maps/search/?api=1&query=Pearl+Harbour+View+Street+Manapouri+New+Zealand), allow about 25–30 minutes at the wharf and lakefront, then return to Te Anau. This is a very low-walking scenic stop; skip it for weather, fatigue or delay and use the time for supplies and driver rest instead. Do not move Manapōuri to after Ata Whenua—the Invercargill repositioning takes priority then. |
-| **11:30–12:30** | **Proper seated lunch in Te Anau.** |
-| 13:00–13:30 | Check in at [`RealNZ Visitor Centre, 85 Lakefront Drive`](https://www.google.com/maps/search/?api=1&query=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau). |
-| **14:00–16:30** | **Te Anau Glowworm Caves — book in advance.** Return lake cruise plus guided cave and glowworm grotto. |
+| 07:45–08:30 | Breakfast, check out and load the car. Ask the accommodation whether the car may remain until the Glowworm trip finishes; otherwise move it to legal lakefront parking before check-in. |
+| **08:35–09:20 · optional** | **[`Punanga Manu o Te Anau / Te Anau Bird Sanctuary`](https://www.google.com/maps/search/?api=1&query=Punanga+Manu+o+Te+Anau).** Use the entrance car park and only the aviary/takahē loop. Skip this before compressing the RealNZ margin. |
+| **09:45** | Check in at [`RealNZ Visitor Centre, 85 Lakefront Drive`](https://www.google.com/maps/search/?api=1&query=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau). RealNZ requires 30-minute advance check-in and closes it five minutes before departure. |
+| **10:15–12:30** | **CONFIRMED — RealNZ Te Anau Glowworm Caves for two.** Return lake cruise plus guided cave and glowworm grotto; photography is not allowed inside the cave. |
+| **12:45–13:45** | **Proper seated lunch in Te Anau.** The cave trip provides only limited snacks/tea and does not replace lunch. |
+| **14:00–15:15 · optional** | **Manapōuri excursion:** drive about 20 minutes each way to [`Pearl Harbour, View Street, Manapōuri`](https://www.google.com/maps/search/?api=1&query=Pearl+Harbour+View+Street+Manapouri+New+Zealand), allow about 25–30 minutes at the wharf and lakefront, then return to Te Anau. This is low-walking; skip it for fatigue, weather or any delay. Do not move it after Ata Whenua. |
+| 15:15–16:45 | Fuel, supplies, quiet rest and toilets in Te Anau. If Ata Whenua is not booked, use this as flexible recovery time rather than inventing another long stop. |
 | **17:00–17:32** | **Ata Whenua – Shadowland** at [`Fiordland Cinema, 7 The Lane`](https://www.google.com/maps/search/?api=1&query=Fiordland+Cinema%2C+7+The+Lane%2C+Te+Anau). |
 | 17:35–17:50 | Toilets, water and final driver reset. Collect the car immediately if it is not already nearby. |
 | **17:50–19:55** | **Te Anau → Invercargill, about 160 km / allow 2 h 05.** Use the direct SH94/SH6 route. Summer light remains, but stop if tired. |
 | 20:00 onward | Check in and have a proper dinner in Invercargill. Confirm tomorrow's Catlins weather and carry food/water only as support—not as a replacement for lunch. |
 
-**Driving:** about 160 km / roughly 2 h 05 without Manapōuri; about 202 km / roughly 2 h 45 with the optional morning return excursion.
+**Driving:** about 160 km / roughly 2 h 05 without Manapōuri; about 202 km / roughly 2 h 45 with the optional afternoon return excursion.
 
 **Overnight:** Invercargill.
 
@@ -580,9 +580,9 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 ### Core activities to book
 
 - Deer Park Heights self-drive film locations and animal stops — target 26 Dec; the booking window is open but the rental-car registration/make/model are mandatory.
-- Replacement guided Glenorchy/Paradise LOTR day — 27 Dec. The original Experience Oz request was declined, cancelled and sent for refund; no active tour is currently held.
-- Milford Sound nature cruise — 28 Dec.
-- Te Anau Glowworm Caves at 14:00 and Ata Whenua at 17:00 — 29 Dec.
+- **Confirmed:** Nomad Safaris Glenorchy/Paradise LOTR 4WD tour — 27 Dec 13:30 for two. The original Experience Oz request remains cancelled/refund pending and is not the active booking.
+- **Confirmed:** RealNZ Milford Sound Classic Cruise — 28 Dec 13:55–15:25 for two.
+- **Confirmed:** RealNZ Te Anau Glowworm Caves — 29 Dec 10:15–12:30 for two. Ata Whenua at 17:00 remains unbooked.
 - Wētā Workshop — morning of 5 Jan.
 - Rotorua trial flight — 7 Jan, with a useful weather/rebooking policy.
 - Wai-O-Tapu — target 08:30 entry on 7 Jan; choose terms that remain workable beside the weather-dependent trial flight.
@@ -624,10 +624,10 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 - [ ] Confirm that The Park Hotel's Family Mezzanine reservation accepts all three adults; occupancy is absent from both confirmation and manage-booking views.
 - [ ] Monitor Ramada's reply to the late-arrival/car-detail message successfully submitted in Booking.com's property chat at 10:15 on 25 Dec; then check the registered email before leaving Queenstown Airport for the actual lockbox PIN/instructions.
 - [ ] Confirm Scenic Dunedin's limited NZD 35 onsite parking; the request is not a reserved bay.
-- [ ] Milford cruise.
-- [ ] Te Anau Glowworm Caves, 29 Dec 14:00.
+- [x] RealNZ Milford Sound Classic Cruise for two, 28 Dec 13:55–15:25; peak-period plan arrives at least one hour early.
+- [x] RealNZ Te Anau Glowworm Caves for two, 29 Dec 10:15–12:30; check in 09:45.
 - [ ] Ata Whenua – Shadowland, 29 Dec 17:00; the live 25 Dec cinema timetable confirms this session.
-- [ ] Replacement Glenorchy/Paradise LOTR tour; the prior Experience Oz request was declined/cancelled and is not an active booking.
+- [x] Nomad Safaris Glenorchy/Paradise LOTR 4WD tour for two, 27 Dec 13:30; meet at 37 Shotover Street by 13:25.
 - [ ] Skyline Queenstown, 27 Dec morning: Gondola + three Luge rides for two adults; target the first practical 09:30 Luge window and leave by 10:40.
 - [ ] Deer Park Heights: request the Omega registration early; the window is open and booking must otherwise be attempted immediately after pickup.
 - [ ] Written Omega approval for Deer Park Heights access, Slope Point Road, Rewcastle Road/McLean Falls, Nugget Point Road and Hakatere Potts Road.
