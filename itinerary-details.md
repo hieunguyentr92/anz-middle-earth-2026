@@ -24,7 +24,7 @@
 ### Book immediately
 
 1. **Accommodation:** all 15 nights from 25 December through 9 January are confirmed across 14 properties. Do not book another hotel unless deliberately replacing an existing reservation. The remaining operational checks are the Park Hotel's three-adult occupancy, Ramada's reply plus the arrival-evening lockbox PIN/instructions, and Scenic Dunedin's limited NZD 35 parking. The Ramada follow-up is now visible in Booking.com's property chat at 10:15 on 25 Dec. Lake Tekapo remains a visit rather than an overnight. `MASTER-TRIP-STATE.md` is authoritative for booking status.
-2. **Peak attractions:** Nomad Glenorchy/Paradise LOTR, RealNZ Milford and RealNZ Te Anau Glowworms are now confirmed. Remaining timed work is Skyline (only if its 27 Dec morning slot still fits), Deer Park after receiving the rental plate/make/model, Ata Whenua, Wētā Workshop, Rotorua trial flight, Te Puia evening experience and the 45-minute Waitomo Glowworm Cave tour. Register the official Hobbiton live-availability alert immediately: the official 18 Dec check for three people showed all 8 Jan Signature, Lunch Combo and Second Breakfast inventory fully booked. Wai-O-Tapu accepts walk-ins and is lower booking risk.
+2. **Peak attractions:** Nomad Glenorchy/Paradise LOTR, RealNZ Milford and RealNZ Te Anau Glowworms are now confirmed. Remaining timed work is Skyline (only if its 27 Dec morning slot still fits), Ata Whenua, Wētā Workshop, Rotorua trial flight, Te Puia evening experience and the 45-minute Waitomo Glowworm Cave tour. Deer Park is no longer actionable: its live official calendar shows 26 Dec closed and 27–28 Dec sold out. Register the official Hobbiton live-availability alert immediately: the official 18 Dec check for three people showed all 8 Jan Signature, Lunch Combo and Second Breakfast inventory fully booked. Wai-O-Tapu accepts walk-ins and is lower booking risk.
 
 ### Transport already settled
 
@@ -37,7 +37,7 @@
 - **Confirmed:** RealNZ Milford Sound Classic Cruise on 28 Dec, 13:55–15:25 for two.
 - **Confirmed:** RealNZ Te Anau Glowworm Caves on 29 Dec, 10:15–12:30 for two. Ata Whenua at 17:00 remains unbooked.
 - **Confirmed:** Nomad Safaris Glenorchy/Paradise LOTR tour on 27 Dec at 13:30 for two. The operator carries you in a 4WD vehicle; you are not booking a self-drive or technical off-road experience. The tour also avoids taking the rental onto questionable unsealed/private approaches.
-- Deer Park Heights on 26 Dec: the booking window is open, but the official instructions require the actual registration, make and model. Ask Omega whether it can provide the assigned car details before collection; otherwise book immediately after the 08:15 pickup and use the documented fallback if sold out.
+- Deer Park Heights is unavailable: the live official calendar checked 25 Dec shows 26 Dec closed and 27–28 Dec sold out. Do not attempt a third-party booking; keep the full Wānaka loop instead.
 - Wētā Workshop on the first practical 5 Jan tour. The 4 Jan ferry/airport/licence-verification sequence makes a same-day tour unrealistic.
 - Rotorua trial flight on 7 Jan, with a weather/rebooking policy.
 - Wai-O-Tapu for an 08:30 entry on 7 Jan. Use the colourful main thermal area and skip the separate 10:15 Lady Knox presentation; the trial-flight reporting time and proper lunch outrank completing every loop.
@@ -55,7 +55,7 @@ Live-policy notes: the 25 Dec confirmation audit supersedes the earlier Milford/
 ### Resolve before treating the route as locked
 
 - **Mount Sunday road permission:** the final roughly 25 km to Edoras is the unsealed Hakatere Potts Road. Omega's public material does not clearly grant general gravel-road permission, so obtain written approval for this named road. If Omega declines or conditions are poor, use the sealed Rakaia Gorge fallback; Gold Cover is not a substitute for permission.
-- **Other named-road permission:** put `Deer Park Heights access road`, `Slope Point Road`, `Rewcastle Road / McLean Falls access` and `Nugget Point Road` in the same written Omega request. Attraction operators allowing 2WD/rental cars does not itself guarantee Omega cover. If Omega does not approve a road, keep the closest sealed-road viewpoint and do not improvise.
+- **Other named-road permission:** put `Slope Point Road`, `Rewcastle Road / McLean Falls access` and `Nugget Point Road` in the same written Omega request. Attraction operators allowing 2WD/rental cars does not itself guarantee Omega cover. If Omega does not approve a road, keep the closest sealed-road viewpoint and do not improvise.
 - **Holiday meals:** confirm a proper late dinner arrangement near Mt Dobson/Kimbell on 31 December, verify a Geraldine lunch venue for 1 January, reserve Westport dinner for 2 January and reserve Kaikōura Sunday lunch for 3 January.
 - **Consecutive long days:** 30 December–3 January is intentionally ambitious. The plan now contains explicit cuts, but the driver must use them instead of chasing the timetable while tired.
 
@@ -63,7 +63,7 @@ Live-policy notes: the 25 Dec confirmation audit supersedes the earlier Milford/
 
 - **Summer light is useful, not permission to overdrive.** Most South Island evenings remain light until roughly 21:15–21:45, but wildlife, fatigue and mountain weather still matter.
 - **Driver reality:** until Wellington on 4 Jan, the primary renter is the only authorised driver. Take a genuine break every 90–120 minutes and stop immediately if sleepy. The joining driver may share driving only after Omega Wellington sights her physical licence and confirms her as authorised.
-- **No rental car on doubtful gravel solely to save a tour fee.** Glenorchy/Paradise is handled by a guided operator. Deer Park, the Catlins access spurs and Mount Sunday are included only after Omega confirms the named roads and the day-of road condition is acceptable.
+- **No rental car on doubtful gravel solely to save a tour fee.** Glenorchy/Paradise is handled by a guided operator. The Catlins access spurs and Mount Sunday are included only after Omega confirms the named roads and the day-of road condition is acceptable. Deer Park is unavailable on the usable dates.
 - **Every fixed booking gets a 20–30 minute arrival margin.** Ferry, flight, cruise and tours outrank incidental viewpoints.
 - **A proper seated lunch is protected every day.** It may move earlier or later, but packed snacks do not silently replace it. If timing deteriorates, cut an optional viewpoint or walk before lunch.
 - **Cut order:** optional café/viewpoint → secondary short walk → city loop. Do not sacrifice a ferry, flight, cruise, Hobbiton, Wētā, Edoras or the trial flight.
@@ -73,7 +73,7 @@ Live-policy notes: the 25 Dec confirmation audit supersedes the earlier Milford/
 The friend does not drive. Any solo extension must begin and end at the same place, while the friend waits somewhere with shelter, toilets and food; he cannot move the vehicle or collect the walker.
 
 - **Free hotel-rest fallback:** never pay in advance for early check-in. If the route naturally passes the booked property, call that morning and ask whether the cleaned room is already available. If it is, drop the friend with his key, water and phone; after sleeping he can use nearby food or a short walk until pickup. If the room is not ready, use the named café/visitor-centre fallback rather than pressuring housekeeping.
-- **Queenstown — strongest hotel split:** the **Executive King Studio at Ramada Remarkables Park, 24 Hawthorne Drive, is confirmed for 25–27 December**. On 26 December the friend may remain there while the primary driver collects the car, or be dropped back after Kawarau while the primary driver completes Deer Park alone. Remarkables Park provides cafés, shops and easy low-effort surroundings after he wakes.
+- **Queenstown — strongest hotel split:** the **Executive King Studio at Ramada Remarkables Park, 24 Hawthorne Drive, is confirmed for 25–27 December**. On 26 December the friend may remain there while the primary driver collects the car; after the scenic loop, both travellers can use the recovered Deer Park time for an early reset. Remarkables Park provides cafés, shops and easy low-effort surroundings.
 - **Te Anau — second-night rest option:** on 28 December the room remains available all day, so the friend may skip Milford and rest independently. The preferred plan is still to share Milford and let him skip only Lake Gunn; a central/lakefront property gives him food and a flat walk if he stays behind.
 - **Aoraki/Kimbell — no early-room split:** the booked Mt Dobson room is east of Aoraki and is reached only after the visit. If the friend skips the walk, use The Hermitage/Mount Cook Village as the sheltered reunion point; he cannot be dropped at the motel first without breaking the route logic.
 - **Arrowtown — good split:** the friend stays around Buckingham Street/cafés; the primary driver takes an Arrow River out-and-back and returns to town.
@@ -99,9 +99,9 @@ Christmas Day is an airport-transfer day, not a sightseeing day. The Scoot arriv
 **Fixed anchor:** QF123.  
 **Cut rule:** everything except the flight and hotel transfer.
 
-## Day 2 — Saturday 26 December: Arrowtown → Crown Range → Wānaka → Deer Park Heights
+## Day 2 — Saturday 26 December: Arrowtown → Crown Range → Wānaka → Kawarau
 
-This deliberately absorbs Crown Range, Cardrona and Wānaka early in the trip, freeing 31 December for Aoraki and the westward crossing. It is a long scenic loop, but almost every attraction is drive-to and the official Deer Park summer entry window runs 07:00–21:00. Lunch is protected; if Deer Park is successfully booked and permitted, it also outranks Wānaka Tree and Kawarau.
+This deliberately absorbs Crown Range, Cardrona and Wānaka early in the trip, freeing 31 December for Aoraki and the westward crossing. It is a long scenic loop, but almost every attraction is drive-to. The live official Deer Park calendar shows 26 December closed and 27–28 December sold out, so Deer Park is removed rather than left as a false target. Lunch is protected and the recovered late afternoon keeps the day comfortable.
 
 | Time | Plan |
 |---|---|
@@ -117,20 +117,19 @@ This deliberately absorbs Crown Range, Cardrona and Wānaka early in the trip, f
 | **12:30–13:30** | **Proper seated lunch in Wānaka.** This is protected even if the summit stop ran late. |
 | 13:30–14:10 | Low-walking Wānaka pair: [`#ThatWānakaTree`](https://www.google.com/maps/search/?api=1&query=That+Wanaka+Tree) and the drive-to [`Wānaka War Memorial and Lookout`](https://www.google.com/maps/search/?api=1&query=Wanaka+War+Memorial+and+Lookout). Skip the tree first if parking is awkward. |
 | 14:10–15:20 | **Wānaka → Cromwell → [`Kawarau Bungy Centre`](https://www.google.com/maps/search/?api=1&query=Kawarau+Bungy+Centre).** Use this as the return route rather than backtracking over Crown Range. |
-| 15:20–15:45 | Historic bridge and gorge viewpoint. Watching is free; do not add a jump unless it was chosen in advance. |
-| 15:45–16:20 | **Kawarau → [`Deer Park Heights Queenstown`](https://www.google.com/maps/search/?api=1&query=Deer+Park+Heights+Queenstown).** If the friend is tired, detour via the booked Ramada room and let him rest while the primary driver continues alone. |
-| 16:20–18:40 | **Target Deer Park self-drive circuit, only if booking and Omega permission are secured:** film locations, Remarkables and Lake Wakatipu viewpoints, animal stops and short lookout walks. The attraction accepts 2WD/rental vehicles and entry is valid during its published 07:00–21:00 summer window, but its official booking process requires the actual car registration, make and model. |
-| 18:40–19:10 | Return to Ramada/Queenstown and reset. |
+| 15:20–16:00 | Historic bridge and gorge viewpoint. Watching is free; do not add a jump unless it was chosen in advance. The longer allowance replaces the unavailable Deer Park stop. |
+| 16:00–16:40 | **Kawarau → Ramada Remarkables Park.** If the group preferred more Wānaka lakefront time, this can move later without threatening a booking. |
+| 16:40–19:10 | **Flexible recovery block:** rest at Ramada, use Remarkables Park cafés/shops, or bring forward the tentative Charles catch-up. Do not invent another long drive merely to fill Deer Park's former slot. |
 | 19:30 onward | Tentative catch-up with Charles if schedules align; otherwise Fergburger or another proper dinner. |
 
-**Driving:** roughly 200–230 km / about 4 h.
+**Driving:** roughly 190–215 km / about 3 h 30–4 h.
 **Overnight:** **Ramada Remarkables Park — booked second night.**
-**Priority target:** Deer Park Heights, with a booking/registration dependency rather than a guaranteed slot.
-**Cut order:** Wānaka Tree → Kawarau → Cardrona exterior. Never cut lunch, safe driving or Deer Park.
+**Priority target:** the complete Arrowtown–Crown Range–Cardrona–Wānaka scenic loop with a proper lunch.
+**Cut order:** Wānaka Tree → Kawarau → Cardrona exterior. Never cut lunch or safe driving.
 
-**Deer Park fallback:** if same-day booking fails or Omega does not approve the access road, keep the Wānaka loop and take a longer Kawarau/Arrowtown stop. Skyline is already planned for tomorrow morning; do not duplicate it tonight. Nevis Swing remains too remote.
+**Deer Park status:** unavailable. The live official calendar checked 25 December shows 26 December closed and 27–28 December sold out. Skyline is already planned for tomorrow morning; do not duplicate it tonight. Nevis Swing remains too remote.
 
-**Shotover Jet alternative — choose instead of the Wānaka loop, not in addition:** after breakfast, use Arrowtown until about 10:35, drive to the Shotover Jet River Base at 3 Arthurs Point Road for an approximately 11:30 departure and check in 30 minutes beforehand. Allow about one hour total when self-driving, then take a proper 12:30–13:30 lunch before Kawarau and Deer Park. This low-walking thrill branch costs NZD 199 per adult and deletes Crown Range Summit, Cardrona Hotel, Wānaka lunch and both Wānaka viewpoints. Use it only if both travellers actively prefer high-speed canyon riding to the scenic road loop.
+**Shotover Jet alternative — choose instead of the Wānaka loop, not in addition:** after breakfast, use Arrowtown until about 10:35, drive to the Shotover Jet River Base at 3 Arthurs Point Road for an approximately 11:30 departure and check in 30 minutes beforehand. Allow about one hour total when self-driving, then take a proper 12:30–13:30 lunch before Kawarau and an early Ramada reset. This low-walking thrill branch costs NZD 199 per adult and deletes Crown Range Summit, Cardrona Hotel, Wānaka lunch and both Wānaka viewpoints. Use it only if both travellers actively prefer high-speed canyon riding to the scenic road loop.
 
 ## Day 3 — Sunday 27 December: Glenorchy and Paradise LOTR day
 
@@ -579,7 +578,7 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 
 ### Core activities to book
 
-- Deer Park Heights self-drive film locations and animal stops — target 26 Dec; the booking window is open but the rental-car registration/make/model are mandatory.
+- Deer Park Heights self-drive — **unavailable**. The official calendar shows 26 Dec closed and 27–28 Dec sold out; no payment was made.
 - **Confirmed:** Nomad Safaris Glenorchy/Paradise LOTR 4WD tour — 27 Dec 13:30 for two. The original Experience Oz request remains cancelled/refund pending and is not the active booking.
 - **Confirmed:** RealNZ Milford Sound Classic Cruise — 28 Dec 13:55–15:25 for two.
 - **Confirmed:** RealNZ Te Anau Glowworm Caves — 29 Dec 10:15–12:30 for two. Ata Whenua at 17:00 remains unbooked.
@@ -629,8 +628,8 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 - [ ] Ata Whenua – Shadowland, 29 Dec 17:00; the live 25 Dec cinema timetable confirms this session.
 - [x] Nomad Safaris Glenorchy/Paradise LOTR 4WD tour for two, 27 Dec 13:30; meet at 37 Shotover Street by 13:25.
 - [ ] Skyline Queenstown, 27 Dec morning: Gondola + three Luge rides for two adults; target the first practical 09:30 Luge window and leave by 10:40.
-- [ ] Deer Park Heights: request the Omega registration early; the window is open and booking must otherwise be attempted immediately after pickup.
-- [ ] Written Omega approval for Deer Park Heights access, Slope Point Road, Rewcastle Road/McLean Falls, Nugget Point Road and Hakatere Potts Road.
+- [x] Deer Park Heights ruled out: 26 Dec closed and 27–28 Dec sold out on the live official calendar.
+- [ ] Written Omega approval for Slope Point Road, Rewcastle Road/McLean Falls, Nugget Point Road and Hakatere Potts Road.
 - [ ] Wētā Workshop.
 - [ ] Rotorua trial flight.
 - [ ] Te Puia evening/Te Pō experience.
@@ -651,13 +650,12 @@ Copy these exact names into Google Maps in sequence:
 5. That Wānaka Tree
 6. Wānaka War Memorial and Lookout
 7. Kawarau Bungy Centre
-8. Deer Park Heights Queenstown
-9. Glenorchy Waterfront Reserve
-10. Booked Te Anau accommodation
-11. Milford Sound Visitor Terminal
-12. Punanga Manu o Te Anau
-13. RealNZ Visitor Centre, 85 Lakefront Drive, Te Anau
-14. Fiordland Cinema, 7 The Lane, Te Anau
+8. Glenorchy Waterfront Reserve
+9. Booked Te Anau accommodation
+10. Milford Sound Visitor Terminal
+11. Punanga Manu o Te Anau
+12. RealNZ Visitor Centre, 85 Lakefront Drive, Te Anau
+13. Fiordland Cinema, 7 The Lane, Te Anau
 15. Booked Invercargill accommodation
 16. Bluff Hill/Motupōhue Lookout
 17. Stirling Point
