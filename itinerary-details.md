@@ -101,7 +101,7 @@ Christmas Day is an airport-transfer day, not a sightseeing day. The Scoot arriv
 
 ## Day 2 — Saturday 26 December: Arrowtown → Crown Range → Wānaka → Kawarau
 
-This deliberately absorbs Crown Range, Cardrona and Wānaka early in the trip, freeing 31 December for Aoraki and the westward crossing. **Only the 08:15 car pickup is fixed; every later time below is a guide rail, not an appointment.** The live official Deer Park calendar shows 26 December closed and 27–28 December sold out, so Deer Park is removed rather than left as a false target. Cardrona Hotel's official holiday notice says it reopens at **12:00 noon on Boxing Day**; use it as the preferred proper-lunch target if convenient, with Wānaka as the fallback. The friend does not have to join every walk: he may sit in Arrowtown or return to the booked Ramada after Kawarau while Howard continues to Kelvin Grove alone. Puzzling World is deliberately excluded.
+This deliberately absorbs Crown Range, Cardrona and Wānaka early in the trip, freeing 31 December for Aoraki and the westward crossing. **Only the 08:15 car pickup is fixed; every later time below is a guide rail, not an appointment.** Cardrona Hotel officially reopens at **12:00 noon on Boxing Day** and remains the preferred proper-lunch target, with Wānaka as fallback. The higher-value solo-walk branch is now Mount Iron while the friend rests in Wānaka; returning him to Ramada first would create a major backtrack. After Kawarau, the booked hotel still provides a clean end to his day and Kelvin Grove can remain a second, shorter solo option. Deer Park is unavailable and Puzzling World is deliberately excluded.
 
 | Time | Plan |
 |---|---|
@@ -115,20 +115,22 @@ This deliberately absorbs Crown Range, Cardrona and Wānaka early in the trip, f
 | 11:45–12:05 | **Crown Range → [`Cardrona Hotel`](https://www.google.com/maps/search/?api=1&query=Cardrona+Hotel%2C+New+Zealand).** The official holiday notice says the hotel reopens at 12:00 on Boxing Day. |
 | **Around 12:05–13:05** | **Preferred proper seated lunch at Cardrona Hotel.** This is not a fixed reservation. If timing, appetite or table availability does not suit, continue to Wānaka and choose a restaurant with confirmed Boxing Day service; never replace lunch with snacks. |
 | 13:05–13:35 | **Cardrona → Wānaka.** |
-| 13:35–14:15 | Low-walking group pair: [`#ThatWānakaTree`](https://www.google.com/maps/search/?api=1&query=That+Wanaka+Tree) and drive-to [`Wānaka War Memorial and Lookout`](https://www.google.com/maps/search/?api=1&query=Wanaka+War+Memorial+and+Lookout). If the friend wants to sit, use the lakefront while Howard handles the tree/photo stop. |
-| 14:15–15:25 | **Wānaka → Cromwell → [`Kawarau Bungy Centre`](https://www.google.com/maps/search/?api=1&query=Kawarau+Bungy+Centre).** Use this as the return route rather than backtracking over Crown Range. |
-| 15:25–16:05 | Historic bridge and gorge viewpoint. The official centre is open 08:30–17:00 in summer and operates on public holidays except Christmas Day; spectator entry and parking are free. |
-| 16:05–16:25 | **Kawarau → Ramada Remarkables Park.** This is the deliberate hotel drop-off: the friend can end his day here without constraining Howard's optional walk. |
-| 16:25–16:45 · optional | **Howard alone: Ramada → [`Kelvin Grove Beach / Grove Lane`](https://www.google.com/maps/search/?api=1&query=Grove+Lane+and+Cedar+Drive%2C+Kelvin+Heights%2C+Queenstown).** If the friend still wants the view, he can join and use the shoreline benches. |
-| **16:45–18:00 · optional** | **Kelvin Grove shoreline/sculpture-trail out-and-back.** Howard may take a longer walk because the friend is resting at the booked hotel; if both go, keep a clear reunion time at the same parked car and let the friend remain by the benches/picnic area. Do not attempt to enter Deer Park or the golf course. |
-| 18:00–18:20 | **Kelvin Grove → Ramada Remarkables Park.** |
-| 18:20–19:10 | Recovery/shower block before the tentative catch-up or dinner. Skip Kelvin Grove first if energy or weather is poor. |
+| 13:35–13:50 | **Mount Iron split setup:** leave the friend at [`Patagonia Chocolates Wānaka, 155 Ardmore Street`](https://www.google.com/maps/search/?api=1&query=Patagonia+Chocolates+Wanaka%2C+155+Ardmore+Street). Its official page says it is open 09:00–18:00 on Boxing Day, with indoor/lakefront coffee, desserts and seating. Agree a 15:35 reunion and keep phones charged. |
+| **13:50–15:25 · optional primary walk** | Drive to [`Mount Iron Track Car Park, SH84`](https://www.google.com/maps/search/?api=1&query=Mount+Iron+Track+Car+Park%2C+Wanaka), then complete the approximately 4.5 km/90-minute loop. Expect about 250 m climbing, loose rock and 360° views. Check QLDC/DOC fire-closure status before starting; abandon the walk if closed, excessively hot or windy. |
+| 15:25–15:40 | Return to Patagonia/lakefront and collect the friend. If Mount Iron was skipped, use [`#ThatWānakaTree`](https://www.google.com/maps/search/?api=1&query=That+Wanaka+Tree) plus the drive-to [`Wānaka War Memorial and Lookout`](https://www.google.com/maps/search/?api=1&query=Wanaka+War+Memorial+and+Lookout) instead. |
+| 15:40–16:40 | **Wānaka → Cromwell → [`Kawarau Bungy Centre`](https://www.google.com/maps/search/?api=1&query=Kawarau+Bungy+Centre).** This is time-sensitive only because the centre closes at 17:00; skip it rather than rushing if Mount Iron or traffic runs late. |
+| 16:40–17:00 | Short historic-bridge/gorge viewpoint if safely on time. Spectator entry and parking are free. |
+| 17:00–17:25 | **Kawarau → Ramada Remarkables Park.** Drop the friend at the hotel; his day can end here. |
+| 17:25–17:45 · optional | **Howard alone: Ramada → [`Kelvin Grove Beach / Grove Lane`](https://www.google.com/maps/search/?api=1&query=Grove+Lane+and+Cedar+Drive%2C+Kelvin+Heights%2C+Queenstown).** |
+| **17:45–18:30 · optional secondary walk** | Kelvin Grove shoreline/sculpture-trail out-and-back. Keep this short after Mount Iron; if energy, dinner timing or weather is poor, omit it without regret. |
+| 18:30–18:50 | **Kelvin Grove → Ramada Remarkables Park.** |
+| 18:50–19:20 | Recovery/shower block before the tentative catch-up or dinner. |
 | 19:30 onward | Tentative catch-up with Charles if schedules align; otherwise Fergburger or another proper dinner. |
 
 **Driving:** roughly 190–215 km / about 3 h 30–4 h.
 **Overnight:** **Ramada Remarkables Park — booked second night.**
 **Priority target:** the complete Arrowtown–Crown Range–Cardrona–Wānaka scenic loop with a proper lunch.
-**Cut order:** Kelvin Grove solo extension → Wānaka Tree → Kawarau dwell time. Do not cut the verified-noon lunch target, safe driving or the Ramada rest/drop option.
+**Cut order:** Kelvin Grove → Kawarau → Mount Iron if fire/weather/timing is poor. Mount Iron replaces the Wānaka Tree/War Memorial pair rather than stacking on top. Never cut the proper lunch, safe driving or the Ramada rest/drop option.
 
 **Deer Park status:** unavailable. The live official calendar checked 25 December shows 26 December closed and 27–28 December sold out. Official access requires a valid vehicle booking and gate code; walking and cycling access are prohibited. Peninsula Hill and the film-location viewpoints are inside the private farm, so do not drive to the entrance hoping to look around. The public Kelvin Grove shoreline is the substitute, with the Ramada drop-off allowing Howard to walk without making the friend wait. Queenstown Golf Club's café normally offers an excellent seated view, but the club officially closes on 26 December. Puzzling World is not included because it does not suit the friend's interests. Skyline is booked for tomorrow morning; do not duplicate it tonight. Nevis Swing remains too remote.
 
@@ -657,6 +659,8 @@ Copy these exact names into Google Maps in sequence:
 2. Arrowtown Chinese Settlement
 3. Crown Range Summit
 4. Cardrona Hotel
+5. Patagonia Chocolates Wānaka, 155 Ardmore Street
+5. Mount Iron Track Car Park, SH84, Wānaka
 5. That Wānaka Tree
 6. Wānaka War Memorial and Lookout
 7. Kawarau Bungy Centre
