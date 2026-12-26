@@ -142,7 +142,7 @@ Use the confirmed Nomad Safaris tour. Its 4WD transport, guide and access throug
 
 | Time | Plan |
 |---|---|
-| 07:15–08:00 | Breakfast, check out, load the car and conceal luggage before reaching town. **Leave Ramada no later than 08:00.** If the fuel level needs attention after yesterday's loop, refuel before this deadline rather than postponing it until the Te Anau departure. |
+| 07:15–08:00 | Breakfast, check out, load the car and conceal luggage before reaching town. **Leave Ramada no later than 08:00.** The required fuel stop is scheduled after the Nomad tour and dinner, on the outbound Frankton corridor. |
 | 08:00–08:25 | **Ramada → [`Skyline Queenstown Base Terminal`](https://www.google.com/maps/search/?api=1&query=Skyline+Queenstown+Base+Terminal%2C+Brecon+Street%2C+Queenstown).** If a clearly signed P5 passenger bay on Upper Brecon Street is free, briefly drop the friend with the booking QR so he can begin ticket validation. Do not stop in bus, taxi, mobility or no-stopping space, and do not drive up Skyline's restricted commercial access road. If no legal P5 bay is immediately available, continue together without circling. |
 | 08:25–08:45 | Howard parks at **[`Taitara / Lakeview Carpark`](https://www.google.com/maps/search/?api=1&query=Taitara+Lakeview+Carpark%2C+Queenstown)**, the council-run primary choice: NZD 2.50/hour, charged 08:00–18:00, with a 10-hour daytime maximum; budget NZD 25. Council parking is free after 18:00, but the sign at the bay remains authoritative. The mapped walk back to Skyline is about 400 m / 5–7 minutes. If Lakeview is full, leave immediately for **[`Man Street Car Park`](https://www.google.com/maps/search/?api=1&query=Man+Street+Car+Park%2C+Queenstown)** rather than circling; its 12-hour cap is NZD 38 and the walk to Skyline is about five minutes. Regroup at the base by 08:45. |
 | 08:45–09:00 | Check in/queue at the Skyline base. The booking requires arrival 45 minutes before the 09:30 Luge session. |
@@ -154,10 +154,12 @@ Use the confirmed Nomad Safaris tour. Its 4WD transport, guide and access throug
 | **13:30–about 17:45** | **CONFIRMED — Nomad Safaris Glenorchy Lord of the Rings 4WD Tour for two.** Four-hour guided trip through Glenorchy and Paradise; easy 15-minute return walk is optional for the friend. Busy-period pickup may run up to 15 minutes late, so treat 18:00 as the conservative finish. |
 | 17:45–18:30 | Proper early dinner in Queenstown. If pickup ran late, choose the restaurant quickly rather than skipping dinner. Skyline is no longer an evening option because the repositioning drive is more valuable. |
 | 18:30–18:50 | Howard walks to Lakeview or Man Street and retrieves the car while the friend waits in the restaurant or at the agreed central meeting point with phone, water and luggage-free hands. Use only a legal signed bay for the pickup. If Nomad finishes at 18:00, shift this block about 15 minutes later rather than rushing dinner. |
-| **18:50–21:05** | **Queenstown → Te Anau, about 171 km / allow 2 h 15.** A 15-minute tour delay can move arrival toward 21:20. Stop immediately if sleepy; do not compress the road time. Fiordland Hotel's official summer reception/check-in cutoff is **22:00**; call **+64 3 249 7511** if arrival may threaten that cutoff. |
-| 21:05 onward | Check in before the verified 22:00 cutoff, shower and sleep. The hotel has not been separately notified of the expected arrival. Prepare tomorrow's Milford day-bag tonight only if it has not already been packed. |
+| 18:50–19:05 | Pick up the friend, then follow Frankton Road to **[`Z Queenstown, 846 Frankton Road`](https://www.google.com/maps/search/?api=1&query=Z+Queenstown%2C+846+Frankton+Road%2C+Queenstown)**. This is directly on the outbound corridor and officially publishes 24-hour opening. |
+| **19:05–19:20** | **Fill the rental before leaving Queenstown.** Use the correct fuel grade shown on the rental-car fuel flap/agreement, take the receipt and use the station toilets if needed. Do not postpone this to the remote highway. |
+| **19:20–21:20** | **Z Queenstown → Te Anau, roughly 160 km / allow about 2 h.** A 15-minute Nomad delay moves arrival toward 21:35. Stop immediately if sleepy; do not compress the road time. Fiordland Hotel's official summer reception/check-in cutoff is **22:00**; call **+64 3 249 7511** if arrival may threaten that cutoff. |
+| 21:20 onward | Check in before the verified 22:00 cutoff, shower and sleep. The hotel has not been separately notified of the expected arrival. Prepare tomorrow's Milford day-bag tonight only if it has not already been packed. |
 
-**Driving by you:** about 171 km / 2 h 15 after the guided tour.
+**Driving by you:** about 171 km / 2 h 15 after the guided tour, plus the protected 15-minute fuel stop.
 
 **Overnight:** Te Anau.
 
