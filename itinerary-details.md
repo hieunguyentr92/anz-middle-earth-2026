@@ -176,15 +176,16 @@ Use the confirmed Nomad Safaris tour. Its 4WD transport, guide and access throug
 | **13:55–15:25** | **CONFIRMED — RealNZ Milford Sound Classic Cruise for two.** Keep tickets available on the phone and collect boarding passes at the RealNZ counter. |
 | 15:25–15:45 | Driver reset, toilets, water and snack before departure. |
 | 15:45–16:45 | **Milford → [`Lake Gunn Nature Walk car park`](https://www.google.com/maps/search/?api=1&query=Lake+Gunn+Nature+Walk+Car+Park).** |
-| **16:45–17:30 · optional** | **Lake Gunn Nature Walk:** easy, mostly flat 1.4 km / about 45 minutes. Howard may do it solo while the friend waits, but skip if the cruise is late or the driver needs to continue. |
+| **16:45–17:30 · optional** | **Lake Gunn Nature Walk:** easy, mostly flat 1.4 km / about 45 minutes. Howard may do it solo while the friend waits. **Skip it immediately if the cruise, parking or SH94 is late: tonight's reception closes at 20:00.** |
 | 17:30–18:05 | Continue via [`Knobs Flat amenity centre and toilets`](https://www.google.com/maps/search/?api=1&query=Knobs+Flat+amenity+centre+and+toilets%2C+Te+Anau+Milford+Highway); use a 10-minute reset if required. |
 | 18:05–19:35 | **Knobs Flat → Te Anau.** If Lake Gunn was skipped, expect to return roughly 45 minutes earlier. |
-| 19:35 onward | Proper dinner and sleep in Te Anau. |
+| **19:35–19:50** | **Check in at Te Anau Lakefront Backpackers before its 20:00 reception close.** If the ETA slips past 20:00, call **03 249 7713** before reception closes to arrange late check-in; do not eat first. |
+| 19:50 onward | Proper dinner and sleep in Te Anau. The Ranch serves food until 21:30 and is the robust late fallback. |
 
 **Driving:** about 236 km / allow 5 h 30 including scenic stops.
 **Overnight:** Te Anau.  
 **Must-do:** Milford Road and cruise.
-**Cut rule:** Lake Gunn and roadside stops disappear before the cruise margin or driver rest.
+**Cut rule:** Lake Gunn and roadside stops disappear before the cruise margin, driver rest or the 20:00 accommodation check-in.
 
 ## Day 5 — Tuesday 29 December: Te Anau experiences → Invercargill
 
@@ -199,16 +200,17 @@ This converts the former positioning day into a low-driving experience day and m
 | **12:45–13:45** | **Proper seated lunch in Te Anau.** The cave trip provides only limited snacks/tea and does not replace lunch. |
 | **14:00–15:15 · optional** | **Manapōuri excursion:** drive about 20 minutes each way to [`Pearl Harbour, View Street, Manapōuri`](https://www.google.com/maps/search/?api=1&query=Pearl+Harbour+View+Street+Manapouri+New+Zealand), allow about 25–30 minutes at the wharf and lakefront, then return to Te Anau. This is low-walking; skip it for fatigue, weather or any delay. Do not move it after Ata Whenua. |
 | 15:15–16:45 | Fuel, supplies, quiet rest and toilets in Te Anau. If Ata Whenua is not booked, use this as flexible recovery time rather than inventing another long stop. |
-| **17:00–17:32** | **Ata Whenua – Shadowland** at [`Fiordland Cinema, 7 The Lane`](https://www.google.com/maps/search/?api=1&query=Fiordland+Cinema%2C+7+The+Lane%2C+Te+Anau). |
+| **17:00–17:32 · UNBOOKED** | **Ata Whenua – Shadowland** at [`Fiordland Cinema, 7 The Lane`](https://www.google.com/maps/search/?api=1&query=Fiordland+Cinema%2C+7+The+Lane%2C+Te+Anau). The official 29 December schedule still lists 17:00; buy the NZD 14 ticket in advance during this peak week or treat the slot as rest. Seating is unallocated. |
 | 17:35–17:50 | Toilets, water and final driver reset. Collect the car immediately if it is not already nearby. |
 | **17:50–19:55** | **Te Anau → Invercargill, about 160 km / allow 2 h 05.** Use the direct SH94/SH6 route. Summer light remains, but stop if tired. |
-| 20:00 onward | Check in and have a proper dinner in Invercargill. Confirm tomorrow's Catlins weather and carry food/water only as support—not as a replacement for lunch. |
+| **20:00–20:15** | **Check in at Tower Lodge before reception closes at 21:00.** If the Te Anau departure slips enough to threaten 21:00, call **03 217 6729** before continuing. |
+| 20:15 onward | Proper dinner in Invercargill. Buster Crabb and Lone Star both publish Tuesday service until late; reserve a table if using either during the holiday week. Confirm tomorrow's Catlins weather and carry food/water only as support—not as a replacement for lunch. |
 
 **Driving:** about 160 km / roughly 2 h 05 without Manapōuri; about 202 km / roughly 2 h 45 with the optional afternoon return excursion.
 
 **Overnight:** Invercargill.
 
-**Must-do:** Glowworm Caves, Ata Whenua and safe repositioning.
+**Must-do:** Glowworm Caves and safe repositioning. **Ata Whenua remains an unbooked optional add-on until a ticket is bought.**
 **First cut:** bird sanctuary; **never cut:** lunch or the driver reset.
 
 ## Day 6 — Wednesday 30 December: Bluff + the Catlins → Dunedin
@@ -222,19 +224,20 @@ Because the car is already in Invercargill, this is now a genuine far-south tour
 | 08:00–08:25 | Bluff Hill drive-to panorama over Foveaux Strait and Rakiura. |
 | 08:25–08:35 | Bluff Hill → [`Stirling Point`](https://www.google.com/maps/search/?api=1&query=Stirling+Point%2C+Bluff%2C+New+Zealand). |
 | 08:35–09:10 | Stirling Point signpost and shoreline; keep the walkway extension short. |
-| 09:10–09:40 | Return to [`E Hayes Motorworks Collection, 168 Dee Street, Invercargill`](https://www.google.com/maps/search/?api=1&query=E+Hayes+Motorworks+Collection%2C+168+Dee+Street%2C+Invercargill). |
-| 09:40–10:40 | Burt Munro's original Indian and the compact free collection. Reconfirm 30 December opening. |
-| **10:45–11:45** | **Proper early seated lunch in Invercargill.** This is the last dependable full-service meal until Dunedin; protect it. |
-| 11:45–13:05 | **Invercargill → [`Slope Point Car Park`](https://www.google.com/maps/search/?api=1&query=Slope+Point+Car+Park%2C+New+Zealand).** |
-| **13:05–13:35 · conditional** | **Slope Point solo walk:** only use the signed access if Omega approved Slope Point Road. Howard uses the easy farmland path; the friend may wait in the car. Skip this first in bad weather or if lunch/traffic ran late because Stirling Point already covers the southern-signpost theme. |
-| 13:35–13:55 | **Slope Point → [`Tumu Toka Curio Bay`](https://www.google.com/maps/search/?api=1&query=Tumu+Toka+Curio+Bay%2C+New+Zealand).** |
-| 13:55–14:40 | **Curio Bay:** Jurassic petrified forest/coast and possible wildlife. The friend can stay around the visitor facilities while Howard uses the short viewing route. |
-| 14:40–15:25 | **Curio Bay → [`McLean Falls Car Park`](https://www.google.com/maps/search/?api=1&query=McLean+Falls+Car+Park%2C+New+Zealand).** |
-| **15:25–16:10 · conditional** | **McLean Falls solo walk:** only use Rewcastle Road if Omega approved it; official walk 2.1 km / about 40 minutes. Agree a fixed return time; skip if the driver needs the interval as rest. |
-| 16:10–17:35 | **McLean Falls → [`Nugget Point/Tokatā Lighthouse Car Park`](https://www.google.com/maps/search/?api=1&query=Nugget+Point+Lighthouse+Car+Park%2C+New+Zealand).** Treat the winding road as active driving, not recovery. |
-| 17:35–18:15 | **Nugget Point:** use the access only if Omega approved Nugget Point Road. Lighthouse platform, dramatic “nuggets” coastline and possible fur seals; your friend may shorten or skip the walk. |
-| 18:15–19:50 | **Nugget Point → Dunedin accommodation.** |
-| 20:00 onward | Check in, proper dinner and immediate recovery. There is no Dunedin city sightseeing tonight. |
+| 09:10–09:40 | Return to central Invercargill. Do not rely on normal weekday hours: E Hayes uses its summer holiday schedule today. |
+| 09:40–10:00 | **Short seated driver reset near Queens Park/Invercargill Water Tower.** Then use E Hayes' own off-street customer parking. |
+| **10:00–10:45** | **E Hayes Motorworks Collection — verified open 10:00–16:00 on 30 December.** See Burt Munro's original Indian and the compact free collection. |
+| **10:45–11:35** | **Protected proper seated early lunch at Columbus Coffee inside E Hayes — verified open 10:00–15:00.** Order a substantial lunch, not just coffee. If you prefer Buster Crabb when it opens at 11:30, delete Slope Point before delaying the Catlins route. |
+| 11:35–12:55 | **Invercargill → [`Slope Point Car Park`](https://www.google.com/maps/search/?api=1&query=Slope+Point+Car+Park%2C+New+Zealand).** |
+| **12:55–13:25 · conditional** | **Slope Point solo walk:** December is outside the published September–November lambing closure, but only use the signed access if Omega approved Slope Point Road. Howard uses the easy farmland path; the friend may wait in the car. Skip this first in bad weather or if lunch/traffic ran late because Stirling Point already covers the southern-signpost theme. |
+| 13:25–13:45 | **Slope Point → [`Tumu Toka Curio Bay`](https://www.google.com/maps/search/?api=1&query=Tumu+Toka+Curio+Bay%2C+New+Zealand).** |
+| **13:45–14:35** | **Curio Bay — exceptionally well timed for the predicted 14:21 low tide.** The Jurassic petrified forest is best viewed near low tide. The reopened visitor centre/café publishes Wednesday hours of 10:00–15:30, so the friend can use the facilities while Howard takes the short viewing route. |
+| 14:35–15:20 | **Curio Bay → [`McLean Falls Car Park`](https://www.google.com/maps/search/?api=1&query=McLean+Falls+Car+Park%2C+New+Zealand).** |
+| **15:20–16:05 · conditional** | **McLean Falls solo walk:** only use Rewcastle Road if Omega approved it; official walk 2.1 km / about 40 minutes. DOC currently warns of a large slip near the final section: do not stop between the rockfall signs. Agree a fixed return time and skip if the driver needs the interval as rest. |
+| 16:05–17:30 | **McLean Falls → [`Nugget Point/Tokatā Lighthouse Car Park`](https://www.google.com/maps/search/?api=1&query=Nugget+Point+Lighthouse+Car+Park%2C+New+Zealand).** Treat the winding road as active driving, not recovery. |
+| 17:30–18:10 | **Nugget Point:** use the access only if Omega approved Nugget Point Road. Lighthouse platform, dramatic “nuggets” coastline and possible fur seals; your friend may shorten or skip the walk. |
+| 18:10–19:45 | **Nugget Point → Scenic Hotel Dunedin City.** |
+| 19:45 onward | Check in and resolve parking first. The hotel's limited NZD 35 onsite space is still only requested; if unavailable, unload in the hotel loading zone and use a Moray Place secure parking building less than five minutes away. Princes on Dowling serves dinner until 21:00; if arrival slips beyond it, use the hotel's 24/7 in-room menu. There is no Dunedin city sightseeing tonight. |
 
 **Driving:** approximately 400–430 km / around 6 h 15–7 h at the wheel.
 
@@ -242,7 +245,7 @@ Because the car is already in Invercargill, this is now a genuine far-south tour
 
 **Preserved:** Bluff, Burt Munro, proper lunch, Slope Point, Curio Bay, one major waterfall and Nugget Point.
 
-**Cut order:** Slope Point → McLean Falls. Curio Bay and Nugget Point are the Catlins anchors.
+**Cut order:** Slope Point → McLean Falls. Curio Bay and Nugget Point are the Catlins anchors. **Without Omega's written named-road approval, do not drive Slope Point Road, Rewcastle Road or Nugget Point Road.**
 **Tomorrow consequence:** Clay Cliffs is no longer part of the active 31 December plan; use that time as fatigue and New Year's Eve arrival protection.
 
 ## Day 7 — Thursday 31 December: Dunedin → Lindis Pass → Aoraki → Kimbell
