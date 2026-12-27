@@ -176,18 +176,18 @@ Use the confirmed Nomad Safaris tour. Its 4WD transport, guide and access throug
 | **11:15–12:15** | **Proper early lunch in Milford.** Use the Discover Milford Sound Information Centre & Café; the visitor-terminal building itself has no café. |
 | **12:15–13:35** | Park, walk to the terminal and complete check-in. RealNZ's normal minimum is 20 minutes, but its Christmas email recommends arriving at least one hour early because parking/check-in are congested from 27 Dec–10 Jan. The closest car park is still a 5–10 minute walk. |
 | **13:55–15:25** | **CONFIRMED — RealNZ Milford Sound Classic Cruise for two.** Keep tickets available on the phone and collect boarding passes at the RealNZ counter. |
-| 15:25–15:45 | Driver reset, toilets, water and snack before departure. |
-| 15:45–16:45 | **Milford → [`Lake Gunn Nature Walk car park`](https://www.google.com/maps/search/?api=1&query=Lake+Gunn+Nature+Walk+Car+Park).** |
-| **16:45–17:30 · optional** | **Lake Gunn Nature Walk:** easy, mostly flat 1.4 km / about 45 minutes. Howard may do it solo while the friend waits. **Skip it immediately if the cruise, parking or SH94 is late: tonight's reception closes at 20:00.** |
-| 17:30–18:05 | Continue via [`Knobs Flat amenity centre and toilets`](https://www.google.com/maps/search/?api=1&query=Knobs+Flat+amenity+centre+and+toilets%2C+Te+Anau+Milford+Highway); use a 10-minute reset if required. |
-| 18:05–19:35 | **Knobs Flat → Te Anau.** If Lake Gunn was skipped, expect to return roughly 45 minutes earlier. |
-| **19:35–19:50** | **Check in at Te Anau Lakefront Backpackers before its 20:00 reception close.** If the ETA slips past 20:00, call **03 249 7713** before reception closes to arrange late check-in; do not eat first. |
-| 19:50 onward | Proper dinner and sleep in Te Anau. The Ranch serves food until 21:30 and is the robust late fallback. |
+| 15:25–15:40 | Driver reset, toilets, water and snack before departure. |
+| **15:40–18:10** | **Milford → Te Anau Lakefront Backpackers directly, allowing about 2 h 30.** Do not add Lake Gunn or other sightseeing on this first return leg; the purpose is to separate the travellers and secure check-in before reception closes. |
+| **18:10–18:30** | **Check in at Te Anau Lakefront Backpackers, unload the friend and all luggage, and let him remain at the accommodation.** Reception closes at 20:00; if the Milford departure was substantially delayed, call **03 249 7713** before reception closes. |
+| **18:30–19:35 · solo** | Howard drives alone from Te Anau back to **[`Lake Gunn Nature Walk car park`](https://www.google.com/maps/search/?api=1&query=Lake+Gunn+Nature+Walk+Car+Park)**, about 71 km. Carry water, insect repellent and an offline map; do not assume continuous mobile coverage. |
+| **19:35–20:20 · solo** | **Lake Gunn Nature Walk:** complete the mostly flat 1.4 km / about 45-minute loop in peace. Use the stony-beach side path only if footing and daylight remain comfortable. |
+| **20:20–21:25 · solo** | **Lake Gunn → Te Anau.** Return without further sightseeing. If Howard feels drowsy, emotionally overloaded or unable to concentrate after the hotel drop, this entire solo branch is cancelled before leaving Te Anau—do not attempt to solve fatigue by rushing SH94. |
+| 21:25 onward | Rejoin at the accommodation, eat and sleep. Do not rely on reaching a restaurant before its last kitchen order; secure food before leaving Milford/Te Anau if needed. |
 
-**Driving:** about 236 km / allow 5 h 30 including scenic stops.
+**Driving:** about 378 km / roughly 7 h 10–7 h 30 total because the hotel-separation branch repeats Te Anau–Lake Gunn.
 **Overnight:** Te Anau.  
 **Must-do:** Milford Road and cruise.
-**Cut rule:** Lake Gunn and roadside stops disappear before the cruise margin, driver rest or the 20:00 accommodation check-in.
+**Cut rule:** the cruise, 20:00 accommodation check-in and driver safety remain fixed. After the hotel drop, only alertness decides whether the solo Lake Gunn return proceeds.
 
 ## Day 5 — Tuesday 29 December: Te Anau experiences → Invercargill
 
