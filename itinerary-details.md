@@ -241,7 +241,7 @@ Because the car is already in Invercargill, this is now a genuine far-south tour
 | 16:05–17:30 | **McLean Falls → [`Nugget Point/Tokatā Lighthouse Car Park`](https://www.google.com/maps/search/?api=1&query=Nugget+Point+Lighthouse+Car+Park%2C+New+Zealand).** Treat the winding road as active driving, not recovery. |
 | 17:30–18:10 | **Nugget Point:** use the access only if Omega approved Nugget Point Road. Lighthouse platform, dramatic “nuggets” coastline and possible fur seals; your friend may shorten or skip the walk. |
 | 18:10–19:45 | **Nugget Point → Scenic Hotel Dunedin City.** |
-| 19:45 onward | Check in and resolve parking first. The hotel's limited NZD 35 onsite space is still only requested; if unavailable, unload in the hotel loading zone and use a Moray Place secure parking building less than five minutes away. Princes on Dowling serves dinner until 21:00; if arrival slips beyond it, use the hotel's 24/7 in-room menu. There is no Dunedin city sightseeing tonight. |
+| 19:45 onward | Check in and resolve parking first. The hotel's limited NZD 35 onsite space is still only requested; if unavailable, unload in the hotel loading zone and use a Moray Place secure parking building less than five minutes away. Princes on Dowling serves dinner until 21:00; if arrival slips beyond it, use the hotel's 24/7 in-room menu. There is no Dunedin city sightseeing tonight: the earlier Railway Station/Toitū/Octagon block is obsolete and Toitū normally closes at 17:00. |
 
 **Driving:** approximately 400–430 km / around 6 h 15–7 h at the wheel.
 
