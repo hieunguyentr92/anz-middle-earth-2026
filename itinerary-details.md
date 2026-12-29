@@ -206,36 +206,36 @@ The user reported the actual completed day below. This supersedes the earlier op
 
 **Overnight:** Tower Lodge Motel, Invercargill — confirmed. Check-in ends at 21:00; call **03 217 6729** if the arrival slips beyond the property's accepted time.
 
-## Day 6 — Wednesday 30 December: E Hayes/Burt Munro + the Catlins → Dunedin
+## Day 6 — Wednesday 30 December: early Catlins departure → Dunedin
 
-Bluff Hill and Stirling Point are already complete, so tomorrow starts later and avoids their return detour. Your friend can skip each Catlins walk; every solo walk begins and ends at the same parked car. The attraction access spurs are subject to Omega's written named-road approval—do not assume Gold Cover makes an unsealed road permissible.
+Bluff Hill and Stirling Point are already complete, and E Hayes/Burt Munro has been removed because the user is not interested. Use the recovered time to leave early and target Dunedin around 18:30—not for another attraction or a relaxed morning. Your friend can skip each Catlins walk; every solo walk begins and ends at the same parked car. The attraction access spurs are subject to Omega's written named-road approval—do not assume Gold Cover makes an unsealed road permissible.
 
 | Time | Plan |
 |---|---|
-| 08:00–09:00 | Breakfast and a slower recovery start after the completed Bluff extension. |
-| 09:00–09:40 | Pack, check out before Tower Lodge's 10:00 deadline, and top up fuel/water. |
-| 09:40–10:00 | Drive to **E Hayes, 168 Dee Street** and use its free customer parking at Leet/Leven Streets. Do not rely on normal weekday hours: the store uses its summer holiday schedule today. |
-| **10:00–10:45** | **[E Hayes Motorworks Collection](https://www.ehayes.co.nz/motorworks-collection/hayes-motorworks-collection-__I.26222) — verified open 10:00–16:00 on 30 December.** Free display inside the working hardware store: Burt Munro's original 1920 Indian Scout, motorcycles, cars, engines and memorabilia. This is a compact 30–45 minute stop, not a conventional museum. |
-| **10:45–11:35** | **Protected proper seated early lunch at Columbus Coffee inside E Hayes — verified open 10:00–15:00.** Order a substantial lunch, not just coffee. If you prefer Buster Crabb when it opens at 11:30, delete Slope Point before delaying the Catlins route. |
-| 11:35–12:55 | **Invercargill → [`Slope Point Car Park`](https://www.google.com/maps/search/?api=1&query=Slope+Point+Car+Park%2C+New+Zealand).** |
-| **12:55–13:25 · conditional** | **Slope Point solo walk:** December is outside the published September–November lambing closure, but only use the signed access if Omega approved Slope Point Road. Howard uses the easy farmland path; the friend may wait in the car. Skip this first in bad weather or if lunch/traffic ran late. |
-| 13:25–13:45 | **Slope Point → [`Tumu Toka Curio Bay`](https://www.google.com/maps/search/?api=1&query=Tumu+Toka+Curio+Bay%2C+New+Zealand).** |
-| **13:45–14:35** | **Curio Bay — exceptionally well timed for the predicted 14:21 low tide.** The Jurassic petrified forest is best viewed near low tide. The reopened visitor centre/café publishes Wednesday hours of 10:00–15:30, so the friend can use the facilities while Howard takes the short viewing route. |
-| 14:35–15:20 | **Curio Bay → [`McLean Falls Car Park`](https://www.google.com/maps/search/?api=1&query=McLean+Falls+Car+Park%2C+New+Zealand).** |
-| **15:20–16:05 · conditional** | **McLean Falls solo walk:** only use Rewcastle Road if Omega approved it; official walk 2.1 km / about 40 minutes. DOC currently warns of a large slip near the final section: do not stop between the rockfall signs. Agree a fixed return time and skip if the driver needs the interval as rest. |
-| 16:05–17:30 | **McLean Falls → [`Nugget Point/Tokatā Lighthouse Car Park`](https://www.google.com/maps/search/?api=1&query=Nugget+Point+Lighthouse+Car+Park%2C+New+Zealand).** Treat the winding road as active driving, not recovery. |
-| 17:30–18:10 | **Nugget Point:** use the access only if Omega approved Nugget Point Road. Lighthouse platform, dramatic “nuggets” coastline and possible fur seals; your friend may shorten or skip the walk. |
-| 18:10–19:45 | **Nugget Point → Scenic Hotel Dunedin City.** |
-| 19:45 onward | Check in and resolve parking first. The hotel's limited NZD 35 onsite space is still only requested; if unavailable, unload in the hotel loading zone and use a Moray Place secure parking building less than five minutes away. Princes on Dowling serves dinner until 21:00; if arrival slips beyond it, use the hotel's 24/7 in-room menu. There is no Dunedin city sightseeing tonight: the earlier Railway Station/Toitū/Octagon block is obsolete and Toitū normally closes at 17:00. |
+| 07:30–08:15 | Proper breakfast, pack and check out. Top up fuel/water before leaving Invercargill. |
+| **08:30–09:50** | **Invercargill → [`Slope Point Car Park`](https://www.google.com/maps/search/?api=1&query=Slope+Point+Car+Park%2C+New+Zealand).** |
+| **09:50–10:20 · conditional** | **Slope Point solo walk:** December is outside the published September–November lambing closure, but only use the signed access if Omega approved Slope Point Road. Howard uses the easy farmland path; the friend may wait in the car. Skip this first in bad weather or if departure slips. |
+| 10:20–10:40 | **Slope Point → [`Tumu Toka Curio Bay`](https://www.google.com/maps/search/?api=1&query=Tumu+Toka+Curio+Bay%2C+New+Zealand).** |
+| 10:40–11:15 | Visitor-centre facilities, shoreline and an unhurried reset. Do not add another attraction. |
+| **11:15–12:10** | **Protected proper seated early lunch at the Tumu Toka CurioScape visitor-centre café, published open 10:00–15:30 on Wednesday.** Carry a substantial Invercargill backup only in case holiday service changes unexpectedly. |
+| **12:10–13:10** | **Curio Bay petrified forest and viewing route.** The predicted low tide is 14:21; this earlier window is on the falling tide and preserves the earlier Dunedin arrival. The friend may remain at the visitor centre. |
+| 13:10–13:55 | **Curio Bay → [`McLean Falls Car Park`](https://www.google.com/maps/search/?api=1&query=McLean+Falls+Car+Park%2C+New+Zealand).** |
+| **13:55–14:40 · conditional** | **McLean Falls solo walk:** only use Rewcastle Road if Omega approved it; official walk 2.1 km / about 40 minutes. DOC currently warns of a large slip near the final section: do not stop between the rockfall signs. Agree a fixed return time and skip if the driver needs the interval as rest. |
+| 14:40–16:05 | **McLean Falls → [`Nugget Point/Tokatā Lighthouse Car Park`](https://www.google.com/maps/search/?api=1&query=Nugget+Point+Lighthouse+Car+Park%2C+New+Zealand).** Treat the winding road as active driving, not recovery. |
+| 16:05–16:45 | **Nugget Point:** use the access only if Omega approved Nugget Point Road. Lighthouse platform, dramatic “nuggets” coastline and possible fur seals; your friend may shorten or skip the walk. |
+| 16:45–18:20 | **Nugget Point → Scenic Hotel Dunedin City.** |
+| 18:20 onward | Check in and resolve parking first. The hotel's limited NZD 35 onsite space is still only requested; if unavailable, unload in the hotel loading zone and use a Moray Place secure parking building less than five minutes away. Princes on Dowling serves dinner 18:00–21:00. There is no need to add Dunedin sightseeing tonight; protect dinner and sleep before the 31 December Aoraki–Kimbell day. |
 
 **Driving:** approximately 340–370 km / around 5 h 20–6 h at the wheel after removing the completed Bluff return detour.
 
 **Overnight:** **Scenic Hotel Dunedin City — booked.** Onsite parking costs NZD 35, is limited and remains subject to written confirmation.
 
-**Preserved tomorrow:** Burt Munro, proper lunch, Slope Point, Curio Bay, one major waterfall and Nugget Point. Bluff Hill and Stirling Point were completed on 29 December.
+**Preserved tomorrow:** proper lunch, Slope Point, Curio Bay, one major waterfall and Nugget Point. Bluff Hill and Stirling Point were completed on 29 December; E Hayes/Burt Munro is removed.
 
 **Cut order:** Slope Point → McLean Falls. Curio Bay and Nugget Point are the Catlins anchors. **Without Omega's written named-road approval, do not drive Slope Point Road, Rewcastle Road or Nugget Point Road.**
 **Tomorrow consequence:** Clay Cliffs is no longer part of the active 31 December plan; use that time as fatigue and New Year's Eve arrival protection.
+
+**Christchurch consequence:** Christchurch remains the 1 January destination after the confirmed 31 December Mt Dobson Motel overnight in Kimbell. The earlier Dunedin arrival improves rest but does not bypass that settled route.
 
 ## Day 7 — Thursday 31 December: Dunedin → Lindis Pass → Aoraki → Kimbell
 
@@ -594,7 +594,7 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 
 ### Included without advance booking
 
-- Arrowtown Chinese Settlement; Crown Range; Cardrona; Wānaka lakefront; Kawarau gorge; Te Anau Bird Sanctuary; optional Lake Gunn; Bluff Hill; Stirling Point; E Hayes/Burt Munro collection; Slope Point; Curio Bay; McLean Falls; Nugget Point; Lindis Pass; conditional Hooker Valley; Tekapo; Mount John; Mount Sunday/Edoras; Air Force Museum; Arthur's Pass; Greymouth; Punakaiki; optional Cape Foulwind; Kaikōura Point Kean; Ōhau Point; Te Papa; optional Mount Victoria/Hobbit's Hideaway; Harcourt Park/Isengard; Hutt River/Anduin; Kaitoke/Rivendell; timing-dependent Rangitīkei Gorge/Anduin; Taranaki Falls; split-option Mangawhero Falls; Tawhai Falls/Gollum's Pool; Huka Falls; Aratiatia release; Redwoods; and Hamilton Gardens as a strict on-time stretch/fallback.
+- Arrowtown Chinese Settlement; Crown Range; Cardrona; Wānaka lakefront; Kawarau gorge; Te Anau Bird Sanctuary; optional Lake Gunn; Bluff Hill; Stirling Point; Slope Point; Curio Bay; McLean Falls; Nugget Point; Lindis Pass; conditional Hooker Valley; Tekapo; Mount John; Mount Sunday/Edoras; Air Force Museum; Arthur's Pass; Greymouth; Punakaiki; optional Cape Foulwind; Kaikōura Point Kean; Ōhau Point; Te Papa; optional Mount Victoria/Hobbit's Hideaway; Harcourt Park/Isengard; Hutt River/Anduin; Kaitoke/Rivendell; timing-dependent Rangitīkei Gorge/Anduin; Taranaki Falls; split-option Mangawhero Falls; Tawhai Falls/Gollum's Pool; Huka Falls; Aratiatia release; Redwoods; and Hamilton Gardens as a strict on-time stretch/fallback.
 - Clay Cliffs is deliberately removed from the active plan to pay back fatigue from the Catlins and protect the New Year's Eve arrival.
 - Tasman Glacier View is deliberately removed because the 31 December Aoraki window can safely support Hooker Valley or a shortened version, not two separate walks.
 
@@ -667,7 +667,7 @@ Copy these exact names into Google Maps in sequence:
 15. Booked Invercargill accommodation
 16. Bluff Hill/Motupōhue Lookout
 17. Stirling Point
-18. E Hayes Motorworks Collection, 168 Dee Street, Invercargill
+18. Tumu Toka CurioScape visitor-centre café
 19. Slope Point Car Park
 20. Tumu Toka Curio Bay
 21. McLean Falls Car Park
