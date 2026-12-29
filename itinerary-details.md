@@ -208,7 +208,7 @@ The user reported the actual completed day below. This supersedes the earlier op
 
 ## Day 6 — Wednesday 30 December: early Catlins departure → Dunedin
 
-Bluff Hill and Stirling Point are already complete, and E Hayes/Burt Munro has been removed because the user is not interested. Use the recovered time to leave early and target Dunedin around 18:30—not for another attraction or a relaxed morning. Your friend can skip each Catlins walk; every solo walk begins and ends at the same parked car. The attraction access spurs are subject to Omega's written named-road approval—do not assume Gold Cover makes an unsealed road permissible.
+**Curio Bay is a fixed user-designated must-do and must not be cut.** Bluff Hill and Stirling Point are already complete, and E Hayes/Burt Munro has been removed because the user is not interested. Use the recovered time to leave early and target Dunedin around 18:30—not for another attraction or a relaxed morning. Your friend can skip each Catlins walk; every solo walk begins and ends at the same parked car. The attraction access spurs are subject to Omega's written named-road approval—do not assume Gold Cover makes an unsealed road permissible.
 
 | Time | Plan |
 |---|---|
@@ -217,8 +217,8 @@ Bluff Hill and Stirling Point are already complete, and E Hayes/Burt Munro has b
 | **09:50–10:20 · conditional** | **Slope Point solo walk:** December is outside the published September–November lambing closure, but only use the signed access if Omega approved Slope Point Road. Howard uses the easy farmland path; the friend may wait in the car. Skip this first in bad weather or if departure slips. |
 | 10:20–10:40 | **Slope Point → [`Tumu Toka Curio Bay`](https://www.google.com/maps/search/?api=1&query=Tumu+Toka+Curio+Bay%2C+New+Zealand).** |
 | 10:40–11:15 | Visitor-centre facilities, shoreline and an unhurried reset. Do not add another attraction. |
-| **11:15–12:10** | **Protected proper seated early lunch at the Tumu Toka CurioScape visitor-centre café, published open 10:00–15:30 on Wednesday.** Carry a substantial Invercargill backup only in case holiday service changes unexpectedly. |
-| **12:10–13:10** | **Curio Bay petrified forest and viewing route.** The predicted low tide is 14:21; this earlier window is on the falling tide and preserves the earlier Dunedin arrival. The friend may remain at the visitor centre. |
+| **11:15–12:10 · MUST-DO BLOCK** | **Protected proper seated early lunch at the Tumu Toka CurioScape visitor-centre café, published open 10:00–15:30 on Wednesday.** Carry a substantial Invercargill backup only in case holiday service changes unexpectedly. |
+| **12:10–13:10 · MUST-DO** | **Curio Bay petrified forest and viewing route.** The predicted low tide is 14:21; this earlier window is on the falling tide and preserves the earlier Dunedin arrival. The friend may remain at the visitor centre. Do not shorten this to recover time lost at Slope Point. |
 | 13:10–13:55 | **Curio Bay → [`McLean Falls Car Park`](https://www.google.com/maps/search/?api=1&query=McLean+Falls+Car+Park%2C+New+Zealand).** |
 | **13:55–14:40 · conditional** | **McLean Falls solo walk:** only use Rewcastle Road if Omega approved it; official walk 2.1 km / about 40 minutes. DOC currently warns of a large slip near the final section: do not stop between the rockfall signs. Agree a fixed return time and skip if the driver needs the interval as rest. |
 | 14:40–16:05 | **McLean Falls → [`Nugget Point/Tokatā Lighthouse Car Park`](https://www.google.com/maps/search/?api=1&query=Nugget+Point+Lighthouse+Car+Park%2C+New+Zealand).** Treat the winding road as active driving, not recovery. |
@@ -230,9 +230,9 @@ Bluff Hill and Stirling Point are already complete, and E Hayes/Burt Munro has b
 
 **Overnight:** **Scenic Hotel Dunedin City — booked.** Onsite parking costs NZD 35, is limited and remains subject to written confirmation.
 
-**Preserved tomorrow:** proper lunch, Slope Point, Curio Bay, one major waterfall and Nugget Point. Bluff Hill and Stirling Point were completed on 29 December; E Hayes/Burt Munro is removed.
+**Preserved tomorrow:** proper lunch, **must-do Curio Bay**, and Nugget Point. Slope Point and McLean Falls remain conditional. Bluff Hill and Stirling Point were completed on 29 December; E Hayes/Burt Munro is removed.
 
-**Cut order:** Slope Point → McLean Falls. Curio Bay and Nugget Point are the Catlins anchors. **Without Omega's written named-road approval, do not drive Slope Point Road, Rewcastle Road or Nugget Point Road.**
+**Cut order:** Slope Point → McLean Falls. **Never cut Curio Bay.** Nugget Point remains the other Catlins anchor. **Without Omega's written named-road approval, do not drive Slope Point Road, Rewcastle Road or Nugget Point Road.**
 **Tomorrow consequence:** Clay Cliffs is no longer part of the active 31 December plan; use that time as fatigue and New Year's Eve arrival protection.
 
 **Christchurch consequence:** Christchurch remains the 1 January destination after the confirmed 31 December Mt Dobson Motel overnight in Kimbell. The earlier Dunedin arrival improves rest but does not bypass that settled route.
