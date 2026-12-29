@@ -35,7 +35,7 @@
 ### Date-sensitive experiences
 
 - **Confirmed:** RealNZ Milford Sound Classic Cruise on 28 Dec, 13:55–15:25 for two.
-- **Confirmed:** RealNZ Te Anau Glowworm Caves on 29 Dec, 10:15–12:30 for two. Ata Whenua at 17:00 remains unbooked.
+- **Completed on 29 December:** Punanga Manu/Te Anau Bird Sanctuary, RealNZ Te Anau Glowworm Caves, Manapōuri, Bluff Hill/Motupōhue and Stirling Point. Ata Whenua was not reported completed and is no longer active.
 - **Confirmed:** Nomad Safaris Glenorchy/Paradise LOTR tour on 27 Dec at 13:30 for two. The operator carries you in a 4WD vehicle; you are not booking a self-drive or technical off-road experience. The tour also avoids taking the rental onto questionable unsealed/private approaches.
 - Deer Park Heights is unavailable: the live official calendar checked 25 Dec shows 26 Dec closed and 27–28 Dec sold out. Do not attempt a third-party booking; keep the full Wānaka loop instead.
 - Wētā Workshop on the first practical 5 Jan tour. The 4 Jan ferry/airport/licence-verification sequence makes a same-day tour unrealistic.
@@ -191,49 +191,34 @@ Use the confirmed Nomad Safaris tour. Its 4WD transport, guide and access throug
 **Must-do:** Milford Road and cruise.
 **Cut rule:** the cruise, 20:00 accommodation check-in and driver safety remain fixed. After the hotel drop, only alertness decides whether the solo Lake Gunn return proceeds.
 
-## Day 5 — Tuesday 29 December: Te Anau experiences → Invercargill
+## Day 5 — Tuesday 29 December: Te Anau experiences + Bluff → Invercargill — completed
 
-This converts the former positioning day into a low-driving experience day and moves the car south after the fixed Te Anau attractions, creating a genuine Catlins day tomorrow.
+The user reported the actual completed day below. This supersedes the earlier optional/planned status and brings the two Bluff stops forward from 30 December.
+
+| Status | Completed stop |
+|---|---|
+| **Completed** | [`Punanga Manu o Te Anau / Te Anau Bird Sanctuary`](https://www.google.com/maps/search/?api=1&query=Punanga+Manu+o+Te+Anau) |
+| **Completed** | RealNZ Te Anau Glowworm Caves |
+| **Completed** | [`Pearl Harbour / Lake Manapōuri`](https://www.google.com/maps/search/?api=1&query=Pearl+Harbour+View+Street+Manapouri+New+Zealand) |
+| **Completed** | [`Bluff Hill/Motupōhue Lookout`](https://www.google.com/maps/search/?api=1&query=Bluff+Hill+Lookout%2C+New+Zealand) |
+| **Completed** | [`Stirling Point`](https://www.google.com/maps/search/?api=1&query=Stirling+Point%2C+Bluff%2C+New+Zealand) |
+| **Not reported completed** | Ata Whenua – Shadowland; it is no longer an active 29 December item. |
+
+**Overnight:** Tower Lodge Motel, Invercargill — confirmed. Check-in ends at 21:00; call **03 217 6729** if the arrival slips beyond the property's accepted time.
+
+## Day 6 — Wednesday 30 December: E Hayes/Burt Munro + the Catlins → Dunedin
+
+Bluff Hill and Stirling Point are already complete, so tomorrow starts later and avoids their return detour. Your friend can skip each Catlins walk; every solo walk begins and ends at the same parked car. The attraction access spurs are subject to Omega's written named-road approval—do not assume Gold Cover makes an unsealed road permissible.
 
 | Time | Plan |
 |---|---|
-| 07:45–08:30 | Breakfast, check out and load the car. Ask the accommodation whether the car may remain until the Glowworm trip finishes; otherwise move it to legal lakefront parking before check-in. |
-| **08:35–09:20 · optional** | **[`Punanga Manu o Te Anau / Te Anau Bird Sanctuary`](https://www.google.com/maps/search/?api=1&query=Punanga+Manu+o+Te+Anau).** Use the entrance car park and only the aviary/takahē loop. Skip this before compressing the RealNZ margin. |
-| **09:45** | Check in at [`RealNZ Visitor Centre, 85 Lakefront Drive`](https://www.google.com/maps/search/?api=1&query=RealNZ+Visitor+Centre%2C+85+Lakefront+Drive%2C+Te+Anau). RealNZ requires 30-minute advance check-in and closes it five minutes before departure. |
-| **10:15–12:30** | **CONFIRMED — RealNZ Te Anau Glowworm Caves for two.** Return lake cruise plus guided cave and glowworm grotto; photography is not allowed inside the cave. |
-| **12:45–13:45** | **Proper seated lunch in Te Anau.** The cave trip provides only limited snacks/tea and does not replace lunch. |
-| **14:00–15:15 · optional** | **Manapōuri excursion:** drive about 20 minutes each way to [`Pearl Harbour, View Street, Manapōuri`](https://www.google.com/maps/search/?api=1&query=Pearl+Harbour+View+Street+Manapouri+New+Zealand), allow about 25–30 minutes at the wharf and lakefront, then return to Te Anau. This is low-walking; skip it for fatigue, weather or any delay. Do not move it after Ata Whenua. |
-| 15:15–16:45 | Fuel, supplies, quiet rest and toilets in Te Anau. If Ata Whenua is not booked, use this as flexible recovery time rather than inventing another long stop. |
-| **17:00–17:32 · UNBOOKED** | **Ata Whenua – Shadowland** at [`Fiordland Cinema, 7 The Lane`](https://www.google.com/maps/search/?api=1&query=Fiordland+Cinema%2C+7+The+Lane%2C+Te+Anau). The official 29 December schedule still lists 17:00; buy the NZD 14 ticket in advance during this peak week or treat the slot as rest. Seating is unallocated. |
-| 17:35–17:50 | Toilets, water and final driver reset. Collect the car immediately if it is not already nearby. |
-| **17:50–19:55** | **Te Anau → Invercargill, about 160 km / allow 2 h 05.** Use the direct SH94/SH6 route. Summer light remains, but stop if tired. |
-| **20:00–20:15** | **Check in at Tower Lodge before reception closes at 21:00.** If the Te Anau departure slips enough to threaten 21:00, call **03 217 6729** before continuing. |
-| 20:15 onward | Proper dinner in Invercargill. Buster Crabb and Lone Star both publish Tuesday service until late; reserve a table if using either during the holiday week. Confirm tomorrow's Catlins weather and carry food/water only as support—not as a replacement for lunch. |
-
-**Driving:** about 160 km / roughly 2 h 05 without Manapōuri; about 202 km / roughly 2 h 45 with the optional afternoon return excursion.
-
-**Overnight:** Invercargill.
-
-**Must-do:** Glowworm Caves and safe repositioning. **Ata Whenua remains an unbooked optional add-on until a ticket is bought.**
-**First cut:** bird sanctuary; **never cut:** lunch or the driver reset.
-
-## Day 6 — Wednesday 30 December: Bluff + the Catlins → Dunedin
-
-Because the car is already in Invercargill, this is now a genuine far-south touring day rather than a Te Anau transfer with attractions bolted onto it. Your friend can skip each walk; every solo walk begins and ends at the same parked car. The attraction access spurs are subject to Omega's written named-road approval—do not assume Gold Cover makes an unsealed road permissible.
-
-| Time | Plan |
-|---|---|
-| 06:45–07:25 | Breakfast, check-out and load the car. Begin with fuel, water and offline maps. |
-| 07:25–08:00 | **Invercargill → [`Bluff Hill/Motupōhue Lookout`](https://www.google.com/maps/search/?api=1&query=Bluff+Hill+Lookout%2C+New+Zealand).** |
-| 08:00–08:25 | Bluff Hill drive-to panorama over Foveaux Strait and Rakiura. |
-| 08:25–08:35 | Bluff Hill → [`Stirling Point`](https://www.google.com/maps/search/?api=1&query=Stirling+Point%2C+Bluff%2C+New+Zealand). |
-| 08:35–09:10 | Stirling Point signpost and shoreline; keep the walkway extension short. |
-| 09:10–09:40 | Return to central Invercargill. Do not rely on normal weekday hours: E Hayes uses its summer holiday schedule today. |
-| 09:40–10:00 | **Short seated driver reset near Queens Park/Invercargill Water Tower.** Then use E Hayes' own off-street customer parking. |
-| **10:00–10:45** | **E Hayes Motorworks Collection — verified open 10:00–16:00 on 30 December.** See Burt Munro's original Indian and the compact free collection. |
+| 08:00–09:00 | Breakfast and a slower recovery start after the completed Bluff extension. |
+| 09:00–09:40 | Pack, check out before Tower Lodge's 10:00 deadline, and top up fuel/water. |
+| 09:40–10:00 | Drive to **E Hayes, 168 Dee Street** and use its free customer parking at Leet/Leven Streets. Do not rely on normal weekday hours: the store uses its summer holiday schedule today. |
+| **10:00–10:45** | **[E Hayes Motorworks Collection](https://www.ehayes.co.nz/motorworks-collection/hayes-motorworks-collection-__I.26222) — verified open 10:00–16:00 on 30 December.** Free display inside the working hardware store: Burt Munro's original 1920 Indian Scout, motorcycles, cars, engines and memorabilia. This is a compact 30–45 minute stop, not a conventional museum. |
 | **10:45–11:35** | **Protected proper seated early lunch at Columbus Coffee inside E Hayes — verified open 10:00–15:00.** Order a substantial lunch, not just coffee. If you prefer Buster Crabb when it opens at 11:30, delete Slope Point before delaying the Catlins route. |
 | 11:35–12:55 | **Invercargill → [`Slope Point Car Park`](https://www.google.com/maps/search/?api=1&query=Slope+Point+Car+Park%2C+New+Zealand).** |
-| **12:55–13:25 · conditional** | **Slope Point solo walk:** December is outside the published September–November lambing closure, but only use the signed access if Omega approved Slope Point Road. Howard uses the easy farmland path; the friend may wait in the car. Skip this first in bad weather or if lunch/traffic ran late because Stirling Point already covers the southern-signpost theme. |
+| **12:55–13:25 · conditional** | **Slope Point solo walk:** December is outside the published September–November lambing closure, but only use the signed access if Omega approved Slope Point Road. Howard uses the easy farmland path; the friend may wait in the car. Skip this first in bad weather or if lunch/traffic ran late. |
 | 13:25–13:45 | **Slope Point → [`Tumu Toka Curio Bay`](https://www.google.com/maps/search/?api=1&query=Tumu+Toka+Curio+Bay%2C+New+Zealand).** |
 | **13:45–14:35** | **Curio Bay — exceptionally well timed for the predicted 14:21 low tide.** The Jurassic petrified forest is best viewed near low tide. The reopened visitor centre/café publishes Wednesday hours of 10:00–15:30, so the friend can use the facilities while Howard takes the short viewing route. |
 | 14:35–15:20 | **Curio Bay → [`McLean Falls Car Park`](https://www.google.com/maps/search/?api=1&query=McLean+Falls+Car+Park%2C+New+Zealand).** |
@@ -243,11 +228,11 @@ Because the car is already in Invercargill, this is now a genuine far-south tour
 | 18:10–19:45 | **Nugget Point → Scenic Hotel Dunedin City.** |
 | 19:45 onward | Check in and resolve parking first. The hotel's limited NZD 35 onsite space is still only requested; if unavailable, unload in the hotel loading zone and use a Moray Place secure parking building less than five minutes away. Princes on Dowling serves dinner until 21:00; if arrival slips beyond it, use the hotel's 24/7 in-room menu. There is no Dunedin city sightseeing tonight: the earlier Railway Station/Toitū/Octagon block is obsolete and Toitū normally closes at 17:00. |
 
-**Driving:** approximately 400–430 km / around 6 h 15–7 h at the wheel.
+**Driving:** approximately 340–370 km / around 5 h 20–6 h at the wheel after removing the completed Bluff return detour.
 
 **Overnight:** **Scenic Hotel Dunedin City — booked.** Onsite parking costs NZD 35, is limited and remains subject to written confirmation.
 
-**Preserved:** Bluff, Burt Munro, proper lunch, Slope Point, Curio Bay, one major waterfall and Nugget Point.
+**Preserved tomorrow:** Burt Munro, proper lunch, Slope Point, Curio Bay, one major waterfall and Nugget Point. Bluff Hill and Stirling Point were completed on 29 December.
 
 **Cut order:** Slope Point → McLean Falls. Curio Bay and Nugget Point are the Catlins anchors. **Without Omega's written named-road approval, do not drive Slope Point Road, Rewcastle Road or Nugget Point Road.**
 **Tomorrow consequence:** Clay Cliffs is no longer part of the active 31 December plan; use that time as fatigue and New Year's Eve arrival protection.
@@ -600,7 +585,7 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 - Deer Park Heights self-drive — **unavailable**. The official calendar shows 26 Dec closed and 27–28 Dec sold out; no payment was made.
 - **Confirmed:** Nomad Safaris Glenorchy/Paradise LOTR 4WD tour — 27 Dec 13:30 for two. The original Experience Oz request remains cancelled/refund pending and is not the active booking.
 - **Confirmed:** RealNZ Milford Sound Classic Cruise — 28 Dec 13:55–15:25 for two.
-- **Confirmed:** RealNZ Te Anau Glowworm Caves — 29 Dec 10:15–12:30 for two. Ata Whenua at 17:00 remains unbooked.
+- **Completed:** RealNZ Te Anau Glowworm Caves — 29 Dec 10:15–12:30 for two, together with the Bird Sanctuary, Manapōuri, Bluff Hill and Stirling Point.
 - Wētā Workshop — morning of 5 Jan.
 - Rotorua trial flight — 7 Jan, with a useful weather/rebooking policy.
 - Wai-O-Tapu — target 08:30 entry on 7 Jan; choose terms that remain workable beside the weather-dependent trial flight.
@@ -644,8 +629,8 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 - [ ] After 26 Dec car pickup, give Ramada the Omega registration/make/model because the reply did not answer how to pre-register a vehicle collected after check-in.
 - [ ] Confirm Scenic Dunedin's limited NZD 35 onsite parking; the request is not a reserved bay.
 - [x] RealNZ Milford Sound Classic Cruise for two, 28 Dec 13:55–15:25; peak-period plan arrives at least one hour early.
-- [x] RealNZ Te Anau Glowworm Caves for two, 29 Dec 10:15–12:30; check in 09:45.
-- [ ] Ata Whenua – Shadowland, 29 Dec 17:00; the live 25 Dec cinema timetable confirms this session.
+- [x] RealNZ Te Anau Glowworm Caves for two completed on 29 Dec, together with the Bird Sanctuary, Manapōuri, Bluff Hill and Stirling Point.
+- [x] Ata Whenua was not reported completed; remove it from the active queue because 29 Dec has passed.
 - [x] Nomad Safaris Glenorchy/Paradise LOTR 4WD tour for two, 27 Dec 13:30; meet at 37 Shotover Street by 13:25.
 - [x] Skyline Queenstown, 27 Dec at 09:30: confirmed Gondola + five Luge rides for two adults; NZD 208 paid. Reach the base by 08:45.
 - [x] Deer Park Heights ruled out: 26 Dec closed and 27–28 Dec sold out on the live official calendar.
