@@ -14,7 +14,7 @@
 | Qantas QF123, Sydney → Queenstown, 25 Dec | **Booked for both passengers: 16:05–21:05** | The incoming Scoot flight is a separate, unprotected ticket. Remain at Sydney Airport and preserve the full transfer margin. |
 | Omega hybrid rental, 26 Dec–9 Jan | **Confirmed** | One continuous car, Queenstown Airport **26 Dec 08:15** to Auckland Airport **9 Jan 08:15**, with Gold Cover; the car crosses Cook Strait. |
 | Bluebridge Picton → Wellington, 4 Jan | **Confirmed** | Vehicle check-in closes **06:45**; sailing **07:45–11:15**. Pack the cabin day-bag before arriving at the terminal. |
-| Qantas QF193, Sydney → Wellington, 4 Jan | **Booked for the joining passenger; arrives 12:40** | She travels without checked baggage. Meet her after immigration, then visit Omega Wellington so staff can sight her physical licence before she drives. |
+| Qantas QF193, Sydney → Wellington, 4 Jan | **Booked for the joining passenger; arrives 12:40** | She travels without checked baggage. Meet her after immigration. Omega has already verified her licence copies and explicitly said no Wellington office visit is required; she should carry the original licence when driving. |
 | Air New Zealand NZ105, Auckland → Sydney, 9 Jan | **Confirmed for all three: 11:15–12:50** | Return the car at 08:15 and proceed directly to the international terminal. |
 | Friend's Scoot Sydney → Singapore, 9 Jan | **Separate ticket, 20:05** | Scheduled buffer after NZ105 is about 7 h 15 min. He must enter Australia and complete the Scoot process independently; the buffer is deliberately generous. |
 | Tasmania | **Not cancelled as an idea; parked** | All Tasmania research and files are preserved, but no Tasmania sector is part of the active 25 Dec–9 Jan routing. |
@@ -24,13 +24,13 @@
 ### Book immediately
 
 1. **Accommodation:** all 15 nights from 25 December through 9 January are confirmed across 14 properties. Do not book another hotel unless deliberately replacing an existing reservation. Ramada's after-hours arrival instructions have now arrived: use the external **CORONET ENTRANCE** lockbox/safe and the named key envelope; keep the actual code private in the registered email. The remaining operational checks are the Park Hotel's three-adult occupancy, providing Ramada with the rental registration after 26 Dec pickup, and Scenic Dunedin's limited NZD 35 parking. Lake Tekapo remains a visit rather than an overnight. `MASTER-TRIP-STATE.md` is authoritative for booking status.
-2. **Peak attractions:** Skyline Gondola + five Luge rides, Nomad Glenorchy/Paradise LOTR, RealNZ Milford and RealNZ Te Anau Glowworms are now confirmed. Remaining timed work is Ata Whenua, Wētā Workshop, Rotorua trial flight, Te Puia evening experience and the 45-minute Waitomo Glowworm Cave tour. Deer Park is no longer actionable: its live official calendar shows 26 Dec closed and 27–28 Dec sold out. Register the official Hobbiton live-availability alert immediately: the official 18 Dec check for three people showed all 8 Jan Signature, Lunch Combo and Second Breakfast inventory fully booked. Wai-O-Tapu accepts walk-ins and is lower booking risk.
+2. **Peak attractions:** Skyline Gondola + five Luge rides, Nomad Glenorchy/Paradise LOTR, RealNZ Milford and RealNZ Te Anau Glowworms are now confirmed. Remaining timed work is Wētā Workshop, Rotorua trial flight, Te Puia evening experience and the 45-minute Waitomo Glowworm Cave tour. Deer Park is no longer actionable: its live official calendar shows 26 Dec closed and 27–28 Dec sold out. A fresh 3 Jan official check still showed every 8 Jan Hobbiton Signature departure fully booked even for one person, so register the official live-availability alert immediately. Wai-O-Tapu accepts walk-ins and is lower booking risk.
 
 ### Transport already settled
 
 - Confirmed Omega rental: one continuous hybrid with Gold Cover, Queenstown Airport 26 Dec 08:15 → Auckland Airport 9 Jan 08:15.
 - Confirmed Bluebridge ferry: the same car crosses Picton → Wellington on 4 Jan, check-in closes 06:45, sailing 07:45–11:15.
-- The second driver is already named. She must present her physical licence at Omega Wellington after joining on 4 Jan and must not drive until Omega completes that check.
+- The second driver is already named and her licence copies were verified by Omega. Omega's final email says there is no need to visit the Wellington office; she should carry the original licence whenever driving.
 
 ### Date-sensitive experiences
 
@@ -38,10 +38,10 @@
 - **Completed on 29 December:** Punanga Manu/Te Anau Bird Sanctuary, RealNZ Te Anau Glowworm Caves, Manapōuri, Bluff Hill/Motupōhue and Stirling Point. Ata Whenua was not reported completed and is no longer active.
 - **Confirmed:** Nomad Safaris Glenorchy/Paradise LOTR tour on 27 Dec at 13:30 for two. The operator carries you in a 4WD vehicle; you are not booking a self-drive or technical off-road experience. The tour also avoids taking the rental onto questionable unsealed/private approaches.
 - Deer Park Heights is unavailable: the live official calendar checked 25 Dec shows 26 Dec closed and 27–28 Dec sold out. Do not attempt a third-party booking; keep the full Wānaka loop instead.
-- Wētā Workshop on the first practical 5 Jan tour. The 4 Jan ferry/airport/licence-verification sequence makes a same-day tour unrealistic.
+- Wētā Workshop on the first practical 5 Jan tour. The 4 Jan ferry/airport joining sequence makes a same-day tour unrealistic; Omega has already completed the second-driver verification remotely.
 - Rotorua trial flight on 7 Jan, with a weather/rebooking policy.
 - Wai-O-Tapu for an 08:30 entry on 7 Jan. Use the colourful main thermal area and skip the separate 10:15 Lady Knox presentation; the trial-flight reporting time and proper lunch outrank completing every loop.
-- Hobbiton Movie Set on 8 Jan is a cancellation-alert objective, not available inventory. All official Signature departures plus the Lunch Combo and Second Breakfast were fully booked for three people at the 18 Dec live check.
+- Hobbiton Movie Set on 8 Jan is a cancellation-alert objective, not available inventory. A fresh 3 Jan official check still showed every Signature departure fully booked even for one person; the earlier check also found the Lunch Combo and Second Breakfast full for three.
 - Waitomo Glowworm Cave becomes the fallback day's fixed attraction. If Hobbiton remains unavailable, book a morning or late-morning 45-minute cave tour, follow it with proper lunch and use Hamilton Gardens before the Auckland Airport hotel. If a Hobbiton alert succeeds, re-time Waitomo only after the exact Hobbiton session is held.
 
 Live-policy notes: the 25 Dec confirmation audit supersedes the earlier Milford/Glowworm availability notes. Nomad's four-hour Glenorchy tour, RealNZ's 13:55 Classic Cruise and RealNZ's 10:15 Glowworm Caves are confirmed. RealNZ requires at least 24 h notice in NZ time for direct changes/cancellations. Ata Whenua is NZD 14/adult and 32 minutes; Wētā runs extended peak hours but can fill; Rotorua's trial flight is NZD 250 and requires direct contact; Te Pō is NZD 203 from 17:30 or NZD 290 for the 16:00 combo; Wai-O-Tapu accepts walk-ins; Waitomo direct changes/cancellations require 24 h.
@@ -62,7 +62,7 @@ Live-policy notes: the 25 Dec confirmation audit supersedes the earlier Milford/
 ## Operating rules
 
 - **Summer light is useful, not permission to overdrive.** Most South Island evenings remain light until roughly 21:15–21:45, but wildlife, fatigue and mountain weather still matter.
-- **Driver reality:** until Wellington on 4 Jan, the primary renter is the only authorised driver. Take a genuine break every 90–120 minutes and stop immediately if sleepy. The joining driver may share driving only after Omega Wellington sights her physical licence and confirms her as authorised.
+- **Driver reality:** until Wellington on 4 Jan, the primary renter is the only available driver. Take a genuine break every 90–120 minutes and stop immediately if sleepy. Omega has already verified the joining driver's licence and said no Wellington office visit is required, so she may share driving after joining while carrying the original licence.
 - **No rental car on doubtful gravel solely to save a tour fee.** Glenorchy/Paradise is handled by a guided operator. The Catlins access spurs and Mount Sunday are included only after Omega confirms the named roads and the day-of road condition is acceptable. Deer Park is unavailable on the usable dates.
 - **Every fixed booking gets a 20–30 minute arrival margin.** Ferry, flight, cruise and tours outrank incidental viewpoints.
 - **A proper seated lunch is protected every day.** It may move earlier or later, but packed snacks do not silently replace it. If timing deteriorates, cut an optional viewpoint or walk before lunch.
@@ -79,7 +79,7 @@ The friend does not drive. Any solo extension must begin and end at the same pla
 - **Arrowtown — good split:** the friend stays around Buckingham Street/cafés; the primary driver takes an Arrow River out-and-back and returns to town.
 - **Aoraki — workable but conditional long split:** leave the friend at Mount Cook Village/The Hermitage, then the primary driver drives to White Horse Hill for Hooker Valley and returns. Confirm 31 December holiday opening hours and agree a firm reunion time. This follows the long Dunedin drive, so turn at the first or second bridge if the driver is late, tired or the weather is poor; the car must still reach Mt Dobson Motel by its 21:00 check-in limit.
 - **Kaikōura — good split:** the friend stays in Kaikōura town; the primary driver drives to Point Kean for an out-and-back, then returns to collect him.
-- **Whakapapa — good split:** the friend waits around the village/lodge area while the primary driver does the Taranaki Falls loop. By this point the joining driver can share later driving only if Omega has completed her licence check.
+- **Whakapapa — good split:** the friend waits around the village/lodge area while the primary driver does the Taranaki Falls loop. By this point the already-verified joining driver may use the same car for the Mangawhero option while carrying her original licence.
 - **Redwoods — good split:** use the visitor-centre area as the reunion point; the friend takes the short loop while the primary driver uses a longer trail.
 - **Mount Sunday/Edoras — poor split:** the car park is remote with limited facilities. Keep this as a short shared lower approach, or climb only if the friend explicitly accepts waiting at the car; do not treat it like a café-based split.
 - **Catlins solo walks — controlled split only:** the friend may wait in the locked car at Slope Point, McLean Falls or Nugget Point, but agree a firm return time and never leave him without water/phone access. Curio Bay has better visitor facilities.
@@ -344,9 +344,9 @@ This is the only day with a genuinely tight joining sequence. The confirmed Omeg
 | 07:45–11:15 | **Bluebridge Picton → Wellington with the Omega hybrid.** Take valuables, medication, chargers and warm layers out of the vehicle before boarding. Use the outer deck through Queen Charlotte Sound when weather permits. |
 | 11:15–12:00 | Disembark and drive toward Wellington Airport. Keep this as ferry-delay buffer; do not insert a city attraction. |
 | 12:00–13:40 | Park/wait for QF193, scheduled 12:40. With no checked bag, the joining passenger may clear relatively quickly, but biosecurity and immigration remain variable. |
-| 13:40–14:30 | Visit the Omega Wellington depot with her physical licence. She must not drive until Omega has sighted it and confirmed her as authorised. |
-| 14:30–15:25 | Proper late seated lunch. |
-| **15:40–17:40** | **[`Museum of New Zealand Te Papa Tongarewa, 55 Cable Street`](https://www.google.com/maps/search/?api=1&query=Museum+of+New+Zealand+Te+Papa+Tongarewa%2C+55+Cable+Street%2C+Wellington).** Use a focused two-hour visit; normal hours are 10:00–18:00 and onsite parking is available. International admission is paid. If the ferry/airport/licence sequence is more than 30 minutes late, shorten or delete this rather than rushing. |
+| 13:40–14:10 | Regroup after immigration and drive toward the lunch/Te Papa area. Omega has already verified the second driver's licence and explicitly said no Wellington office visit is required. |
+| 14:10–15:05 | Proper late seated lunch. |
+| **15:20–17:40** | **[`Museum of New Zealand Te Papa Tongarewa, 55 Cable Street`](https://www.google.com/maps/search/?api=1&query=Museum+of+New+Zealand+Te+Papa+Tongarewa%2C+55+Cable+Street%2C+Wellington).** Use a focused visit; normal hours are 10:00–18:00 and onsite parking is available. International admission is paid. If the ferry/airport sequence is more than 30 minutes late, shorten or delete this rather than rushing. |
 | 17:40–18:30 · optional | Drive to [`Mount Victoria Lookout`](https://www.google.com/maps/search/?api=1&query=Mount+Victoria+Lookout%2C+Wellington) for the panorama. If the day is still comfortably on time, Howard may add a very short out-and-back at [`Hobbit's Hideaway / Mount Victoria LOTR filming location`](https://www.google.com/maps/search/?api=1&query=Hobbits+Hideaway%2C+Mount+Victoria%2C+Wellington) while the others use the lookout or remain with the car. Do not convert this into a long forest search. |
 | Evening | Check in, proper dinner and an early night before Wētā and the long northbound drive. |
 
@@ -359,31 +359,31 @@ This is the only day with a genuinely tight joining sequence. The confirmed Omeg
 | Time | Plan |
 |---|---|
 | 08:00–08:30 | Breakfast, check out and load the already-held Omega car. |
-| 08:45–10:15 | **Wētā Workshop tour**, `1 Weka Street, Miramar`. Choose the earliest practical slot so the northbound drive remains comfortable. |
-| 10:15–11:00 | **Wētā → [`Harcourt Park, Akatarawa Road, Upper Hutt`](https://www.google.com/maps/search/?api=1&query=Harcourt+Park%2C+Akatarawa+Road%2C+Upper+Hutt), allow about 45 min.** This lies on the Upper Hutt line rather than creating a separate regional detour. |
+| 08:40–10:10 | **Target the 08:40 Wētā Workshop tour**, `1 Weka Street, Miramar`. A live 3 Jan official check showed four places; inventory is not held. If only 09:00 remains, use it and cut the Rangitīkei extension first if the day slips. |
+| 10:10–10:55 | **Wētā → [`Harcourt Park, Akatarawa Road, Upper Hutt`](https://www.google.com/maps/search/?api=1&query=Harcourt+Park%2C+Akatarawa+Road%2C+Upper+Hutt), allow about 45 min.** This lies on the Upper Hutt line rather than creating a separate regional detour. |
 | **11:00–11:25** | **Gardens of Isengard:** short, flat look around the public Harcourt Park lawn and mature trees used for Gandalf and Saruman's walk. The set and gravel road are gone; this is a recognisable landscape stop, not a surviving set. |
 | **11:35–11:55** | **Second film stop: [`Poet's Park, Upper Hutt`](https://www.google.com/maps/search/?api=1&query=Poets+Park%2C+Upper+Hutt).** Use the nearby Hutt River bank for the Fellowship's Lothlórien-departure/Anduin landscape. This is only a brief river look; do not turn it into the long Hutt River Trail. |
 | **12:00–13:00** | **Proper seated lunch in Upper Hutt.** This is more reliable than expecting a full meal inside Kaitoke Regional Park. |
 | 13:00–13:25 | Upper Hutt → `Kaitoke Regional Park Rivendell car park`, allow about 25 min. |
 | **13:25–14:10** | Signed **450 m / 15-minute Rivendell route**, with only the short adjoining forest section if the group wants it. The former set is gone but the official markers explain the scenes. |
-| 14:10–17:40 | **Kaitoke → [`Rangitīkei River Gorge Anduin viewpoint`](https://www.google.com/maps/search/?api=1&query=-39.7047%2C175.97).** Share the driving after Omega's licence check and include one genuine service/toilet break. The final side road is sealed then narrow; drive conservatively and turn back if current access or road conditions are poor. |
+| 14:10–17:40 | **Kaitoke → [`Rangitīkei River Gorge Anduin viewpoint`](https://www.google.com/maps/search/?api=1&query=-39.7047%2C175.97).** Share the driving with the already-verified second driver and include one genuine service/toilet break. The final side road is sealed then narrow; drive conservatively and turn back if current access or road conditions are poor. |
 | **17:40–18:00 · recommended extension** | Walk onto the public one-lane bridge for the 80-metre Rangitīkei Gorge view used for Anduin aerials. This is the first cut if Wētā, lunch, traffic or the accommodation's check-in limit is running late. |
 | 18:00–19:30 | Continue to National Park/Whakapapa, check in and have a pre-arranged proper dinner. Confirm the lodging's latest check-in and restaurant closing time before locking this extension. |
 
 **Driving:** about 400–430 km / roughly 6 h 30–7 h. The longer day is deliberate because two authorised drivers are available; the added stops remain short and low-walking.
 **Overnight:** National Park Village or Whakapapa.  
-**Joining status:** the third traveller has already joined on 4 Jan and may drive only after Omega has sighted her physical licence.
+**Joining status:** the third traveller joins on 4 Jan. Omega has already verified her licence copies and said no office visit is required; she should carry the original licence when driving.
 
 ## Day 13 — Wednesday 6 January: Tongariro landscapes → Taupō
 
-This uses the authorised second driver after Omega has sighted her licence. Howard gets the longer volcanic walk; the wife and friend can use the same car for an easy drive-to LOTR waterfall, then everyone rejoins before Sky Waka and a proper lunch.
+This uses the already-verified second driver after she joins in Wellington. Howard gets the longer volcanic walk; the wife and friend can use the same car for an easy drive-to LOTR waterfall, then everyone rejoins before Sky Waka and a proper lunch.
 
 | Time | Plan |
 |---|---|
 | 07:00–07:20 | Howard eats an early breakfast and checks mountain weather. If the wife and friend want Mangawhero Falls, they also leave promptly; otherwise they may sleep longer and skip that optional loop. |
 | **07:30–09:45 · Howard solo** | **Taranaki Falls loop: about 6 km / 2–2.25 h** from [`Whakapapa Village Visitor Centre`](https://www.google.com/maps/search/?api=1&query=Whakapapa+Village+Visitor+Centre). Volcanic terrain, falls and Ruapehu views provide the stronger walk without imposing it on the group. |
-| **07:30–09:45 · wife + friend option** | After dropping Howard at Whakapapa, the authorised second driver takes the friend via Ohakune to [`Mangawhero Falls`](https://www.google.com/maps/search/?api=1&query=Mangawhero+Falls%2C+Ohakune+Mountain+Road). Whakapapa–Ohakune is officially about 40 minutes and the falls are another 16 km up the mountain road, so use the entire two-hour window. The walk itself is an easy **5–10 minute return**. Return directly to Whakapapa; skip this split if Omega has not completed the licence check, visibility is poor or either traveller prefers a sleep-in. |
-| 09:45–10:15 | Regroup and drive up Bruce Road to [`Sky Waka Gondola, Whakapapa`](https://www.google.com/maps/search/?api=1&query=Sky+Waka+Gondola%2C+Whakapapa). The wife may drive only after Omega's Wellington licence check is complete. |
+| **07:30–09:45 · wife + friend option** | After dropping Howard at Whakapapa, the authorised second driver takes the friend via Ohakune to [`Mangawhero Falls`](https://www.google.com/maps/search/?api=1&query=Mangawhero+Falls%2C+Ohakune+Mountain+Road). Whakapapa–Ohakune is officially about 40 minutes and the falls are another 16 km up the mountain road, so use the entire two-hour window. The walk itself is an easy **5–10 minute return**. Return directly to Whakapapa; skip this split if visibility is poor or either traveller prefers a sleep-in. |
+| 09:45–10:15 | Regroup and drive up Bruce Road to [`Sky Waka Gondola, Whakapapa`](https://www.google.com/maps/search/?api=1&query=Sky+Waka+Gondola%2C+Whakapapa). |
 | **10:15–11:45 · weather-dependent** | **Sky Waka:** low-walking alpine views from the gondola. Confirm summer operating status and weather on the morning; high wind can close it. |
 | **11:45–12:35** | **Proper seated lunch at the summit café if operating.** If Sky Waka is closed, eat a proper lunch in National Park/Whakapapa instead. |
 | 12:35–13:10 | Drive to [`Tawhai Falls`](https://www.google.com/maps/search/?api=1&query=Tawhai+Falls%2C+Tongariro+National+Park); short 700 m return walk to the Gollum's Pool location. |
@@ -477,7 +477,7 @@ This keeps the same Rotorua → Waitomo → Auckland route while giving Howard a
 
 **Split verdict:** stronger personal-adventure fit than asking the friend to raft. It is also more logistically demanding than the conventional group cave, so the two official session times must overlap cleanly. Hamilton Gardens is the first cut, not the airport-night buffer.
 
-**Hobbiton alert branch:** the official 18 Dec check found every 8 Jan Signature departure fully booked for three, and the Lunch Combo and Second Breakfast were also full. Register official live-availability alerts. If an alert produces an operator-confirmed morning session, restore the original Hobbiton → proper lunch → Waitomo sequence and drop Hamilton Gardens first. Do not buy an unconfirmed reseller request.
+**Hobbiton alert branch:** a fresh official check on 3 Jan still found every 8 Jan Signature departure fully booked even for one person; the earlier check also found the Lunch Combo and Second Breakfast full for three. Register official live-availability alerts now. If an alert produces an operator-confirmed morning session, restore the original Hobbiton → proper lunch → Waitomo sequence and drop Hamilton Gardens first. Do not buy an unconfirmed reseller request.
 
 **Driving:** about 330–350 km / roughly 5 h 30–6 h including margins. This is a full but coherent final touring day, followed by a protected airport night rather than a same-day flight.
 
@@ -536,7 +536,7 @@ This keeps the same Rotorua → Waitomo → Auckland route while giving Howard a
 | 2 Jan | **Buller Court on Palmerston, Westport — BOOKED/PAID** | Basic Studio for two; **AUD 119.47 paid** through a restrictive Booking.com Partner Offer; check-in 14:00–21:00 and checkout by 10:00. Double and single beds. Free cancellation through 31 Dec 23:59; full charge from 1 Jan. |
 | 3 Jan | **AAA Marlin Motel, Picton — BOOKED** | Queen Studio for two; a 25 Dec payment notice scheduled the automatic NZD 185 charge about 23 hours later, so verify success. Check-in 14:00–20:00 and checkout by 10:00. Arrival 17:15–18:00 is approved. Early key return and parking were requested for the 06:45 ferry check-in. |
 | 4 Jan | **Apollo Lodge, Wellington — BOOKED** | Booking.com Twin Studio for three adults, **AUD 150.33 / NZD 181.80**; no payment recorded at the 25 Dec check. Arrival 19:00–20:00 is approved. Queen and single beds, a quiet room and parking were requested. Free cancellation through 1 Jan 23:59; full charge from 2 Jan. Budget for the disclosed 2% card fee and NZD 500 refundable damage deposit. The direct Edwardian Twin is a different upstairs room and is not booked. |
-| 5 Jan | **The Park Hotel Ruapehu, National Park — BOOKED/PAID** | Family Mezzanine; **AUD 151.37 paid** through a restrictive Booking.com Partner Offer; check-in 14:00–20:30 and checkout by 10:00. Free cancellation through 3 Jan 23:59; full charge from 4 Jan. **The confirmation and manage page omit occupancy, so confirm explicitly that all three adults are accepted.** |
+| 5 Jan | **The Park Hotel Ruapehu, National Park — BOOKED/PAID** | Family Mezzanine; **AUD 151.37 paid** through a restrictive Booking.com Partner Offer; check-in 14:00–20:30 and checkout by 10:00. Free cancellation through 3 Jan 23:59; full charge from 4 Jan. **A 2 Jan audit reconfirmed the room but found that both the confirmation and manage page omit occupancy, so confirm explicitly that all three adults are accepted.** |
 | 6 Jan | **Finlay Jack's Backpackers, Taupō — BOOKED** | Triple Room with Bathroom for three; NZD 188, Booking.com charge pending; check-in 14:00–19:00 and checkout 08:00–10:00. Arrival request approved. Free cancellation through 3 Jan 23:59; full charge from 4 Jan. Contact the property if timing may exceed 19:00. |
 | 7 Jan | **PURE Motel, Rotorua — BOOKED/PAID** | Family Suite Multi-space for three; queen plus single; **AUD 168.82 paid through Agoda**; check-in after 14:00 and checkout before 10:00. Parking is included. Free cancellation applies before 1 Jan; 79% refund from 1 Jan and no refund from 2 Jan. |
 | 8 Jan | **Airport Gold Star Motel, Auckland — BOOKED** | Deluxe Suite for three; NZD 150 payable at the property; check-in from 14:00 and checkout by 10:00. The arrival request was approved. Non-refundable and dates cannot be changed; 3% credit/overseas-card surcharge and NZD 100 refundable damage deposit apply. The shuttle is irrelevant because the Omega car is returned at 08:15. |
@@ -589,10 +589,10 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 - **Confirmed:** Nomad Safaris Glenorchy/Paradise LOTR 4WD tour — 27 Dec 13:30 for two. The original Experience Oz request remains cancelled/refund pending and is not the active booking.
 - **Confirmed:** RealNZ Milford Sound Classic Cruise — 28 Dec 13:55–15:25 for two.
 - **Completed:** RealNZ Te Anau Glowworm Caves — 29 Dec 10:15–12:30 for two, together with the Bird Sanctuary, Manapōuri, Bluff Hill and Stirling Point.
-- Wētā Workshop — morning of 5 Jan.
+- Wētā Workshop — book the 08:40 tour on 5 Jan if still available; 09:00 was the next live option with exactly three places at the 3 Jan check.
 - Rotorua trial flight — 7 Jan, with a useful weather/rebooking policy.
 - Wai-O-Tapu — target 08:30 entry on 7 Jan; choose terms that remain workable beside the weather-dependent trial flight.
-- Hobbiton Movie Set — official Signature, Lunch Combo and Second Breakfast inventory was fully booked for three on 8 Jan at the 18 Dec check. Register official live-availability alerts; do not treat a reseller request as held inventory.
+- Hobbiton Movie Set — every official 8 Jan Signature departure remained fully booked even for one person at the 3 Jan recheck; the earlier check also found the Lunch Combo and Second Breakfast full for three. Register official live-availability alerts now; do not treat a reseller request as held inventory.
 - Waitomo Glowworm Cave — target a morning or late-morning tour on 8 Jan as the current-inventory anchor, followed by proper lunch and Hamilton Gardens. Re-time only if an official Hobbiton alert succeeds.
 
 ### Included without advance booking
@@ -619,7 +619,7 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 - [x] NZ105 Auckland → Sydney confirmed for all three, 9 Jan 11:15–12:50.
 - [x] Omega hybrid confirmed, Queenstown Airport 26 Dec 08:15 → Auckland Airport 9 Jan 08:15, Gold Cover.
 - [x] Bluebridge vehicle ferry confirmed, 4 Jan 07:45–11:15; check-in closes 06:45.
-- [x] Second driver named and licence copy supplied; physical licence must be sighted at Omega Wellington before she drives.
+- [x] Second driver named and licence copies verified by Omega; Omega's final email says no Wellington office visit is required. She should carry the original licence when driving.
 - [x] Queenstown accommodation: Ramada Remarkables Park, Executive King Studio, 25–27 Dec, NZ$879.76.
 - [x] Fiordland Hotel confirmed for 27–28 Dec: Standard Room, AUD 337.91 paid, non-refundable/non-amendable, check-in after 15:00.
 - [x] Te Anau Lakefront Backpackers confirmed for 28–29 Dec: Double Room with Private Bathroom, NZD 166, check-in 14:00–20:00; full cancellation charge now applies.
@@ -639,11 +639,11 @@ Do not interpret New Zealand's high population-coverage figures as continuous ro
 - [x] Deer Park Heights ruled out: 26 Dec closed and 27–28 Dec sold out on the live official calendar.
 - [ ] Add and verify a proper Spark data/value pack; the activated Smart Prepaid eSIM currently shows casual data rates rather than a bundled allowance.
 - [ ] Written Omega approval for Slope Point Road, Rewcastle Road/McLean Falls, Nugget Point Road and Hakatere Potts Road.
-- [ ] Wētā Workshop.
+- [ ] Wētā Workshop — target 08:40 on 5 Jan; the 3 Jan check showed four places, with 09:00 showing exactly three.
 - [ ] Rotorua trial flights — two-aircraft/simultaneous enquiry sent 2 Jan; reply pending; nothing held or paid.
 - [ ] Te Puia evening/Te Pō experience.
 - [ ] Wai-O-Tapu, target 08:30 on 7 Jan.
-- [ ] Register official Hobbiton live-availability alerts for 8 Jan; current official Signature, Lunch Combo and Second Breakfast inventory is fully booked for three.
+- [ ] Register official Hobbiton live-availability alerts for 8 Jan; every Signature departure remained full even for one person at the 3 Jan recheck.
 - [ ] Waitomo Glowworm Cave, target a morning or late-morning 8 Jan session unless an official Hobbiton alert succeeds.
 - [ ] Decide whether 6 Jan stays with the Tongariro landscape default or uses the optional whole-group Grade 3 rafting branch; do not book both.
 - [ ] Decide whether 8 Jan remains the conventional group cave or uses the optional Black Labyrinth solo split; confirm overlapping official sessions before payment.
