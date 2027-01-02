@@ -14,6 +14,20 @@ $updated = [System.Text.RegularExpressions.Regex]::Replace(
   1
 )
 
+# Keep the embedded-source decoder independent of the generated base64 payload.
+# This also repairs stale merge markers or payload-specific replace calls from
+# older generated copies of details.html.
+$decoderPattern = '(?s)const encoded = embeddedSource\.textContent.*?\.trim\(\);'
+$decoderReplacement = @'
+const encoded = embeddedSource.textContent.trim();
+'@
+$updated = [System.Text.RegularExpressions.Regex]::Replace(
+  $updated,
+  $decoderPattern,
+  $decoderReplacement.Trim(),
+  1
+)
+
 if ($updated -eq $html -and $html -notmatch [System.Text.RegularExpressions.Regex]::Escape($encoded)) {
   throw 'The embedded Markdown markers were not found in details.html.'
 }
